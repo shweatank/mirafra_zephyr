@@ -1,0 +1,4 @@
+*** Booting Zephyr OS build v4.2.0 ***
+predicate ready
+
+Stopped at 6.010s

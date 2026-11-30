@@ -1,0 +1,8 @@
+*** Booting Zephyr OS build v4.2.0 ***
+state seq=0 valid=1 alarm=0
+state seq=1 valid=1 alarm=0
+state seq=2 valid=1 alarm=1
+state seq=3 valid=0 alarm=0
+state seq=4 valid=1 alarm=1
+
+Stopped at 6.010s

@@ -1,0 +1,7 @@
+/* app.overlay — adaptation template */
+/ { /* Open the named node or property scope. */
+    aliases { /* Define application-facing hardware role names. */
+        training-led = &verified_led_node; /* Assign the property using the binding’s expected type. */
+        training-button = &verified_button_node; /* Assign the property using the binding’s expected type. */
+    }; /* Close this Devicetree scope. */
+}; /* Close this Devicetree scope. */

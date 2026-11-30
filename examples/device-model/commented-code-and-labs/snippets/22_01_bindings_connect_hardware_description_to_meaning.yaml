@@ -1,0 +1,10 @@
+# dts/bindings/sensor/techdhaba,tmp102-training.yaml
+# dts/bindings/sensor/techdhaba,tmp102-training.yaml
+# Private teaching compatible, not an upstream vendor claim.
+# Private teaching compatible, not an upstream vendor claim.
+# Describe the hardware contract in readable words.
+description: TMP102 normal mode training implementation
+# Match this binding to the exact DTS compatible string.
+compatible: "techdhaba,tmp102-training"
+# Inherit standard I2C target properties.
+include: i2c-device.yaml

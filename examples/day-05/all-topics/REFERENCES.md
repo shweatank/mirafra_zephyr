@@ -1,5 +1,3 @@
-## Reference URLs
-
 # Official references and source baseline
 
 - [Zephyr 4.2 ISR APIs](https://docs.zephyrproject.org/4.2.0/doxygen/html/group__isr__apis.html)
@@ -21,5 +19,3 @@ This package deliberately retains the Zephyr 4.2 spellings.
 
 Lesson basis: the current TechDhaba_Zephyr_Day5_Masterclass.md supplied in the
 conversation. Code is synthetic training material, not an upstream Zephyr sample.
-
-

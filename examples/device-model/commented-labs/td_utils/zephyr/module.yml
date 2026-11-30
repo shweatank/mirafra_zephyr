@@ -1,0 +1,7 @@
+# Stable module identity used by the Zephyr build.
+name: td_utils
+build:
+  # Paths are relative to the module repository root.
+  cmake: .
+  # Make feature symbols available during configuration.
+  kconfig: Kconfig
