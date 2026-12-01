@@ -1,0 +1,4 @@
+/* Compile-only harness. No sensor or SPI peripheral emulator is registered. */
+/ { aliases { temp-sensor = &p3t1755; }; };
+&i2c0 { p3t1755: temperature@48 { compatible = "nxp,p3t1755"; reg = <0x48>; status = "okay"; }; };
+&spi0 { spi_demo: peripheral@0 { compatible = "vnd,spi-device"; reg = <0>; spi-max-frequency = <1000000>; }; };

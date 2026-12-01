@@ -1,0 +1,3 @@
+description: TechDhaba virtual counter on an I2C bus; does not access hardware
+compatible: "techdhaba,monitor"
+include: i2c-device.yaml

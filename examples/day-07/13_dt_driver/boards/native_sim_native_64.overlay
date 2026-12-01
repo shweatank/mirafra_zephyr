@@ -1,0 +1,3 @@
+&i2c0 {
+ td_monitor: monitor@20 { compatible = "techdhaba,monitor"; reg = <0x20>; status = "okay"; };
+};

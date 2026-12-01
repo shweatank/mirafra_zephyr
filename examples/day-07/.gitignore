@@ -1,0 +1,13 @@
+build*/
+keys/
+*.pem
+*.key
+*.der
+*.bin
+*.hex
+*.elf
+*.exe
+*.log
+__pycache__/
+ca_certificate.inc
+local.conf

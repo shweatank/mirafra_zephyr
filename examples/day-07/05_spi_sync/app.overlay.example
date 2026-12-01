@@ -1,0 +1,12 @@
+/* Edit bus, pinctrl, CS and command bytes for your actual peripheral.
+ * Copy to app.overlay ONLY after editing. Never assume this is the RW612 wiring. */
+&spi_controller_label {
+ status = "okay";
+ /* pinctrl-0 = <...>; pinctrl-names = "default";
+  * cs-gpios = <&gpio_controller PIN GPIO_ACTIVE_LOW>; */
+ spi_demo: peripheral@0 {
+  compatible = "vnd,spi-device";
+  reg = <0>;
+  spi-max-frequency = <1000000>;
+ };
+};

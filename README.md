@@ -12,6 +12,7 @@ for TechDhaba training by Prashant Soni.
 | Day 4 synchronization, IPC and memory | [Presentation PDF](presentations/day-04/TechDhaba_Zephyr_Day4_Simple.pdf) |
 | Day 5 interrupts, timers and drivers | [Editable PowerPoint](presentations/day-05/TechDhaba_Zephyr_Day5_Simple.pptx), [PDF](presentations/day-05/TechDhaba_Zephyr_Day5_Simple.pdf), [notes](notes/day-05/TechDhaba_Zephyr_Day5_Masterclass.md) |
 | Day 5 examples for every topic | [26 applications](examples/day-05/all-topics), [code guide](examples/day-05/all-topics/EXAMPLE_CODE_GUIDE.md), [78-section topic map](examples/day-05/all-topics/TOPIC_MAP.csv) |
+| Day 7 firmware security, updates and capstone | [86-slide PowerPoint](presentations/day-07/TechDhaba_Zephyr_Day7.pptx), [14 example applications](examples/day-07), [complete slide notes](notes/day-07/TechDhaba_Zephyr_Day7_Slides_and_Notes.md), [setup and labs](examples/day-07/SETUP.md) |
 | Earlier full training decks | [Masterclasses](presentations/masterclasses) |
 | Boot ROM to main | [Boot presentation](presentations/boot), [breakpoint guide](notes/reference/Zephyr_Boot_Breakpoints_Step_by_Step.txt) |
 | zbus, message queue and D-Bus | [zbus presentation](presentations/zbus) |

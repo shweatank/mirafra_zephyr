@@ -1,0 +1,1 @@
+/ { aliases { temp-sensor = &p3t1755; }; };

@@ -1,0 +1,9 @@
+tests:
+  techdhaba.day7.alarm:
+    platform_allow:
+      - native_sim/native/64
+    tags:
+      - day7
+      - unit
+    integration_platforms:
+      - native_sim/native/64

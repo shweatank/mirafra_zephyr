@@ -1,0 +1,5 @@
+mainmenu "TechDhaba Day7 signed update"
+config TD_FAIL_HEALTH
+ bool "Deliberately fail the candidate health gate"
+ default n
+source "Kconfig.zephyr"

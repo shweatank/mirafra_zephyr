@@ -1,0 +1,28 @@
+slide,title,source,status
+19,Keep the lab application in its own folder,SETUP.md;01_signed_ota/VERSION,See source README and VALIDATION.md
+20,Separate sysbuild and application settings,01_signed_ota/sysbuild.conf;01_signed_ota/prj.conf,See source README and VALIDATION.md
+21,Generate a disposable ECDSA lab key,SETUP.md,See source README and VALIDATION.md
+22,Build and install the first signed image,tools/build_ota.py;SETUP.md,See source README and VALIDATION.md
+24,Build v2 without replacing the fallback,tools/build_ota.py,See source README and VALIDATION.md
+25,Inspect and verify the signed candidate,tools/image_negative_tests.py;SETUP.md,See source README and VALIDATION.md
+31,Confirm only after a deliberate health check,01_signed_ota/src/main.c,See source README and VALIDATION.md
+34,Read an update trace as a state transition,01_signed_ota/src/main.c;LAB_GUIDE.md,Illustrative transcript; not measured output
+35,Debug the bootloader and application separately,tools/debug-boot.gdb,See source README and VALIDATION.md
+41,Define small messages with clear units,02_pipeline/src/main.c;common/include/td_logic.h,See source README and VALIDATION.md
+42,Block between sensor acquisitions,02_pipeline/src/main.c,See source README and VALIDATION.md
+43,Fan out readings through the dispatcher,02_pipeline/src/main.c,See source README and VALIDATION.md
+44,Read temperature through the sensor API,03_sensor/src/main.c,See source README and VALIDATION.md
+45,Connect the RW612 temperature-sensor node,03_sensor/boards/frdm_rw612_rw612.overlay;03_sensor/src/main.c,See source README and VALIDATION.md
+46,Use an I2C Devicetree specification,04_i2c_sync/src/main.c,See source README and VALIDATION.md
+48,Perform a synchronous SPI transfer,05_spi_sync/src/main.c,See source README and VALIDATION.md
+50,Notify a worker when async I2C completes,06_i2c_async/src/main.c,See source README and VALIDATION.md
+52,Mount NVS inside its assigned partition,common/src/td_store.c,See source README and VALIDATION.md
+53,Persist validated settings from the worker,common/src/td_store.c;common/src/td_logic.c,See source README and VALIDATION.md
+54,Validate persistent settings after reboot,common/src/td_store.c,See source README and VALIDATION.md
+56,Encode a compact notification payload,common/src/td_ble.c;tools/decode_telemetry.py,See source README and VALIDATION.md
+60,Balance runtime PM references in a driver,11_runtime_pm/src/main.c,See source README and VALIDATION.md
+64,Assign shared memory to a user domain,12_userspace_mpu/src/main.c,See source README and VALIDATION.md
+66,Register a device instance at build time,"13_dt_driver/src/main.c;13_dt_driver/dts/bindings/misc/techdhaba,monitor.yaml",See source README and VALIDATION.md
+69,Build the RW612 capstone after port checks,SETUP.md;02_pipeline/README.md,See source README and VALIDATION.md
+71,Test alarm boundaries with Ztest,tests/alarm/src/main.c,See source README and VALIDATION.md
+72,Run host logic tests through Twister,tests/alarm/testcase.yaml;SETUP.md,See source README and VALIDATION.md

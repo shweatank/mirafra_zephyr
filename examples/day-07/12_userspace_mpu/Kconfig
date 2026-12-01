@@ -1,0 +1,5 @@
+mainmenu "Day7 user domain"
+config TD_INJECT_MPU_FAULT
+ bool "Write a deliberately forbidden supervisor buffer"
+ default n
+source "Kconfig.zephyr"

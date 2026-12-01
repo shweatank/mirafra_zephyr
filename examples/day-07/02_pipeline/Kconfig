@@ -1,0 +1,22 @@
+mainmenu "TechDhaba Day7 pipeline"
+config TD_REAL_SENSOR
+ bool "Read real Devicetree temp-sensor"
+ select SENSOR
+ default n
+config TD_NVS
+ bool "Persist config in the storage partition (dedicated to this app)"
+ select NVS
+ select FLASH
+ select FLASH_MAP
+ select FLASH_PAGE_LAYOUT
+ default n
+config TD_BLE
+ bool "Publish encrypted BLE telemetry"
+ select BT
+ select BT_PERIPHERAL
+ select BT_SMP
+ default n
+config TD_SLOW_TELEMETRY
+ bool "Inject a slow telemetry consumer"
+ default n
+source "Kconfig.zephyr"

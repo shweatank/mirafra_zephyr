@@ -1,0 +1,5 @@
+mainmenu "Day7 MQTT TLS"
+config TD_MQTT_HOST
+ string "Broker DNS name matching the server certificate"
+ default "mqtt.example.com"
+source "Kconfig.zephyr"

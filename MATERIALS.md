@@ -53,3 +53,15 @@ Original presentation, code-archive and teaching-note files gathered for this re
 The MCUboot integration archive is a source-only copy. Its embedded Git history bundle was removed and its README now points to this repository.
 
 The comprehensive archive omits the TF-M PEM private key and documents local signing-key setup. Code, configuration and presentations remain included.
+
+
+## Day 7 — firmware security, updates and capstone
+
+14 independent application folders, shared adapters, Ztest/host tests, build tools,
+and a map for all 27 code/command slides. See [validation scope](examples/day-07/VALIDATION.md).
+
+| File | Repository path | Bytes |
+| --- | --- | --- |
+| TechDhaba_Zephyr_Day7.pptx | [presentations/day-07/TechDhaba_Zephyr_Day7.pptx](presentations/day-07/TechDhaba_Zephyr_Day7.pptx) | 384,057 |
+| TechDhaba_Zephyr_Day7_Slides_and_Notes.md | [notes/day-07/TechDhaba_Zephyr_Day7_Slides_and_Notes.md](notes/day-07/TechDhaba_Zephyr_Day7_Slides_and_Notes.md) | 108,220 |
+| TechDhaba_Zephyr_Day7_Examples.zip | [downloads/TechDhaba_Zephyr_Day7_Examples.zip](downloads/TechDhaba_Zephyr_Day7_Examples.zip) | 65,743 |
