@@ -1,0 +1,8 @@
+description: Synthetic two-register I2C peripheral for TechDhaba training
+compatible: "techdhaba,training-register"
+include: i2c-device.yaml
+properties:
+  sample-value:
+    type: int
+    default: 42
+    description: Initial unsigned sample byte used by the emulator only

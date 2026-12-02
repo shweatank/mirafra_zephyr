@@ -1,0 +1,4 @@
+&i2c0 {
+ td_reg0: reg@20 { compatible = "techdhaba,training-register"; reg = <0x20>; sample-value = <42>; };
+ td_reg1: reg@21 { compatible = "techdhaba,training-register"; reg = <0x21>; sample-value = <17>; };
+};

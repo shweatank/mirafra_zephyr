@@ -1,0 +1,32 @@
+slide,title,source
+10,Describe the peripheral with a binding,"common/dts/bindings/misc/techdhaba,training-register.yaml"
+11,Create two device instances in Devicetree,01_custom_i2c_driver/boards/native_sim_native_64.overlay
+12,Separate configuration from mutable data,common/drivers/td_reg.c
+13,Register every enabled device instance,common/drivers/td_reg.c
+15,Commit output after the operation succeeds,common/drivers/td_reg.c
+18,Enable PM after initialization succeeds,common/drivers/td_reg.c
+20,Validate the emulated transaction shape,common/emul/td_reg_emul.c
+21,Inject a failure for the next transaction,common/emul/td_reg_emul.c
+23,Check output preservation under a bus error,tests/driver/src/main.c
+27,Keep the GPIO callback short,02_gpio_deferred/src/main.c
+28,Drain the count with one atomic exchange,02_gpio_deferred/src/main.c
+31,Reserve the FIFO link inside each slab block,03_slab_fifo/src/main.c
+32,Return each consumed block to its pool,03_slab_fifo/src/main.c
+35,Publish bytes and then wake the consumer,04_ring_parser/src/main.c
+36,Drain the ring each time the consumer wakes,04_ring_parser/src/main.c
+38,Reject an invalid length before writing payload,common/src/td_policy.c
+40,Copy the snapshot while holding the mutex,05_config_snapshot/src/main.c
+42,Bound total attempts and the backoff delay,06_bounded_retry/src/main.c
+44,Build with the debug options your release supports,09_fault_debug/prj.conf
+46,Break at the operation that owns the failure,tools/day8-debug.gdb
+48,Trigger a controlled fatal path for the lab,09_fault_debug/src/main.c
+49,Configure a supported coredump backend,09_fault_debug/coredump.conf
+50,Decode coredump output with the matching ELF,tools/COREDUMP.md
+51,Expose names and stack information in diagnostics,08_diagnostics/prj.conf
+54,Subtract cycle counters within one wrap interval,07_queue_latency/src/main.c
+56,Feed a watchdog only when progress is recent,11_health_supervisor/src/main.c
+59,Publish only a successful bounded read,12_driver_capstone/src/main.c
+61,Run the same suite through Twister on a normal host,tests/driver/testcase.yaml
+62,Hash release files with an explicit manifest,tools/package_manifest.py
+63,Create and verify a small evidence package,tools/package_manifest.py
+72,Prepare a focused patch for review,tools/REVIEW_CHECKLIST.md

@@ -13,6 +13,7 @@ for TechDhaba training by Prashant Soni.
 | Day 5 interrupts, timers and drivers | [Editable PowerPoint](presentations/day-05/TechDhaba_Zephyr_Day5_Simple.pptx), [PDF](presentations/day-05/TechDhaba_Zephyr_Day5_Simple.pdf), [notes](notes/day-05/TechDhaba_Zephyr_Day5_Masterclass.md) |
 | Day 5 examples for every topic | [26 applications](examples/day-05/all-topics), [code guide](examples/day-05/all-topics/EXAMPLE_CODE_GUIDE.md), [78-section topic map](examples/day-05/all-topics/TOPIC_MAP.csv) |
 | Day 7 firmware security, updates and capstone | [86-slide PowerPoint](presentations/day-07/TechDhaba_Zephyr_Day7.pptx), [14 example applications](examples/day-07), [complete slide notes](notes/day-07/TechDhaba_Zephyr_Day7_Slides_and_Notes.md), [setup and labs](examples/day-07/SETUP.md) |
+| Day 8 advanced drivers, debugging and production readiness | [76-slide PowerPoint](presentations/day-08/TechDhaba_Zephyr_Day8.pptx), [12 example applications](examples/day-08), [slide notes](notes/day-08/TechDhaba_Zephyr_Day8_Slides_and_Notes.md), [code ZIP](downloads/TechDhaba_Zephyr_Day8_Examples.zip), [post draft](notes/day-08/TechDhaba_Zephyr_Day8_Post.md) |
 | Earlier full training decks | [Masterclasses](presentations/masterclasses) |
 | Boot ROM to main | [Boot presentation](presentations/boot), [breakpoint guide](notes/reference/Zephyr_Boot_Breakpoints_Step_by_Step.txt) |
 | zbus, message queue and D-Bus | [zbus presentation](presentations/zbus) |
@@ -72,6 +73,11 @@ gcc -std=c11 -Wall -Wextra -Werror examples/day-05/all-topics/tests/rx_pool_test
 That test passed when assembling this repository. It does not test Zephyr scheduling,
 interrupts, DMA or a UART driver. Firmware builds, flashing and physical timing
 remain subject to the project-level validation notes.
+
+Day 8's 12 default applications were independently built and run on Zephyr v4.2.0
+`native_sim/native/64`. Both native Ztest suites passed (12 cases total), as did
+the portable host/helper checks. Read the [Day 8 validation record](examples/day-08/VALIDATION.md)
+for the recorded outputs and the remaining physical-board exercises.
 
 ## Source and licensing
 

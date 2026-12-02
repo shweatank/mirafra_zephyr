@@ -1,0 +1,9 @@
+build*/
+__pycache__/
+*.pem
+*.key
+*.elf
+*.hex
+*.bin
+*.exe
+*.log

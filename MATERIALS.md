@@ -65,3 +65,18 @@ and a map for all 27 code/command slides. See [validation scope](examples/day-07
 | TechDhaba_Zephyr_Day7.pptx | [presentations/day-07/TechDhaba_Zephyr_Day7.pptx](presentations/day-07/TechDhaba_Zephyr_Day7.pptx) | 384,057 |
 | TechDhaba_Zephyr_Day7_Slides_and_Notes.md | [notes/day-07/TechDhaba_Zephyr_Day7_Slides_and_Notes.md](notes/day-07/TechDhaba_Zephyr_Day7_Slides_and_Notes.md) | 108,220 |
 | TechDhaba_Zephyr_Day7_Examples.zip | [downloads/TechDhaba_Zephyr_Day7_Examples.zip](downloads/TechDhaba_Zephyr_Day7_Examples.zip) | 65,743 |
+
+
+## Day 8 — advanced drivers, debugging and production readiness
+
+76 editable slides with notes, 12 complete applications, a custom I2C driver and emulator,
+12 Ztest cases, four labs, and a map for all 31 code/command slides.
+See [setup](examples/day-08/SETUP.md), [validation](examples/day-08/VALIDATION.md) and
+[browsable source](examples/day-08). The code ZIP contains the same 91 source, configuration, documentation and test-evidence files.
+
+| File | Repository path | Bytes |
+| --- | --- | --- |
+| TechDhaba_Zephyr_Day8.pptx | [presentations/day-08/TechDhaba_Zephyr_Day8.pptx](presentations/day-08/TechDhaba_Zephyr_Day8.pptx) | 320,429 |
+| TechDhaba_Zephyr_Day8_Slides_and_Notes.md | [notes/day-08/TechDhaba_Zephyr_Day8_Slides_and_Notes.md](notes/day-08/TechDhaba_Zephyr_Day8_Slides_and_Notes.md) | 68,837 |
+| TechDhaba_Zephyr_Day8_Examples.zip | [downloads/TechDhaba_Zephyr_Day8_Examples.zip](downloads/TechDhaba_Zephyr_Day8_Examples.zip) | 57,240 |
+| TechDhaba_Zephyr_Day8_Post.md | [notes/day-08/TechDhaba_Zephyr_Day8_Post.md](notes/day-08/TechDhaba_Zephyr_Day8_Post.md) | 3,198 |

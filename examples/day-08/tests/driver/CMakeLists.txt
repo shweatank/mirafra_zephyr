@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.20.0)
+list(APPEND DTS_ROOT ${CMAKE_CURRENT_SOURCE_DIR}/../../common)
+find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
+project(td_day8_test_driver)
+target_include_directories(app PRIVATE ../../common/include)
+target_sources(app PRIVATE src/main.c)
+target_sources(app PRIVATE ../../common/drivers/td_reg.c ../../common/emul/td_reg_emul.c)

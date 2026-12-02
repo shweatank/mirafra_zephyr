@@ -1,0 +1,8 @@
+Zephyr v4.2.0 | native_sim/native/64 | EXTRA_CONF_FILE=fatal.conf
+Build: exit 0
+Run: expected exit 1
+
+*** Booting Zephyr OS build v4.2.0 ***
+Day8 fault lab: attach GDB and break at fault_site
+@ WEST_TOPDIR/examples/day-08/09_fault_debug/src/main.c:5
+Exiting due to fatal error

@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-02",
+  "zephyr_tag": "v4.2.0",
+  "zephyr_commit": "413b789deb391d3a37d06b463288a5fe765ee57e",
+  "target": "native_sim/native/64",
+  "toolchain": "host",
+  "results": [
+    {
+      "app": "01_custom_i2c_driver",
+      "build_pass": true,
+      "exit_code": 0,
+      "output": "*** Booting Zephyr OS build v4.2.0 ***\ninstance=0 rc=0 sample=42\ninstance=1 rc=0 sample=17\n\nStopped at 3.010s\n"
+    },
+    {
+      "app": "02_gpio_deferred",
+      "build_pass": true,
+      "exit_code": 0,
+      "output": "*** Booting Zephyr OS build v4.2.0 ***\nworker context=0 drained=1 total=1\nworker context=0 drained=1 total=2\nworker context=0 drained=1 total=3\nworker context=0 drained=1 total=4\nworker context=0 drained=1 total=5\nworker context=0 drained=1 total=6\nworker context=0 drained=1 total=7\nworker context=0 drained=1 total=8\nworker context=0 drained=1 total=9\nworker context=0 drained=1 total=10\nedges retained=10 pending=0\n\nStopped at 3.010s\n"
+    },
+    {
+      "app": "03_slab_fifo",
+      "build_pass": true,
+      "exit_code": 0,
+      "output": "*** Booting Zephyr OS build v4.2.0 ***\nconsume seq=0\nconsume seq=1\nconsume seq=2\nconsume seq=3\nconsume seq=4\nconsume seq=5\nconsume seq=6\nconsume seq=7\nconsume seq=8\nconsume seq=9\nconsume seq=10\nconsume seq=11\nfree blocks=4 expected=4\n\nStopped at 3.010s\n"
+    },
+    {
+      "app": "04_ring_parser",
+      "build_pass": true,
+      "exit_code": 0,
+      "output": "*** Booting Zephyr OS build v4.2.0 ***\nframe length=2 sample=42\n\nStopped at 3.010s\n"
+    },
+    {
+      "app": "05_config_snapshot",
+      "build_pass": true,
+      "exit_code": 0,
+      "output": "*** Booting Zephyr OS build v4.2.0 ***\nvalid update=0 invalid update=-22\nsnapshot period=200 threshold=17\nsnapshot period=200 threshold=17\nsnapshot period=200 threshold=17\nsnapshot period=200 threshold=17\nsnapshot period=200 threshold=17\nsnapshot period=200 threshold=17\n\nStopped at 3.010s\n"
+    },
+    {
+      "app": "06_bounded_retry",
+      "build_pass": true,
+      "exit_code": 0,
+      "output": "*** Booting Zephyr OS build v4.2.0 ***\nattempt=1 rc=-5\nattempt=2 rc=-5\nattempt=3 rc=0\nfinal rc=0\n\nStopped at 3.010s\n"
+    },
+    {
+      "app": "07_queue_latency",
+      "build_pass": true,
+      "exit_code": 0,
+      "output": "*** Booting Zephyr OS build v4.2.0 ***\nsamples=20 cycles min=0 max=0 mean=0\nmax_us=0 (scheduler + queue + instrumentation, not ISR latency)\n\nStopped at 3.010s\n"
+    },
+    {
+      "app": "08_diagnostics",
+      "build_pass": true,
+      "exit_code": 0,
+      "output": "*** Booting Zephyr OS build v4.2.0 ***\n[00:00:00.000,000] \u001b[0m<inf> day8_diag: work item 0\u001b[0m\n[00:00:00.020,000] \u001b[0m<inf> day8_diag: work item 1\u001b[0m\n[00:00:00.040,000] \u001b[0m<inf> day8_diag: work item 2\u001b[0m\n[00:00:00.060,000] \u001b[0m<inf> day8_diag: stack inspection rc=0 unused=1496\u001b[0m\n[00:00:00.060,000] \u001b[0m<inf> day8_diag: Preserve ELF, map, config and logs for this build\u001b[0m\n\nStopped at 3.010s\n"
+    },
+    {
+      "app": "09_fault_debug",
+      "build_pass": true,
+      "exit_code": 0,
+      "output": "*** Booting Zephyr OS build v4.2.0 ***\nDay8 fault lab: attach GDB and break at fault_site\nfatal injection disabled; use fatal.conf for the experiment\n\nStopped at 3.010s\n"
+    },
+    {
+      "app": "10_driver_runtime_pm",
+      "build_pass": true,
+      "exit_code": 0,
+      "output": "*** Booting Zephyr OS build v4.2.0 ***\nread rc=0 value=42 PM rc=0 state=1\nread rc=0 value=42 PM rc=0 state=1\nread rc=0 value=42 PM rc=0 state=1\n\nStopped at 3.010s\n"
+    },
+    {
+      "app": "11_health_supervisor",
+      "build_pass": true,
+      "exit_code": 0,
+      "output": "*** Booting Zephyr OS build v4.2.0 ***\nsupervisor would feed watchdog at 110 ms\nsupervisor would feed watchdog at 220 ms\nsupervisor would feed watchdog at 330 ms\nsupervisor would feed watchdog at 440 ms\nsupervisor withholds watchdog feed at 550 ms\nsupervisor withholds watchdog feed at 660 ms\nsupervisor withholds watchdog feed at 770 ms\nsupervisor withholds watchdog feed at 880 ms\n\nStopped at 3.010s\n"
+    },
+    {
+      "app": "12_driver_capstone",
+      "build_pass": true,
+      "exit_code": 0,
+      "output": "*** Booting Zephyr OS build v4.2.0 ***\nsample seq=1 value=42\nsample seq=2 value=42\nsample seq=3 value=42\nsample seq=4 value=42\nsample seq=5 value=42\nsample seq=6 value=42\nsample seq=7 value=42\nsample seq=8 value=42\nsample seq=9 value=42\nsample seq=10 value=42\ncapstone errors=0 dropped=0\n\nStopped at 3.010s\n"
+    },
+    {
+      "app": "tests/driver",
+      "build_pass": true,
+      "exit_code": 0,
+      "output": "[00:00:00.000,000] \u001b[0m<inf> emul: Registering 2 emulator(s) for i2c@100\u001b[0m\n[00:00:00.000,000] \u001b[0m<inf> i2c_emul_ctlr: Register emulator 'reg@20' at I2C addr 20\u001b[0m\n[00:00:00.000,000] \u001b[0m<inf> i2c_emul_ctlr: Register emulator 'reg@21' at I2C addr 21\u001b[0m\n*** Booting Zephyr OS build v4.2.0 ***\nRunning TESTSUITE driver\n===================================================================\nSTART - test_error_preserves_output\n PASS - test_error_preserves_output in 0.000 seconds\n===================================================================\nSTART - test_null_output\n PASS - test_null_output in 0.000 seconds\n===================================================================\nSTART - test_pm_balanced_after_error\n PASS - test_pm_balanced_after_error in 0.000 seconds\n===================================================================\nSTART - test_ready\n PASS - test_ready in 0.000 seconds\n===================================================================\nSTART - test_two_instances\n PASS - test_two_instances in 0.000 seconds\n===================================================================\nSTART - test_value\n PASS - test_value in 0.000 seconds\n===================================================================\nTESTSUITE driver succeeded\n\n------ TESTSUITE SUMMARY START ------\n\nSUITE PASS - 100.00% [driver]: pass = 6, fail = 0, skip = 0, total = 6 duration = 0.000 seconds\n - PASS - [driver.test_error_preserves_output] duration = 0.000 seconds\n - PASS - [driver.test_null_output] duration = 0.000 seconds\n - PASS - [driver.test_pm_balanced_after_error] duration = 0.000 seconds\n - PASS - [driver.test_ready] duration = 0.000 seconds\n - PASS - [driver.test_two_instances] duration = 0.000 seconds\n - PASS - [driver.test_value] duration = 0.000 seconds\n\n------ TESTSUITE SUMMARY END ------\n\n===================================================================\nPROJECT EXECUTION SUCCESSFUL\n"
+    },
+    {
+      "app": "tests/policy",
+      "build_pass": true,
+      "exit_code": 0,
+      "output": "*** Booting Zephyr OS build v4.2.0 ***\nRunning TESTSUITE policy\n===================================================================\nSTART - test_bad_check\n PASS - test_bad_check in 0.000 seconds\n===================================================================\nSTART - test_config_rejects\n PASS - test_config_rejects in 0.000 seconds\n===================================================================\nSTART - test_fragmented_frame\n PASS - test_fragmented_frame in 0.000 seconds\n===================================================================\nSTART - test_heartbeat_wrap\n PASS - test_heartbeat_wrap in 0.000 seconds\n===================================================================\nSTART - test_oversize\n PASS - test_oversize in 0.000 seconds\n===================================================================\nSTART - test_retry_limit\n PASS - test_retry_limit in 0.000 seconds\n===================================================================\nTESTSUITE policy succeeded\n\n------ TESTSUITE SUMMARY START ------\n\nSUITE PASS - 100.00% [policy]: pass = 6, fail = 0, skip = 0, total = 6 duration = 0.000 seconds\n - PASS - [policy.test_bad_check] duration = 0.000 seconds\n - PASS - [policy.test_config_rejects] duration = 0.000 seconds\n - PASS - [policy.test_fragmented_frame] duration = 0.000 seconds\n - PASS - [policy.test_heartbeat_wrap] duration = 0.000 seconds\n - PASS - [policy.test_oversize] duration = 0.000 seconds\n - PASS - [policy.test_retry_limit] duration = 0.000 seconds\n\n------ TESTSUITE SUMMARY END ------\n\n===================================================================\nPROJECT EXECUTION SUCCESSFUL\n"
+    }
+  ]
+}
