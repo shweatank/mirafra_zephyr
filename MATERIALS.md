@@ -80,3 +80,17 @@ See [setup](examples/day-08/SETUP.md), [validation](examples/day-08/VALIDATION.m
 | TechDhaba_Zephyr_Day8_Slides_and_Notes.md | [notes/day-08/TechDhaba_Zephyr_Day8_Slides_and_Notes.md](notes/day-08/TechDhaba_Zephyr_Day8_Slides_and_Notes.md) | 68,837 |
 | TechDhaba_Zephyr_Day8_Examples.zip | [downloads/TechDhaba_Zephyr_Day8_Examples.zip](downloads/TechDhaba_Zephyr_Day8_Examples.zip) | 57,240 |
 | TechDhaba_Zephyr_Day8_Post.md | [notes/day-08/TechDhaba_Zephyr_Day8_Post.md](notes/day-08/TechDhaba_Zephyr_Day8_Post.md) | 3,198 |
+
+
+## Custom STM32F407 USART2 register driver
+
+Independent Zephyr v4.2.0 module with its own API, Devicetree binding,
+register core, RX interrupt, bounded queue, finite TX, two samples and 14 native
+Ztest cases. Both samples build for `stm32f4_disco`; no physical board test is claimed.
+
+| Material | Repository path |
+| --- | --- |
+| Driver and samples | [examples/custom-drivers/stm32f407_uart](examples/custom-drivers/stm32f407_uart) |
+| Register/code walkthrough | [DRIVER_WALKTHROUGH.md](examples/custom-drivers/stm32f407_uart/docs/DRIVER_WALKTHROUGH.md) |
+| Build/test scope | [VALIDATION.md](examples/custom-drivers/stm32f407_uart/VALIDATION.md) |
+| Complete source ZIP (42259 bytes, 32 files) | [TechDhaba_STM32F407_Custom_UART_Driver.zip](downloads/TechDhaba_STM32F407_Custom_UART_Driver.zip) |

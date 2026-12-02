@@ -1,0 +1,69 @@
+*** Booting Zephyr OS build v4.2.0 ***
+Running TESTSUITE uart_core
+===================================================================
+START - test_16mhz_9600_rounding
+ PASS - test_16mhz_9600_rounding in 0.000 seconds
+===================================================================
+START - test_42mhz_115200
+ PASS - test_42mhz_115200 in 0.000 seconds
+===================================================================
+START - test_baud_rejection_preserves_output
+ PASS - test_baud_rejection_preserves_output in 0.000 seconds
+===================================================================
+START - test_each_corruption_flag_marks_byte_bad
+ PASS - test_each_corruption_flag_marks_byte_bad in 0.000 seconds
+===================================================================
+START - test_error_without_rxne_has_no_byte
+ PASS - test_error_without_rxne_has_no_byte in 0.000 seconds
+===================================================================
+START - test_invalid_baud_arguments
+ PASS - test_invalid_baud_arguments in 0.000 seconds
+===================================================================
+START - test_invalid_start_does_not_touch_hardware
+ PASS - test_invalid_start_does_not_touch_hardware in 0.000 seconds
+===================================================================
+START - test_no_event_preserves_output_and_does_not_read_dr
+ PASS - test_no_event_preserves_output_and_does_not_read_dr in 0.000 seconds
+===================================================================
+START - test_ore_preserves_existing_rdr_byte
+ PASS - test_ore_preserves_existing_rdr_byte in 0.000 seconds
+===================================================================
+START - test_oversampling_and_brr_limits
+ PASS - test_oversampling_and_brr_limits in 0.000 seconds
+===================================================================
+START - test_rx_reads_sr_before_dr_and_consumes_once
+ PASS - test_rx_reads_sr_before_dr_and_consumes_once in 0.000 seconds
+===================================================================
+START - test_start_disables_before_brr_and_enables_last
+ PASS - test_start_disables_before_brr_and_enables_last in 0.000 seconds
+===================================================================
+START - test_tx_wait_does_not_write_or_read_dr
+ PASS - test_tx_wait_does_not_write_or_read_dr in 0.000 seconds
+===================================================================
+START - test_txe_is_distinct_from_wire_completion
+ PASS - test_txe_is_distinct_from_wire_completion in 0.000 seconds
+===================================================================
+TESTSUITE uart_core succeeded
+
+------ TESTSUITE SUMMARY START ------
+
+SUITE PASS - 100.00% [uart_core]: pass = 14, fail = 0, skip = 0, total = 14 duration = 0.000 seconds
+ - PASS - [uart_core.test_16mhz_9600_rounding] duration = 0.000 seconds
+ - PASS - [uart_core.test_42mhz_115200] duration = 0.000 seconds
+ - PASS - [uart_core.test_baud_rejection_preserves_output] duration = 0.000 seconds
+ - PASS - [uart_core.test_each_corruption_flag_marks_byte_bad] duration = 0.000 seconds
+ - PASS - [uart_core.test_error_without_rxne_has_no_byte] duration = 0.000 seconds
+ - PASS - [uart_core.test_invalid_baud_arguments] duration = 0.000 seconds
+ - PASS - [uart_core.test_invalid_start_does_not_touch_hardware] duration = 0.000 seconds
+ - PASS - [uart_core.test_no_event_preserves_output_and_does_not_read_dr] duration = 0.000 seconds
+ - PASS - [uart_core.test_ore_preserves_existing_rdr_byte] duration = 0.000 seconds
+ - PASS - [uart_core.test_oversampling_and_brr_limits] duration = 0.000 seconds
+ - PASS - [uart_core.test_rx_reads_sr_before_dr_and_consumes_once] duration = 0.000 seconds
+ - PASS - [uart_core.test_start_disables_before_brr_and_enables_last] duration = 0.000 seconds
+ - PASS - [uart_core.test_tx_wait_does_not_write_or_read_dr] duration = 0.000 seconds
+ - PASS - [uart_core.test_txe_is_distinct_from_wire_completion] duration = 0.000 seconds
+
+------ TESTSUITE SUMMARY END ------
+
+===================================================================
+PROJECT EXECUTION SUCCESSFUL

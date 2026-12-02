@@ -1,0 +1,35 @@
+# SPDX-License-Identifier: Apache-2.0
+description: |
+  TechDhaba custom STM32F407 USART device, fixed 8N1, oversampling 16.
+  This compatible selects an independent custom API, not the Zephyr UART API.
+  Do not retain st,stm32-usart or st,stm32-uart as fallback compatibles.
+
+compatible: "techdhaba,stm32f407-uart"
+
+include: [base.yaml, pinctrl-device.yaml, reset-device.yaml]
+
+properties:
+  reg:
+    required: true
+  interrupts:
+    required: true
+  clocks:
+    required: true
+  resets:
+    required: true
+  pinctrl-0:
+    required: true
+  pinctrl-names:
+    required: true
+  current-speed:
+    type: int
+    required: true
+    description: Initial baud rate, validated against the actual APB clock.
+  rx-buffer-size:
+    type: int
+    default: 128
+    description: Per-instance software RX capacity in bytes, range 1 to 4096.
+  max-baud-error-ppm:
+    type: int
+    default: 20000
+    description: Maximum local divider quantization error, in parts per million.

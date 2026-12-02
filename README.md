@@ -14,6 +14,7 @@ for TechDhaba training by Prashant Soni.
 | Day 5 examples for every topic | [26 applications](examples/day-05/all-topics), [code guide](examples/day-05/all-topics/EXAMPLE_CODE_GUIDE.md), [78-section topic map](examples/day-05/all-topics/TOPIC_MAP.csv) |
 | Day 7 firmware security, updates and capstone | [86-slide PowerPoint](presentations/day-07/TechDhaba_Zephyr_Day7.pptx), [14 example applications](examples/day-07), [complete slide notes](notes/day-07/TechDhaba_Zephyr_Day7_Slides_and_Notes.md), [setup and labs](examples/day-07/SETUP.md) |
 | Day 8 advanced drivers, debugging and production readiness | [76-slide PowerPoint](presentations/day-08/TechDhaba_Zephyr_Day8.pptx), [12 example applications](examples/day-08), [slide notes](notes/day-08/TechDhaba_Zephyr_Day8_Slides_and_Notes.md), [code ZIP](downloads/TechDhaba_Zephyr_Day8_Examples.zip), [post draft](notes/day-08/TechDhaba_Zephyr_Day8_Post.md) |
+| Custom STM32F407 USART2 driver | [Register-level driver module](examples/custom-drivers/stm32f407_uart), [wiring/build guide](examples/custom-drivers/stm32f407_uart/docs/SETUP_AND_WIRING.md), [code walkthrough](examples/custom-drivers/stm32f407_uart/docs/DRIVER_WALKTHROUGH.md), [complete ZIP](downloads/TechDhaba_STM32F407_Custom_UART_Driver.zip) |
 | Earlier full training decks | [Masterclasses](presentations/masterclasses) |
 | Boot ROM to main | [Boot presentation](presentations/boot), [breakpoint guide](notes/reference/Zephyr_Boot_Breakpoints_Step_by_Step.txt) |
 | zbus, message queue and D-Bus | [zbus presentation](presentations/zbus) |

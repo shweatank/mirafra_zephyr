@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-02",
+  "zephyr": "v4.2.0",
+  "zephyr_commit": "413b789deb391d3a37d06b463288a5fe765ee57e",
+  "modules": {
+    "cmsis": "512cc7e895e8491696b61f7ba8066b4a182569b8",
+    "cmsis_6": "06d952b6713a2ca41c9224a62075e4059402a151",
+    "hal_stm32": "1e753266ddfb4b07a8a0b1ec566e9637ea45d5ef"
+  },
+  "arm_compiler": "GNU Arm Embedded GCC 14.2.1",
+  "arm_board": "stm32f4_disco",
+  "native_target": "native_sim/native/64",
+  "native_tests": {
+    "pass": 14,
+    "fail": 0,
+    "skip": 0,
+    "run_exit": 0
+  },
+  "samples": [
+    {
+      "name": "echo",
+      "build_exit": 0,
+      "flash_bytes": 26412,
+      "ram_region_bytes": 5824,
+      "artifacts": [
+        {
+          "name": "zephyr.elf",
+          "bytes": 619156,
+          "sha256": "a35af2730ae218f9736460ca393b01135b9deb55a96fca996e2b5a99fd301983"
+        },
+        {
+          "name": "zephyr.hex",
+          "bytes": 74390,
+          "sha256": "86ed13b6a0cccd52c6e7a2da0ecca87b19825b935c3b9ce2eadef8dde0d760ba"
+        },
+        {
+          "name": "zephyr.bin",
+          "bytes": 26412,
+          "sha256": "a41db5ac408550a0f1dd2b7499b4cbb1fe266459206b65dd524f1cb952e01a1b"
+        }
+      ]
+    },
+    {
+      "name": "loopback",
+      "build_exit": 0,
+      "flash_bytes": 22932,
+      "ram_region_bytes": 5824,
+      "artifacts": [
+        {
+          "name": "zephyr.elf",
+          "bytes": 593976,
+          "sha256": "a0fd49ad78ab46324dff11338795ddaa09eb0e9ded472d4fcf90e2150617a51a"
+        },
+        {
+          "name": "zephyr.hex",
+          "bytes": 64609,
+          "sha256": "69f9dea4adc807b46cee2390efc1ef934241ad29a182f3349c41c02dbb125271"
+        },
+        {
+          "name": "zephyr.bin",
+          "bytes": 22932,
+          "sha256": "af509568afd5ff7afa289f8f812381783357fb3bbd18ba0628689bef532d8ba6"
+        }
+      ]
+    }
+  ],
+  "hardware_executed": false
+}
