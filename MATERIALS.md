@@ -94,3 +94,19 @@ Ztest cases. Both samples build for `stm32f4_disco`; no physical board test is c
 | Register/code walkthrough | [DRIVER_WALKTHROUGH.md](examples/custom-drivers/stm32f407_uart/docs/DRIVER_WALKTHROUGH.md) |
 | Build/test scope | [VALIDATION.md](examples/custom-drivers/stm32f407_uart/VALIDATION.md) |
 | Complete source ZIP (42259 bytes, 32 files) | [TechDhaba_STM32F407_Custom_UART_Driver.zip](downloads/TechDhaba_STM32F407_Custom_UART_Driver.zip) |
+
+
+## Simple custom STM32F407 GPIO driver and presentation
+
+Two small examples: blink the PD12 green LED, then read the PA0 button.
+The custom GPIO backend uses direct register access under the standard Zephyr API.
+Both samples build for Zephyr v4.2.0 `stm32f4_disco`; all 12 native register-core
+tests pass. Physical-board checks remain in [VALIDATION.md](examples/custom-drivers/stm32f407_gpio/VALIDATION.md).
+
+| Material | Repository path | Bytes |
+| --- | --- | --- |
+| TechDhaba_STM32F407_Custom_GPIO_Simple.pptx | [presentations/custom-drivers/TechDhaba_STM32F407_Custom_GPIO_Simple.pptx](presentations/custom-drivers/TechDhaba_STM32F407_Custom_GPIO_Simple.pptx) | 150,951 |
+| TechDhaba_STM32F407_Custom_GPIO_Slide_Notes.md | [notes/custom-drivers/TechDhaba_STM32F407_Custom_GPIO_Slide_Notes.md](notes/custom-drivers/TechDhaba_STM32F407_Custom_GPIO_Slide_Notes.md) | 22,270 |
+| TechDhaba_STM32F407_Custom_GPIO_Complete.zip | [downloads/TechDhaba_STM32F407_Custom_GPIO_Complete.zip](downloads/TechDhaba_STM32F407_Custom_GPIO_Complete.zip) | 163,392 |
+
+The complete ZIP includes 27 code/config/test/documentation files, the PowerPoint, slide notes, editable content JSON and a short README.

@@ -1,0 +1,61 @@
+*** Booting Zephyr OS build v4.2.0 ***
+Running TESTSUITE gpio_core
+===================================================================
+START - test_clear_pd12_preserves_other_outputs
+ PASS - test_clear_pd12_preserves_other_outputs in 0.000 seconds
+===================================================================
+START - test_disconnect_selects_analog_and_no_pull
+ PASS - test_disconnect_selects_analog_and_no_pull in 0.000 seconds
+===================================================================
+START - test_input_configuration_preserves_neighbor_pins
+ PASS - test_input_configuration_preserves_neighbor_pins in 0.000 seconds
+===================================================================
+START - test_invalid_configuration_has_no_side_effect
+ PASS - test_invalid_configuration_has_no_side_effect in 0.000 seconds
+===================================================================
+START - test_invalid_pin_has_no_side_effect
+ PASS - test_invalid_pin_has_no_side_effect in 0.000 seconds
+===================================================================
+START - test_masked_write_sets_and_clears_in_one_access
+ PASS - test_masked_write_sets_and_clears_in_one_access in 0.000 seconds
+===================================================================
+START - test_output_preloads_latch_before_mode
+ PASS - test_output_preloads_latch_before_mode in 0.000 seconds
+===================================================================
+START - test_output_type_and_speed_affect_only_its_fields
+ PASS - test_output_type_and_speed_affect_only_its_fields in 0.000 seconds
+===================================================================
+START - test_read_uses_idr
+ PASS - test_read_uses_idr in 0.000 seconds
+===================================================================
+START - test_set_pd12_preserves_other_outputs
+ PASS - test_set_pd12_preserves_other_outputs in 0.000 seconds
+===================================================================
+START - test_toggle_changes_only_the_selected_pin
+ PASS - test_toggle_changes_only_the_selected_pin in 0.000 seconds
+===================================================================
+START - test_zero_mask_does_not_access_hardware
+ PASS - test_zero_mask_does_not_access_hardware in 0.000 seconds
+===================================================================
+TESTSUITE gpio_core succeeded
+
+------ TESTSUITE SUMMARY START ------
+
+SUITE PASS - 100.00% [gpio_core]: pass = 12, fail = 0, skip = 0, total = 12 duration = 0.000 seconds
+ - PASS - [gpio_core.test_clear_pd12_preserves_other_outputs] duration = 0.000 seconds
+ - PASS - [gpio_core.test_disconnect_selects_analog_and_no_pull] duration = 0.000 seconds
+ - PASS - [gpio_core.test_input_configuration_preserves_neighbor_pins] duration = 0.000 seconds
+ - PASS - [gpio_core.test_invalid_configuration_has_no_side_effect] duration = 0.000 seconds
+ - PASS - [gpio_core.test_invalid_pin_has_no_side_effect] duration = 0.000 seconds
+ - PASS - [gpio_core.test_masked_write_sets_and_clears_in_one_access] duration = 0.000 seconds
+ - PASS - [gpio_core.test_output_preloads_latch_before_mode] duration = 0.000 seconds
+ - PASS - [gpio_core.test_output_type_and_speed_affect_only_its_fields] duration = 0.000 seconds
+ - PASS - [gpio_core.test_read_uses_idr] duration = 0.000 seconds
+ - PASS - [gpio_core.test_set_pd12_preserves_other_outputs] duration = 0.000 seconds
+ - PASS - [gpio_core.test_toggle_changes_only_the_selected_pin] duration = 0.000 seconds
+ - PASS - [gpio_core.test_zero_mask_does_not_access_hardware] duration = 0.000 seconds
+
+------ TESTSUITE SUMMARY END ------
+
+===================================================================
+PROJECT EXECUTION SUCCESSFUL
