@@ -1,0 +1,11 @@
+/* Alternative observer definition: replace the normal subscriber. */
+ZBUS_MSG_SUBSCRIBER_DEFINE(sample_sub); /* Queues payload snapshots. */
+/* Add CONFIG_ZBUS_MSG_SUBSCRIBER=y to prj.conf. */
+/* Keep sample_sub in the channel observer list. */
+const struct zbus_channel *chan; /* Identifies the publication channel. */
+struct sample m; /* Receives a snapshot, not a later channel read. */
+int rc = zbus_sub_wait_msg(&sample_sub, &chan, &m, K_FOREVER);
+if (rc == 0) { /* Only use initialized payload after success. */
+    printk("snapshot seq=%u\n", m.seq); /* Compare with producer. */
+}
+/* This is a replacement recipe, not a standalone translation unit. */

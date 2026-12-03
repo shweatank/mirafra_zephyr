@@ -1,0 +1,13 @@
+/* Adaptation template: use an existing controller label. */
+&i2c_bus_label { /* Modify an existing node using its actual source label. */
+    status = "okay"; /* Enable this node in the generated hardware description. */
+    clock-frequency = <100000>; /* Request a 100 kHz I2C bus frequency. */
+    room_sensor: temperature@48 { /* Open the named node or property scope. */
+        compatible = "ti,tmp102"; /* Select the driver family and matching binding. */
+        reg = <0x48>; /* Describe the child address in its parent bus space. */
+    }; /* Close this Devicetree scope. */
+}; /* Close this Devicetree scope. */
+
+/ { /* Open the named node or property scope. */
+    aliases { ambient-temp = &room_sensor; }; /* Define application-facing hardware role names. */
+}; /* Close this Devicetree scope. */

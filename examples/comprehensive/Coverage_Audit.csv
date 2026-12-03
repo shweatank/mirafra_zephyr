@@ -1,0 +1,236 @@
+topic_id,module,topic,slide,explanation,example,project,status,integration_lab,integration_execution
+01.01,1,What Zephyr is and where it fits.,6,Detailed_Handbook.md: 01.01,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+01.02,1,Bare metal versus RTOS versus embedded Linux.,7,Detailed_Handbook.md: 01.02,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+01.03,1,Zephyr architecture and major subsystems.,8,Detailed_Handbook.md: 01.03,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+01.04,1,"Kernel, drivers, services, middleware, and applications.",9,Detailed_Handbook.md: 01.04,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+01.05,1,Upstream Zephyr versus vendor SDK distributions.,10,Detailed_Handbook.md: 01.05,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+01.06,1,"Release selection, compatibility, and long-term maintenance.",11,Detailed_Handbook.md: 01.06,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+02.01,2,"Host dependencies, Python virtual environments, and Zephyr SDK.",14,Detailed_Handbook.md: 02.01,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+02.02,2,"west workspace, manifests, projects, and modules.",15,Detailed_Handbook.md: 02.02,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+02.03,2,"west init, update, list, build, flash, debug, and export.",16,Detailed_Handbook.md: 02.03,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+02.04,2,Out-of-tree application structure.,17,Detailed_Handbook.md: 02.04,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+02.05,2,"CMakeLists.txt, prj.conf, app.overlay, and board configuration.",18,Detailed_Handbook.md: 02.05,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+02.06,2,"Clean builds, build directories, and troubleshooting installation.",19,Detailed_Handbook.md: 02.06,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+02.07,2,Understanding generated build artifacts.,20,Detailed_Handbook.md: 02.07,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+03.01,3,"CMake, Ninja, Kconfig, and devicetree responsibilities.",23,Detailed_Handbook.md: 03.01,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+03.02,3,"Kconfig types, dependencies, defaults, select, and imply.",24,Detailed_Handbook.md: 03.02,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+03.03,3,menuconfig and generated .config.,25,Detailed_Handbook.md: 03.03,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+03.04,3,Application-specific Kconfig options.,26,Detailed_Handbook.md: 03.04,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+03.05,3,Configuration fragments and overlays.,27,Detailed_Handbook.md: 03.05,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+03.06,3,"Preprocessing, compilation, linking, and ELF generation.",28,Detailed_Handbook.md: 03.06,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+03.07,3,"Generated headers, map files, disassembly, and size analysis.",29,Detailed_Handbook.md: 03.07,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+03.08,3,Inspecting preprocessed output using actual build commands.,30,Detailed_Handbook.md: 03.08,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+03.09,3,Conditional compilation and reproducible configurations.,31,Detailed_Handbook.md: 03.09,D,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+04.01,4,"Nodes, properties, labels, aliases, chosen nodes, and phandles.",34,Detailed_Handbook.md: 04.01,B,projects/02_gpio_dts,Example fragment; project execution tracked separately,,N/A
+04.02,4,"status, compatible, reg, interrupts, and ranges.",35,Detailed_Handbook.md: 04.02,B,projects/02_gpio_dts,Example fragment; project execution tracked separately,,N/A
+04.03,4,Bindings and YAML schemas.,36,Detailed_Handbook.md: 04.03,B,projects/02_gpio_dts,Example fragment; project execution tracked separately,,N/A
+04.04,4,Pinctrl and peripheral pin configuration.,37,Detailed_Handbook.md: 04.04,D,projects/02_gpio_dts,Example fragment; project execution tracked separately,,N/A
+04.05,4,Overlays and generated zephyr.dts.,38,Detailed_Handbook.md: 04.05,B,projects/02_gpio_dts,Example fragment; project execution tracked separately,,N/A
+04.06,4,"DT_NODELABEL, DT_ALIAS, DT_PATH, and DT_CHOSEN.",39,Detailed_Handbook.md: 04.06,B,projects/02_gpio_dts,Example fragment; project execution tracked separately,,N/A
+04.07,4,"DT_PROP, DT_REG_ADDR, and DT_FOREACH-style macros.",40,Detailed_Handbook.md: 04.07,B,projects/02_gpio_dts,Example fragment; project execution tracked separately,,N/A
+04.08,4,"GPIO_DT_SPEC_GET, I2C_DT_SPEC_GET, and SPI_DT_SPEC_GET.",41,Detailed_Handbook.md: 04.08,B,projects/02_gpio_dts,Example fragment; project execution tracked separately,,N/A
+04.09,4,Devicetree errors and device readiness failures.,42,Detailed_Handbook.md: 04.09,B,projects/02_gpio_dts,Example fragment; project execution tracked separately,,N/A
+04.10,4,When to use devicetree versus Kconfig.,43,Detailed_Handbook.md: 04.10,D,projects/02_gpio_dts,Example fragment; project execution tracked separately,,N/A
+05.01,5,Reset vector and architecture startup.,46,Detailed_Handbook.md: 05.01,B,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+05.02,5,"Data initialization, BSS clearing, and stack setup.",47,Detailed_Handbook.md: 05.02,B,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+05.03,5,Kernel initialization and the main thread.,48,Detailed_Handbook.md: 05.03,B,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+05.04,5,Initialization levels and priorities.,49,Detailed_Handbook.md: 05.04,B,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+05.05,5,SYS_INIT and device initialization.,50,Detailed_Handbook.md: 05.05,B,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+05.06,5,Code that executes without being called from main.,51,Detailed_Handbook.md: 05.06,B,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+05.07,5,"Boot ROM, vendor bootloader, MCUboot, and application boundaries.",52,Detailed_Handbook.md: 05.07,B,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+05.08,5,Breakpoints from reset to main.,53,Detailed_Handbook.md: 05.08,B,projects/01_boot,Example fragment; project execution tracked separately,,N/A
+06.01,6,Thread states and lifecycle.,57,Detailed_Handbook.md: 06.01,B,projects/03_threads,Example fragment; project execution tracked separately,,N/A
+06.02,6,K_THREAD_DEFINE and k_thread_create.,58,Detailed_Handbook.md: 06.02,B,projects/21_dynamic_threads,Example fragment; project execution tracked separately,,N/A
+06.03,6,Thread stacks and stack sizing.,59,Detailed_Handbook.md: 06.03,B,projects/21_dynamic_threads,Example fragment; project execution tracked separately,,N/A
+06.04,6,Cooperative versus preemptive priorities.,60,Detailed_Handbook.md: 06.04,D,projects/03_threads,Example fragment; project execution tracked separately,,N/A
+06.05,6,Priority numbering and scheduling rules.,61,Detailed_Handbook.md: 06.05,D,projects/03_threads,Example fragment; project execution tracked separately,,N/A
+06.06,6,"Time slicing, sleeping, yielding, suspension, and termination.",62,Detailed_Handbook.md: 06.06,B,projects/03_threads,Example fragment; project execution tracked separately,,N/A
+06.07,6,Delayed start and thread parameters.,63,Detailed_Handbook.md: 06.07,B,projects/21_dynamic_threads,Example fragment; project execution tracked separately,,N/A
+06.08,6,Starvation and bounded execution.,64,Detailed_Handbook.md: 06.08,B,projects/03_threads,Example fragment; project execution tracked separately,,N/A
+06.09,6,Thread-local state and thread naming.,65,Detailed_Handbook.md: 06.09,B,projects/03_threads,Example fragment; project execution tracked separately,,N/A
+06.10,6,CPU affinity and SMP concepts where supported.,66,Detailed_Handbook.md: 06.10,D,projects/32_spinlock,Example fragment; project execution tracked separately,,N/A
+07.01,7,Mutexes and ownership.,69,Detailed_Handbook.md: 07.01,B,projects/04_mutex,Example fragment; project execution tracked separately,,N/A
+07.02,7,Priority inversion and priority inheritance.,70,Detailed_Handbook.md: 07.02,D,projects/04_mutex,Example fragment; project execution tracked separately,,N/A
+07.03,7,Semaphores: binary and counting.,71,Detailed_Handbook.md: 07.03,B,projects/04_mutex,Example fragment; project execution tracked separately,,N/A
+07.04,7,Events and polling.,72,Detailed_Handbook.md: 07.04,B,projects/17_events,Example fragment; project execution tracked separately,,N/A
+07.05,7,Condition variables.,73,Detailed_Handbook.md: 07.05,B,projects/23_condvar,Example fragment; project execution tracked separately,,N/A
+07.06,7,Atomic operations.,74,Detailed_Handbook.md: 07.06,B,projects/17_events,Example fragment; project execution tracked separately,,N/A
+07.07,7,Spinlocks and interrupt locking.,75,Detailed_Handbook.md: 07.07,B,projects/32_spinlock,Example fragment; project execution tracked separately,,N/A
+07.08,7,"Deadlocks, lock ordering, and timeout design.",76,Detailed_Handbook.md: 07.08,B,projects/04_mutex,Example fragment; project execution tracked separately,,N/A
+07.09,7,Selecting the correct synchronization primitive.,77,Detailed_Handbook.md: 07.09,D,projects/31_poll,Example fragment; project execution tracked separately,,N/A
+07.10,7,Why volatile is not a synchronization mechanism.,78,Detailed_Handbook.md: 07.10,D,projects/17_events,Example fragment; project execution tracked separately,,N/A
+08.01,8,Message queues.,82,Detailed_Handbook.md: 08.01,B,projects/05_msgq,Example fragment; project execution tracked separately,,N/A
+08.02,8,FIFOs and LIFOs.,83,Detailed_Handbook.md: 08.02,B,projects/18_fifo,Example fragment; project execution tracked separately,,N/A
+08.03,8,Pipes.,84,Detailed_Handbook.md: 08.03,B,projects/29_pipe,Example fragment; project execution tracked separately,,N/A
+08.04,8,Ring buffers.,85,Detailed_Handbook.md: 08.04,B,projects/19_ringbuf,Example fragment; project execution tracked separately,,N/A
+08.05,8,Shared buffers and ownership.,86,Detailed_Handbook.md: 08.05,B,projects/18_fifo,Example fragment; project execution tracked separately,,N/A
+08.06,8,Copy-based versus pointer-based communication.,87,Detailed_Handbook.md: 08.06,B,projects/05_msgq,Example fragment; project execution tracked separately,,N/A
+08.07,8,"Backpressure, overflow, and dropped-event accounting.",88,Detailed_Handbook.md: 08.07,B,projects/05_msgq,Example fragment; project execution tracked separately,,N/A
+08.08,8,Producer-consumer design.,89,Detailed_Handbook.md: 08.08,B,projects/05_msgq,Example fragment; project execution tracked separately,,N/A
+08.09,8,"Memory ordering, barriers, and cache coherency.",90,Detailed_Handbook.md: 08.09,D,projects/32_spinlock,Example fragment; project execution tracked separately,,N/A
+08.10,8,ISR-to-thread and thread-to-thread communication.,91,Detailed_Handbook.md: 08.10,B,projects/07_workqueue,Example fragment; project execution tracked separately,,N/A
+09.01,9,"System ticks, uptime, cycles, and timeout APIs.",94,Detailed_Handbook.md: 09.01,B,projects/22_periodic,Example fragment; project execution tracked separately,,N/A
+09.02,9,Relative and absolute timing.,95,Detailed_Handbook.md: 09.02,B,projects/22_periodic,Example fragment; project execution tracked separately,,N/A
+09.03,9,Kernel timers and callback context.,96,Detailed_Handbook.md: 09.03,B,projects/07_workqueue,Example fragment; project execution tracked separately,,N/A
+09.04,9,Workqueues and the system workqueue.,97,Detailed_Handbook.md: 09.04,B,projects/07_workqueue,Example fragment; project execution tracked separately,,N/A
+09.05,9,Delayable work.,98,Detailed_Handbook.md: 09.05,B,projects/25_button,Example fragment; project execution tracked separately,,N/A
+09.06,9,Dedicated workqueues.,99,Detailed_Handbook.md: 09.06,B,projects/07_workqueue,Example fragment; project execution tracked separately,,N/A
+09.07,9,"Work cancellation, synchronization, and coalescing.",100,Detailed_Handbook.md: 09.07,B,projects/25_button,Example fragment; project execution tracked separately,,N/A
+09.08,9,Measuring latency and jitter.,101,Detailed_Handbook.md: 09.08,B,projects/22_periodic,Example fragment; project execution tracked separately,,N/A
+09.09,9,Avoiding drift in periodic applications.,102,Detailed_Handbook.md: 09.09,B,projects/22_periodic,Example fragment; project execution tracked separately,,N/A
+10.01,10,Interrupt registration and priorities.,105,Detailed_Handbook.md: 10.01,D,projects/07_workqueue,Example fragment; project execution tracked separately,,N/A
+10.02,10,ISR execution constraints.,106,Detailed_Handbook.md: 10.02,B,projects/07_workqueue,Example fragment; project execution tracked separately,,N/A
+10.03,10,Normal and zero-latency interrupts.,107,Detailed_Handbook.md: 10.03,D,projects/07_workqueue,Example fragment; project execution tracked separately,,N/A
+10.04,10,Interrupt nesting and latency.,108,Detailed_Handbook.md: 10.04,B,projects/07_workqueue,Example fragment; project execution tracked separately,,N/A
+10.05,10,Deferred processing.,109,Detailed_Handbook.md: 10.05,B,projects/07_workqueue,Example fragment; project execution tracked separately,,N/A
+10.06,10,DMA concepts and Zephyr DMA API.,110,Detailed_Handbook.md: 10.06,B,projects/07_workqueue,Example fragment; project execution tracked separately,upstream_labs/dma,Not executed
+10.07,10,"Buffer lifetime, alignment, and cache maintenance.",111,Detailed_Handbook.md: 10.07,B,projects/07_workqueue,Example fragment; project execution tracked separately,upstream_labs/dma,Not executed
+10.08,10,Completion callbacks and error handling.,112,Detailed_Handbook.md: 10.08,B,projects/07_workqueue,Example fragment; project execution tracked separately,upstream_labs/dma,Not executed
+10.09,10,DMA-driven peripheral pipelines.,113,Detailed_Handbook.md: 10.09,B,projects/07_workqueue,Example fragment; project execution tracked separately,upstream_labs/dma,Not executed
+10.10,10,Architecture- and board-specific limitations.,114,Detailed_Handbook.md: 10.10,D,projects/07_workqueue,Example fragment; project execution tracked separately,upstream_labs/dma,Not executed
+11.01,11,"Static, stack, and heap allocation.",117,Detailed_Handbook.md: 11.01,B,projects/20_memory,Example fragment; project execution tracked separately,,N/A
+11.02,11,k_malloc/k_free and kernel heaps.,118,Detailed_Handbook.md: 11.02,B,projects/20_memory,Example fragment; project execution tracked separately,,N/A
+11.03,11,Memory slabs and fixed-size object allocation.,119,Detailed_Handbook.md: 11.03,B,projects/20_memory,Example fragment; project execution tracked separately,,N/A
+11.04,11,Buffer pools and fragmentation.,120,Detailed_Handbook.md: 11.04,D,projects/20_memory,Example fragment; project execution tracked separately,,N/A
+11.05,11,Stack overflow detection and stack usage.,121,Detailed_Handbook.md: 11.05,B,projects/21_dynamic_threads,Example fragment; project execution tracked separately,,N/A
+11.06,11,"Alignment, structure padding, and packed access risks.",122,Detailed_Handbook.md: 11.06,B,projects/15_ai_review,Example fragment; project execution tracked separately,,N/A
+11.07,11,"MPU, userspace, memory domains, and permissions.",123,Detailed_Handbook.md: 11.07,B,projects/20_memory,Example fragment; project execution tracked separately,upstream_labs/userspace,Not executed
+11.08,11,User versus supervisor execution.,124,Detailed_Handbook.md: 11.08,B,projects/20_memory,Example fragment; project execution tracked separately,upstream_labs/userspace,Not executed
+11.09,11,Memory protection faults and debugging.,125,Detailed_Handbook.md: 11.09,D,projects/13_debug,Example fragment; project execution tracked separately,,N/A
+11.10,11,Shared memory on single-core versus multicore systems.,126,Detailed_Handbook.md: 11.10,B,projects/32_spinlock,Example fragment; project execution tracked separately,upstream_labs/shared_memory,Not executed
+12.01,12,"struct device, device readiness, and initialization.",129,Detailed_Handbook.md: 12.01,B,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+12.02,12,"Driver API tables, immutable configuration, and runtime data.",130,Detailed_Handbook.md: 12.02,B,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+12.03,12,DEVICE_DT_DEFINE and DEVICE_DT_INST_DEFINE.,131,Detailed_Handbook.md: 12.03,B,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+12.04,12,Devicetree instance macros and bindings.,132,Detailed_Handbook.md: 12.04,B,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+12.05,12,Kconfig and CMake integration.,133,Detailed_Handbook.md: 12.05,B,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+12.06,12,Implementing a small custom driver.,134,Detailed_Handbook.md: 12.06,B,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+12.07,12,Interrupt-driven and asynchronous driver behavior.,135,Detailed_Handbook.md: 12.07,B,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+12.08,12,Driver concurrency and error propagation.,136,Detailed_Handbook.md: 12.08,B,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+12.09,12,Device power management integration.,137,Detailed_Handbook.md: 12.09,B,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+12.10,12,Debugging undefined device symbols.,138,Detailed_Handbook.md: 12.10,B,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+12.11,12,Clear separation between application code and a reusable driver.,139,Detailed_Handbook.md: 12.11,B,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+13.01,13,GPIO output and input.,142,Detailed_Handbook.md: 13.01,B,projects/02_gpio_dts,Example fragment; project execution tracked separately,,N/A
+13.02,13,Interrupt-driven buttons and debounce.,143,Detailed_Handbook.md: 13.02,B,projects/25_button,Example fragment; project execution tracked separately,,N/A
+13.03,13,"UART polling, interrupt-driven, and asynchronous APIs.",144,Detailed_Handbook.md: 13.03,B,projects/26_uart_poll,Example fragment; project execution tracked separately,upstream_labs/uart_async,Not executed
+13.04,13,I2C sensor access and bus errors.,145,Detailed_Handbook.md: 13.04,B,projects/08_i2c,Example fragment; project execution tracked separately,,N/A
+13.05,13,SPI transactions and chip-select behavior.,146,Detailed_Handbook.md: 13.05,B,projects/25_button,Example fragment; project execution tracked separately,upstream_labs/spi,Not executed
+13.06,13,ADC sampling.,147,Detailed_Handbook.md: 13.06,B,projects/25_button,Example fragment; project execution tracked separately,upstream_labs/adc,Not executed
+13.07,13,PWM generation.,148,Detailed_Handbook.md: 13.07,B,projects/25_button,Example fragment; project execution tracked separately,upstream_labs/pwm,Not executed
+13.08,13,Counter and hardware timer APIs.,149,Detailed_Handbook.md: 13.08,B,projects/25_button,Example fragment; project execution tracked separately,upstream_labs/counter,Not executed
+13.09,13,Watchdog.,150,Detailed_Handbook.md: 13.09,B,projects/25_button,Example fragment; project execution tracked separately,upstream_labs/watchdog,Not executed
+13.10,13,RTC where supported.,151,Detailed_Handbook.md: 13.10,B,projects/25_button,Example fragment; project execution tracked separately,upstream_labs/rtc,Not executed
+13.11,13,Sensor subsystem and triggers.,152,Detailed_Handbook.md: 13.11,B,projects/25_button,Example fragment; project execution tracked separately,upstream_labs/sensor,Not executed
+13.12,13,I2S/audio concepts and board-dependent examples.,153,Detailed_Handbook.md: 13.12,B,projects/25_button,Example fragment; project execution tracked separately,upstream_labs/i2s,Not executed
+13.13,13,CAN/CAN FD where hardware supports them.,154,Detailed_Handbook.md: 13.13,B,projects/25_button,Example fragment; project execution tracked separately,upstream_labs/can,Not executed
+13.14,13,USB device concepts and a supported sample.,155,Detailed_Handbook.md: 13.14,D,projects/25_button,Example fragment; project execution tracked separately,upstream_labs/usb,Not executed
+14.01,14,"Channels, publishers, listeners, and subscribers.",158,Detailed_Handbook.md: 14.01,B,projects/06_zbus,Example fragment; project execution tracked separately,,N/A
+14.02,14,Message subscribers versus channel notifications.,159,Detailed_Handbook.md: 14.02,B,projects/06_zbus,Example fragment; project execution tracked separately,upstream_labs/zbus_message,Not executed
+14.03,14,Callback execution context and channel locking.,160,Detailed_Handbook.md: 14.03,B,projects/06_zbus,Example fragment; project execution tracked separately,,N/A
+14.04,14,"Validation, timeouts, and observer behavior.",161,Detailed_Handbook.md: 14.04,B,projects/06_zbus,Example fragment; project execution tracked separately,,N/A
+14.05,14,Slow consumers and delivery semantics.,162,Detailed_Handbook.md: 14.05,B,projects/06_zbus,Example fragment; project execution tracked separately,upstream_labs/zbus_message,Not executed
+14.06,14,zbus versus message queues.,163,Detailed_Handbook.md: 14.06,D,projects/06_zbus,Example fragment; project execution tracked separately,,N/A
+14.07,14,zbus versus Linux D-Bus at a conceptual level.,164,Detailed_Handbook.md: 14.07,D,projects/06_zbus,Example fragment; project execution tracked separately,,N/A
+14.08,14,Decoupled sensor-processing-communication design.,165,Detailed_Handbook.md: 14.08,B,projects/30_sensor_capstone,Example fragment; project execution tracked separately,,N/A
+14.09,14,"State machines, error states, and component interfaces.",166,Detailed_Handbook.md: 14.09,B,projects/30_sensor_capstone,Example fragment; project execution tracked separately,,N/A
+15.01,15,GAP and GATT responsibilities.,169,Detailed_Handbook.md: 15.01,B,projects/09_ble,Example fragment; project execution tracked separately,,N/A
+15.02,15,"Advertising, scanning, and connections.",170,Detailed_Handbook.md: 15.02,B,projects/09_ble,Example fragment; project execution tracked separately,upstream_labs/bluetooth_central,Not executed
+15.03,15,Central and peripheral roles.,171,Detailed_Handbook.md: 15.03,D,projects/09_ble,Example fragment; project execution tracked separately,,N/A
+15.04,15,"Services, characteristics, and descriptors.",172,Detailed_Handbook.md: 15.04,B,projects/09_ble,Example fragment; project execution tracked separately,,N/A
+15.05,15,Custom UUIDs.,173,Detailed_Handbook.md: 15.05,B,projects/09_ble,Example fragment; project execution tracked separately,,N/A
+15.06,15,"Read, write, notify, and indicate.",174,Detailed_Handbook.md: 15.06,B,projects/09_ble,Example fragment; project execution tracked separately,,N/A
+15.07,15,CCC configuration.,175,Detailed_Handbook.md: 15.07,B,projects/09_ble,Example fragment; project execution tracked separately,,N/A
+15.08,15,MTU and payload considerations.,176,Detailed_Handbook.md: 15.08,B,projects/09_ble,Example fragment; project execution tracked separately,,N/A
+15.09,15,"Pairing, bonding, authentication, and encryption.",177,Detailed_Handbook.md: 15.09,B,projects/09_ble,Example fragment; project execution tracked separately,upstream_labs/bluetooth_security,Not executed
+15.10,15,Persistent Bluetooth settings.,178,Detailed_Handbook.md: 15.10,B,projects/09_ble,Example fragment; project execution tracked separately,,N/A
+15.11,15,Disconnect handling and reconnection.,179,Detailed_Handbook.md: 15.11,B,projects/09_ble,Example fragment; project execution tracked separately,,N/A
+15.12,15,Two-board command/acknowledgment project.,180,Detailed_Handbook.md: 15.12,B,projects/09_ble,Example fragment; project execution tracked separately,upstream_labs/bluetooth_central,Not executed
+15.13,15,"Buffer lifetime, connection references, and callback constraints.",181,Detailed_Handbook.md: 15.13,B,projects/09_ble,Example fragment; project execution tracked separately,,N/A
+16.01,16,Network interfaces and addressing.,184,Detailed_Handbook.md: 16.01,B,projects/30_sensor_capstone,Example fragment; project execution tracked separately,upstream_labs/wifi,Not executed
+16.02,16,Sockets and TCP/UDP.,185,Detailed_Handbook.md: 16.02,B,projects/30_sensor_capstone,Example fragment; project execution tracked separately,upstream_labs/http_tls,Not executed
+16.03,16,DNS and DHCP concepts.,186,Detailed_Handbook.md: 16.03,B,projects/30_sensor_capstone,Example fragment; project execution tracked separately,upstream_labs/http_tls,Not executed
+16.04,16,Wi-Fi and Ethernet using supported hardware.,187,Detailed_Handbook.md: 16.04,B,projects/30_sensor_capstone,Example fragment; project execution tracked separately,upstream_labs/wifi,Not executed
+16.05,16,MQTT publishing/subscribing.,188,Detailed_Handbook.md: 16.05,B,projects/30_sensor_capstone,Example fragment; project execution tracked separately,upstream_labs/mqtt,Not executed
+16.06,16,HTTP client and TLS.,189,Detailed_Handbook.md: 16.06,B,projects/30_sensor_capstone,Example fragment; project execution tracked separately,upstream_labs/http_tls,Not executed
+16.07,16,"Network timeouts, retries, and reconnection.",190,Detailed_Handbook.md: 16.07,B,projects/30_sensor_capstone,Example fragment; project execution tracked separately,upstream_labs/mqtt,Not executed
+16.08,16,Credential storage.,191,Detailed_Handbook.md: 16.08,B,projects/30_sensor_capstone,Example fragment; project execution tracked separately,upstream_labs/http_tls,Not executed
+16.09,16,Network debugging and packet captures.,192,Detailed_Handbook.md: 16.09,B,projects/30_sensor_capstone,Example fragment; project execution tracked separately,upstream_labs/wifi,Not executed
+16.10,16,Clearly separate generic APIs from vendor-specific setup.,193,Detailed_Handbook.md: 16.10,D,projects/30_sensor_capstone,Example fragment; project execution tracked separately,upstream_labs/wifi,Not executed
+17.01,17,Flash erase/write constraints.,196,Detailed_Handbook.md: 17.01,B,projects/10_nvs,Example fragment; project execution tracked separately,,N/A
+17.02,17,Fixed partitions and flash map.,197,Detailed_Handbook.md: 17.02,B,projects/10_nvs,Example fragment; project execution tracked separately,,N/A
+17.03,17,Flash area APIs.,198,Detailed_Handbook.md: 17.03,B,projects/10_nvs,Example fragment; project execution tracked separately,,N/A
+17.04,17,NVS.,199,Detailed_Handbook.md: 17.04,B,projects/10_nvs,Example fragment; project execution tracked separately,,N/A
+17.05,17,Settings subsystem and storage backends.,200,Detailed_Handbook.md: 17.05,B,projects/27_settings,Example fragment; project execution tracked separately,,N/A
+17.06,17,LittleFS and FAT filesystem concepts.,201,Detailed_Handbook.md: 17.06,B,projects/27_settings,Example fragment; project execution tracked separately,upstream_labs/littlefs,Not executed
+17.07,17,"Mounting, reading, writing, and recovery.",202,Detailed_Handbook.md: 17.07,B,projects/27_settings,Example fragment; project execution tracked separately,upstream_labs/littlefs,Not executed
+17.08,17,Flash endurance and write throttling.,203,Detailed_Handbook.md: 17.08,B,projects/27_settings,Example fragment; project execution tracked separately,,N/A
+17.09,17,Power-loss behavior and data integrity.,204,Detailed_Handbook.md: 17.09,D,projects/27_settings,Example fragment; project execution tracked separately,,N/A
+17.10,17,Persistent application and Bluetooth configuration.,205,Detailed_Handbook.md: 17.10,B,projects/27_settings,Example fragment; project execution tracked separately,,N/A
+18.01,18,Bootloader/application separation.,209,Detailed_Handbook.md: 18.01,B,projects/11_mcuboot,Example fragment; project execution tracked separately,,N/A
+18.02,18,Sysbuild and multiple images.,210,Detailed_Handbook.md: 18.02,B,projects/11_mcuboot,Example fragment; project execution tracked separately,,N/A
+18.03,18,"Image headers, slots, trailers, and partition requirements.",211,Detailed_Handbook.md: 18.03,B,projects/11_mcuboot,Example fragment; project execution tracked separately,,N/A
+18.04,18,Signing versus encryption.,212,Detailed_Handbook.md: 18.04,B,projects/11_mcuboot,Example fragment; project execution tracked separately,,N/A
+18.05,18,Development and production key handling.,213,Detailed_Handbook.md: 18.05,D,projects/11_mcuboot,Example fragment; project execution tracked separately,,N/A
+18.06,18,Supported upgrade strategies and their tradeoffs.,214,Detailed_Handbook.md: 18.06,B,projects/11_mcuboot,Example fragment; project execution tracked separately,,N/A
+18.07,18,"Test, confirm, permanent upgrade, and rollback.",215,Detailed_Handbook.md: 18.07,B,projects/11_mcuboot,Example fragment; project execution tracked separately,,N/A
+18.08,18,Application health checks.,216,Detailed_Handbook.md: 18.08,B,projects/11_mcuboot,Example fragment; project execution tracked separately,,N/A
+18.09,18,mcumgr and SMP transport.,217,Detailed_Handbook.md: 18.09,B,projects/11_mcuboot,Example fragment; project execution tracked separately,upstream_labs/smp_update,Not executed
+18.10,18,Serial/BLE update paths using supported configurations.,218,Detailed_Handbook.md: 18.10,B,projects/11_mcuboot,Example fragment; project execution tracked separately,upstream_labs/smp_update,Not executed
+18.11,18,Version handling and anti-rollback distinctions.,219,Detailed_Handbook.md: 18.11,D,projects/11_mcuboot,Example fragment; project execution tracked separately,,N/A
+18.12,18,Interrupted-update experiments.,220,Detailed_Handbook.md: 18.12,D,projects/11_mcuboot,Example fragment; project execution tracked separately,upstream_labs/smp_update,Not executed
+18.13,18,"Distinguish application update, bootloader update, factory flashing, and OTA transport.",221,Detailed_Handbook.md: 18.13,D,projects/11_mcuboot,Example fragment; project execution tracked separately,,N/A
+19.01,19,CPU idle and system power states.,224,Detailed_Handbook.md: 19.01,B,projects/28_power_baseline,Example fragment; project execution tracked separately,upstream_labs/device_pm,Not executed
+19.02,19,Device power management.,225,Detailed_Handbook.md: 19.02,B,projects/28_power_baseline,Example fragment; project execution tracked separately,upstream_labs/device_pm,Not executed
+19.03,19,Runtime device power management.,226,Detailed_Handbook.md: 19.03,B,projects/28_power_baseline,Example fragment; project execution tracked separately,upstream_labs/device_pm,Not executed
+19.04,19,Wake sources and constraints.,227,Detailed_Handbook.md: 19.04,D,projects/28_power_baseline,Example fragment; project execution tracked separately,upstream_labs/device_pm,Not executed
+19.05,19,Tickless operation.,228,Detailed_Handbook.md: 19.05,B,projects/28_power_baseline,Example fragment; project execution tracked separately,upstream_labs/device_pm,Not executed
+19.06,19,Peripheral shutdown and resume.,229,Detailed_Handbook.md: 19.06,B,projects/28_power_baseline,Example fragment; project execution tracked separately,upstream_labs/device_pm,Not executed
+19.07,19,Measuring current on hardware.,230,Detailed_Handbook.md: 19.07,D,projects/28_power_baseline,Example fragment; project execution tracked separately,,N/A
+19.08,19,Debugger impact on power measurements.,231,Detailed_Handbook.md: 19.08,B,projects/28_power_baseline,Example fragment; project execution tracked separately,,N/A
+19.09,19,Low-power sensor node design.,232,Detailed_Handbook.md: 19.09,B,projects/28_power_baseline,Example fragment; project execution tracked separately,,N/A
+20.01,20,printk versus logging.,235,Detailed_Handbook.md: 20.01,B,projects/13_debug,Example fragment; project execution tracked separately,,N/A
+20.02,20,"Log levels, modules, backends, and deferred logging.",236,Detailed_Handbook.md: 20.02,B,projects/13_debug,Example fragment; project execution tracked separately,,N/A
+20.03,20,Assertions and fatal errors.,237,Detailed_Handbook.md: 20.03,B,projects/13_debug,Example fragment; project execution tracked separately,,N/A
+20.04,20,"GDB, debug runners, and hardware probes.",238,Detailed_Handbook.md: 20.04,B,projects/13_debug,Example fragment; project execution tracked separately,,N/A
+20.05,20,"Breakpoints, watchpoints, and stepping.",239,Detailed_Handbook.md: 20.05,B,projects/13_debug,Example fragment; project execution tracked separately,,N/A
+20.06,20,Thread-aware debugging.,240,Detailed_Handbook.md: 20.06,B,projects/13_debug,Example fragment; project execution tracked separately,,N/A
+20.07,20,Stack analysis and thread analyzer.,241,Detailed_Handbook.md: 20.07,B,projects/13_debug,Example fragment; project execution tracked separately,,N/A
+20.08,20,Cortex-M fault registers and exception frames.,242,Detailed_Handbook.md: 20.08,B,projects/13_debug,Example fragment; project execution tracked separately,,N/A
+20.09,20,Core dumps where supported.,243,Detailed_Handbook.md: 20.09,B,projects/13_debug,Example fragment; project execution tracked separately,,N/A
+20.10,20,Tracing and timing instrumentation.,244,Detailed_Handbook.md: 20.10,B,projects/13_debug,Example fragment; project execution tracked separately,,N/A
+20.11,20,Debug configuration versus release configuration.,245,Detailed_Handbook.md: 20.11,B,projects/13_debug,Example fragment; project execution tracked separately,,N/A
+20.12,20,Reproducing intermittent failures.,246,Detailed_Handbook.md: 20.12,B,projects/13_debug,Example fragment; project execution tracked separately,,N/A
+21.01,21,Pure logic separated from hardware dependencies.,249,Detailed_Handbook.md: 21.01,B,projects/12_ztest,Example fragment; project execution tracked separately,,N/A
+21.02,21,ztest suites and fixtures.,250,Detailed_Handbook.md: 21.02,B,projects/12_ztest,Example fragment; project execution tracked separately,,N/A
+21.03,21,"Assertions, mocks, fakes, and dependency injection.",251,Detailed_Handbook.md: 21.03,D,projects/12_ztest,Example fragment; project execution tracked separately,,N/A
+21.04,21,"Twister discovery, testcase.yaml, and platform selection.",252,Detailed_Handbook.md: 21.04,B,projects/12_ztest,Example fragment; project execution tracked separately,,N/A
+21.05,21,Emulator tests versus hardware tests.,253,Detailed_Handbook.md: 21.05,D,projects/12_ztest,Example fragment; project execution tracked separately,,N/A
+21.06,21,Coverage and its limitations.,254,Detailed_Handbook.md: 21.06,B,projects/12_ztest,Example fragment; project execution tracked separately,,N/A
+21.07,21,Static analysis and compiler warnings.,255,Detailed_Handbook.md: 21.07,B,projects/12_ztest,Example fragment; project execution tracked separately,,N/A
+21.08,21,Sanitizers where supported.,256,Detailed_Handbook.md: 21.08,D,projects/12_ztest,Example fragment; project execution tracked separately,,N/A
+21.09,21,CI build matrices.,257,Detailed_Handbook.md: 21.09,B,projects/12_ztest,Example fragment; project execution tracked separately,,N/A
+21.10,21,Hardware-in-the-loop testing.,258,Detailed_Handbook.md: 21.10,D,projects/12_ztest,Example fragment; project execution tracked separately,,N/A
+21.11,21,Failure injection and regression tests.,259,Detailed_Handbook.md: 21.11,B,projects/12_ztest,Example fragment; project execution tracked separately,,N/A
+22.01,22,"Board, SoC, and architecture responsibilities.",262,Detailed_Handbook.md: 22.01,D,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+22.02,22,Board directory structure for the selected release.,263,Detailed_Handbook.md: 22.02,D,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+22.03,22,"Board metadata, DTS, defconfig, and runners.",264,Detailed_Handbook.md: 22.03,D,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+22.04,22,"Clock, pinctrl, console, and memory configuration.",265,Detailed_Handbook.md: 22.04,D,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+22.05,22,Bringing up a new board incrementally.,266,Detailed_Handbook.md: 22.05,D,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+22.06,22,Out-of-tree modules and module.yml.,267,Detailed_Handbook.md: 22.06,D,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+22.07,22,west manifest integration.,268,Detailed_Handbook.md: 22.07,D,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+22.08,22,Reusable libraries and subsystem integration.,269,Detailed_Handbook.md: 22.08,D,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+22.09,22,Upstream contribution workflow and review expectations.,270,Detailed_Handbook.md: 22.09,D,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+23.01,23,SMP and multicore execution where supported.,273,Detailed_Handbook.md: 23.01,D,projects/32_spinlock,Example fragment; project execution tracked separately,,N/A
+23.02,23,"IPC, shared-memory transport, and OpenAMP concepts.",274,Detailed_Handbook.md: 23.02,D,projects/16_rust,Example fragment; project execution tracked separately,upstream_labs/ipc,Not executed
+23.03,23,TrustZone/TF-M boundaries on supported targets.,275,Detailed_Handbook.md: 23.03,D,projects/16_rust,Example fragment; project execution tracked separately,upstream_labs/tfm,Not executed
+23.04,23,Rust integration and C FFI contracts.,276,Detailed_Handbook.md: 23.04,D,projects/16_rust,Example fragment; project execution tracked separately,,N/A
+23.05,23,"Edge AI acquisition, windowing, features, inference, and evaluation.",277,Detailed_Handbook.md: 23.05,D,projects/14_edge_pipeline,Example fragment; project execution tracked separately,,N/A
+23.06,23,"AI-assisted coding, review, and test generation with actual evidence.",278,Detailed_Handbook.md: 23.06,D,projects/15_ai_review,Example fragment; project execution tracked separately,,N/A
+23.07,23,"Clearly identify external modules, experimental APIs, unsupported hardware, and version-dependent features.",279,Detailed_Handbook.md: 23.07,D,projects/16_rust,Example fragment; project execution tracked separately,,N/A
+24.01,24,Multi-threaded sensor node with queues and zbus.,282,Detailed_Handbook.md: 24.01,D,projects/30_sensor_capstone,Example fragment; project execution tracked separately,,N/A
+24.02,24,BLE sensor device with persistent configuration.,283,Detailed_Handbook.md: 24.02,D,projects/09_ble,Example fragment; project execution tracked separately,,N/A
+24.03,24,Two-board BLE command/response system.,284,Detailed_Handbook.md: 24.03,D,projects/30_sensor_capstone,Example fragment; project execution tracked separately,upstream_labs/bluetooth_central,Not executed
+24.04,24,"MCUboot update with test, confirmation, and rollback.",285,Detailed_Handbook.md: 24.04,D,projects/11_mcuboot,Example fragment; project execution tracked separately,,N/A
+24.05,24,Low-power sensor node with measured current.,286,Detailed_Handbook.md: 24.05,D,projects/28_power_baseline,Example fragment; project execution tracked separately,,N/A
+24.06,24,Custom driver with devicetree binding and ztest coverage.,287,Detailed_Handbook.md: 24.06,D,projects/24_virtual_driver,Example fragment; project execution tracked separately,,N/A
+24.07,24,Connected sensor with MQTT and recovery behavior.,288,Detailed_Handbook.md: 24.07,D,projects/30_sensor_capstone,Example fragment; project execution tracked separately,upstream_labs/mqtt,Not executed
+24.08,24,"Integrated project combining sensor, button, BLE, persistence, watchdog, diagnostics, and secure update.",289,Detailed_Handbook.md: 24.08,D,projects/30_sensor_capstone,Example fragment; project execution tracked separately,,N/A

@@ -1,0 +1,8 @@
+# Claude production prompt: Timer callbacks and deferred work
+Act as a Zephyr engineer, English technical narrator and motion graphics developer for TechDhaba, presenter Prashant Soni. Create a 90-second 9:16 video about Timer callbacks and deferred work.
+Learning objective: Move work from timer expiry context into a workqueue thread.
+Read this project's README, full source and configuration; ask for actual logs if a real demonstration is required. Use Zephyr v4.2.0 as the reference, and verify version-dependent APIs against official documentation.
+Explain these concepts: Timer expiry executes in system clock interrupt context.; Do not sleep in an ISR; submit bounded deferred work.; Repeated submissions of one work item can coalesce; it is not an event counter.
+Animate these technical elements: Timer ISR -> Work submission -> Workqueue thread. Use accurate labeled vector diagrams, progressive highlights, readable mobile captions, dark navy background, cyan data, amber control and red failures. Do not rely on decorative chip imagery.
+Deliver three hooks, a 130-190-word English narration, timed storyboard, exact screen labels, editable Remotion/SVG source if supported, render commands, captions/SRT and cover art. Render MP4 only if your environment actually supports it; identify unavailable audio or rendering capabilities.
+Evidence: expected behavior is The work handler logs periodically until the timer is stopped. This is not a captured run. Label synthetic data. Never invent build success, measurements or hardware video. Include this extension: Make the handler slower than the timer period. Explain coalescing and choose a queue/counter if every event must be preserved.

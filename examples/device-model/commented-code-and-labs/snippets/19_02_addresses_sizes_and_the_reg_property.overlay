@@ -1,0 +1,6 @@
+/* Simplified I2C child representation. */
+&i2c_bus_label { /* Modify an existing node using its actual source label. */
+    #address-cells = <1>; /* Specify how many cells encode a child address. */
+    #size-cells = <0>; /* Specify how many cells encode a child range size. */
+    temperature@48 { reg = <0x48>; }; /* Describe the child address in its parent bus space. */
+}; /* Close this Devicetree scope. */

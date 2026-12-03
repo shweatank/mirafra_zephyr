@@ -1,0 +1,2 @@
+/* Generic example only; gpio0 and pin 7 are placeholders. */
+reset-gpios = <&gpio0 7 GPIO_ACTIVE_LOW>; /* Assign the property using the binding’s expected type. */

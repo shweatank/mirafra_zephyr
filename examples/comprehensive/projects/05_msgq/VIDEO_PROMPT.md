@@ -1,0 +1,8 @@
+# Claude production prompt: Message queues and backpressure
+Act as a Zephyr engineer, English technical narrator and motion graphics developer for TechDhaba, presenter Prashant Soni. Create a 90-second 9:16 video about Message queues and backpressure.
+Learning objective: Pass copied sensor records between a producer and a consumer.
+Read this project's README, full source and configuration; ask for actual logs if a real demonstration is required. Use Zephyr v4.2.0 as the reference, and verify version-dependent APIs against official documentation.
+Explain these concepts: A message queue stores fixed-size copies, not arbitrary object ownership.; Choose explicitly whether full queues block, drop or overwrite elsewhere.; A semaphore conveys availability but does not itself store a data record.
+Animate these technical elements: Producer -> Bounded queue -> Consumer. Use accurate labeled vector diagrams, progressive highlights, readable mobile captions, dark navy background, cyan data, amber control and red failures. Do not rely on decorative chip imagery.
+Deliver three hooks, a 130-190-word English narration, timed storyboard, exact screen labels, editable Remotion/SVG source if supported, render commands, captions/SRT and cover art. Render MP4 only if your environment actually supports it; identify unavailable audio or rendering capabilities.
+Evidence: expected behavior is Some records are consumed; a sufficiently slow consumer causes explicit drops. This is not a captured run. Label synthetic data. Never invent build success, measurements or hardware video. Include this extension: Use K_FOREVER instead of a timeout and compare producer delay. Account for produced=consumed+dropped+queued.

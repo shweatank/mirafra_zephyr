@@ -1,0 +1,5 @@
+*** Booting Zephyr OS build v4.2.0 ***
+decode rc=0 value=4660
+short rc=-22
+
+Stopped at 6.010s
