@@ -1,0 +1,9 @@
+mainmenu "My zephre"
+
+source "Kconfig.zephyr"
+
+menu "Custmon aplication"
+config DELAY_MS
+	int "THIS is delay"
+endmenu
+

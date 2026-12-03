@@ -1,0 +1,32 @@
+#include <zephyr/dt-bindings/gpio/gpio.h>
+
+/ {
+    aliases {
+        led0 = &orange_led_3;
+        led1 = &green_led_4;
+        led2 = &red_led_5;
+    };
+
+    leds {
+        compatible = "gpio-leds";
+
+        orange_led_3: led_3 {
+            gpios = <&gpiod 13 GPIO_ACTIVE_HIGH>;
+            label = "Orange LED";
+        };
+
+        green_led_4: led_4 {
+            gpios = <&gpiod 12 GPIO_ACTIVE_HIGH>;
+            label = "Green LED";
+        };
+
+        red_led_5: led_5 {
+            gpios = <&gpiod 14 GPIO_ACTIVE_HIGH>;
+            label = "Red LED";
+        };
+    };
+};
+
+&gpiod {
+    status = "okay";
+};
