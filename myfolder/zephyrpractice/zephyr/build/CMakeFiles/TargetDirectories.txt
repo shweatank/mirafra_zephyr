@@ -1,0 +1,4 @@
+/home/dell/myfolder/zephyrpractice/zephyr/build/CMakeFiles/my_lib.dir
+/home/dell/myfolder/zephyrpractice/zephyr/build/CMakeFiles/hello_world.dir
+/home/dell/myfolder/zephyrpractice/zephyr/build/CMakeFiles/edit_cache.dir
+/home/dell/myfolder/zephyrpractice/zephyr/build/CMakeFiles/rebuild_cache.dir

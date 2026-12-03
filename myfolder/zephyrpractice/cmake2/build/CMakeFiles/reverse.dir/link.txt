@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/reverse.dir/src/main.c.o -o reverse  libmy_lib.a 
