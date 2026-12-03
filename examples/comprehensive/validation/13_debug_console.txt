@@ -1,9 +1,0 @@
-*** Booting Zephyr OS build v4.2.0 ***
-[00:00:00.000,000] [0m<inf> td_debug: Set breakpoint before controlled assertion[0m
-ASSERTION FAIL [measured == 8] @ CMAKE_SOURCE_DIR/src/main.c:10
-	intentional lab failure: measured=7
-@ ZEPHYR_BASE/lib/os/assert.c:43
-[00:00:02.010,000] [1;31m<err> os: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0[0m
-[00:00:02.010,000] [1;31m<err> os: Current thread: 0x412e20 (unknown)[0m
-[00:00:02.010,000] [1;31m<err> os: Halting system[0m
-Exiting due to fatal error

@@ -1,7 +1,0 @@
-/ {
-    demo0: demo {
-        compatible = "techdhaba,day5-demo";
-        initial-value = <10>;
-        status = "okay";
-    };
-};

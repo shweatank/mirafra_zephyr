@@ -1,2 +1,0 @@
-# Out-of-tree policy module (B: integration extension)
-Add the absolute path to this directory through ZEPHYR_EXTRA_MODULES when configuring a consumer application. Enable CONFIG_TD_POLICY=y, include td_policy.h and call td_alarm_high. Preserve the module directory layout; the descriptor paths are relative to its root. This module extension was not separately compiled; the equivalent threshold behavior is tested in projects/12_ztest.

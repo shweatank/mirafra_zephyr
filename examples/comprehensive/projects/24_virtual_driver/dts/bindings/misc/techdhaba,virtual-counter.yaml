@@ -1,7 +1,0 @@
-description: A software counter used to teach the Zephyr device model
-compatible: "techdhaba,virtual-counter"
-include: base.yaml
-properties:
-  initial-value:
-    type: int
-    required: true

@@ -1,6 +1,0 @@
-cmake_minimum_required(VERSION 3.20.0)
-find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
-project(techdhaba_mcuboot_integration)
-target_sources(app PRIVATE src/main.c)
-target_sources_ifdef(CONFIG_LAB_SETTINGS app PRIVATE src/persistent.c)
-target_sources_ifdef(CONFIG_LAB_CUSTOM_DFU app PRIVATE src/custom_dfu.c)

@@ -1,7 +1,0 @@
-/* Structural template only: labels must exist for your SoC. */
-&uart_bus_label { /* Modify an existing node using its actual source label. */
-    status = "okay"; /* Enable this node in the generated hardware description. */
-    pinctrl-0 = <&verified_uart_pins>; /* Reference a verified SoC pin-mux configuration. */
-    pinctrl-names = "default"; /* Name the normal pinctrl state. */
-    current-speed = <115200>; /* Select the default UART baud rate. */
-}; /* Close this Devicetree scope. */

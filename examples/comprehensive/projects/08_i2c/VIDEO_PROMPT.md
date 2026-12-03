@@ -1,8 +1,0 @@
-# Claude production prompt: I2C device access and error handling
-Act as a Zephyr engineer, English technical narrator and motion graphics developer for TechDhaba, presenter Prashant Soni. Create a 90-second 9:16 video about I2C device access and error handling.
-Learning objective: Read a TMP102-compatible temperature sensor at address 0x48.
-Read this project's README, full source and configuration; ask for actual logs if a real demonstration is required. Use Zephyr v4.2.0 as the reference, and verify version-dependent APIs against official documentation.
-Explain these concepts: Use a devicetree binding and alias for a real bus device.; Check controller readiness and every transfer result.; The conversion here assumes TMP102 normal 12-bit mode, not extended mode.
-Animate these technical elements: TMP102 at 0x48 -> I2C controller -> Signed conversion. Use accurate labeled vector diagrams, progressive highlights, readable mobile captions, dark navy background, cyan data, amber control and red failures. Do not rely on decorative chip imagery.
-Deliver three hooks, a 130-190-word English narration, timed storyboard, exact screen labels, editable Remotion/SVG source if supported, render commands, captions/SRT and cover art. Render MP4 only if your environment actually supports it; identify unavailable audio or rendering capabilities.
-Evidence: expected behavior is A temperature in milli-degrees C or an explicit transfer error; no fabricated success output. This is not a captured run. Label synthetic data. Never invent build success, measurements or hardware video. Include this extension: Disconnect sensor, record error, restore sensor, and demonstrate recovery. Check positive and negative conversion vectors.

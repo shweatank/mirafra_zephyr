@@ -1,8 +1,0 @@
-# Claude production prompt: Persistent configuration with NVS
-Act as a Zephyr engineer, English technical narrator and motion graphics developer for TechDhaba, presenter Prashant Soni. Create a 90-second 9:16 video about Persistent configuration with NVS.
-Learning objective: Persist a boot counter in the board storage partition.
-Read this project's README, full source and configuration; ask for actual logs if a real demonstration is required. Use Zephyr v4.2.0 as the reference, and verify version-dependent APIs against official documentation.
-Explain these concepts: NVS stores ID/value records in a flash area.; A dedicated partition avoids overwriting executable images.; Do not write on every fast sensor update; account for endurance and power loss.
-Animate these technical elements: Boot count -> NVS record ID 1 -> Storage partition. Use accurate labeled vector diagrams, progressive highlights, readable mobile captions, dark navy background, cyan data, amber control and red failures. Do not rely on decorative chip imagery.
-Deliver three hooks, a 130-190-word English narration, timed storyboard, exact screen labels, editable Remotion/SVG source if supported, render commands, captions/SRT and cover art. Render MP4 only if your environment actually supports it; identify unavailable audio or rendering capabilities.
-Evidence: expected behavior is Reset increments a persisted boot counter. First boot initializes an absent record. This is not a captured run. Label synthetic data. Never invent build success, measurements or hardware video. Include this extension: Reset three times and show monotonic increments. Record the partition range and prove it does not overlap MCUboot slots.

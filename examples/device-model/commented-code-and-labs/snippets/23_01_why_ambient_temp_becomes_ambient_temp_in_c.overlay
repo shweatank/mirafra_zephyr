@@ -1,5 +1,0 @@
-/ { /* Open the named node or property scope. */
-    aliases { /* Define application-facing hardware role names. */
-        ambient-temp = &room_sensor; /* Let the application select this temperature node by role. */
-    }; /* Close this Devicetree scope. */
-}; /* Close this Devicetree scope. */

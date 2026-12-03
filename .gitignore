@@ -8,3 +8,10 @@ examples/comprehensive/upstream_labs/tfm/reference_source/user.pem
 # Vim temporary files
 *.swp
 *.swo
+
+/examples/
+/project-plans/
+/README.md
+/checksums.sha256
+/MATERIALS.md
+/notes/

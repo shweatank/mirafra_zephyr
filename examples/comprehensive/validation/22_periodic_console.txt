@@ -1,8 +1,0 @@
-*** Booting Zephyr OS build v4.2.0 ***
-release=0 late_ms=0
-release=1 late_ms=0
-release=2 late_ms=0
-release=3 late_ms=0
-release=4 late_ms=0
-
-Stopped at 6.010s

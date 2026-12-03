@@ -1,8 +1,0 @@
-# Claude production prompt: Unit testing with ztest and Twister
-Act as a Zephyr engineer, English technical narrator and motion graphics developer for TechDhaba, presenter Prashant Soni. Create a 90-second 9:16 video about Unit testing with ztest and Twister.
-Learning objective: Check boundary behavior of a pure temperature alarm function.
-Read this project's README, full source and configuration; ask for actual logs if a real demonstration is required. Use Zephyr v4.2.0 as the reference, and verify version-dependent APIs against official documentation.
-Explain these concepts: Separate deterministic policy from hardware I/O.; Tests should exercise thresholds, invalid input and state changes.; Twister discovers testcase.yaml and builds/runs chosen platform tests.
-Animate these technical elements: Threshold policy -> Boundary tests -> Twister report. Use accurate labeled vector diagrams, progressive highlights, readable mobile captions, dark navy background, cyan data, amber control and red failures. Do not rely on decorative chip imagery.
-Deliver three hooks, a 130-190-word English narration, timed storyboard, exact screen labels, editable Remotion/SVG source if supported, render commands, captions/SRT and cover art. Render MP4 only if your environment actually supports it; identify unavailable audio or rendering capabilities.
-Evidence: expected behavior is Three boundary tests pass if the comparison is >= 30000. This is not a captured run. Label synthetic data. Never invent build success, measurements or hardware video. Include this extension: Change >= to > and verify that the exact-threshold test fails. Add hysteresis as a separate stateful function with transition tests.

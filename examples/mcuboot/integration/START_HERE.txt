@@ -1,2 +1,0 @@
-Source is in techdhaba-mcuboot-integration/. For a repository with Git history, run: git clone TechDhaba_MCUboot_Integration.git.bundle mcuboot-git
-Commit d5f5178 on main. Read README.md and VALIDATION.md. GitHub remote has not been configured or pushed.

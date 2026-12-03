@@ -1,5 +1,0 @@
-mainmenu "TechDhaba race lab"
-source "Kconfig.zephyr"
-config APP_FIXED
-    bool "Use atomic exchange instead of separate read and reset"
-    default y

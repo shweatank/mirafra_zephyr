@@ -1,7 +1,0 @@
-tests:
-  techdhaba.alarm:
-    platform_allow:
-      - qemu_cortex_m3
-    tags:
-      - unit
-    harness: ztest

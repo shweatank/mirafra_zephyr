@@ -1,9 +1,0 @@
-build*/
-.venv/
-__pycache__/
-*.pyc
-keys/
-*.pem
-artifacts/
-evidence/
-.env

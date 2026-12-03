@@ -1,1 +1,0 @@
-Authoring scripts contain the exact source data and rendering/validation logic used for these artifacts. They refer to this authoring environment through constants at the top; update R/Z/output paths before reusing. Running the authoring scripts can overwrite generated content. For training, use the projects and SETUP.md, not these internal generation scripts.

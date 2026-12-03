@@ -1,6 +1,0 @@
-mainmenu "TechDhaba scheduling experiments"
-source "Kconfig.zephyr"
-config TD_SCHED_CASE
-    int "Experiment: 0 busy, 1 yield, 2 sleep, 3 equal, 4 sliced, 5 cooperative"
-    range 0 5
-    default 0

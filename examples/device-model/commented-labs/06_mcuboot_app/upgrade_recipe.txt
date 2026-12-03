@@ -1,9 +1,0 @@
-/* Call only AFTER a complete valid candidate is staged in slot 1. */
-int rc = boot_request_upgrade(BOOT_UPGRADE_TEST); /* Ask for a test boot. */
-if (rc != 0) { /* Never reset on a failed request. */
-    printk("upgrade request %d\n", rc); /* Diagnose trailer/flash state. */
-} else { /* The selected MCUboot mode must support test/revert. */
-    sys_reboot(SYS_REBOOT_COLD); /* Include <zephyr/sys/reboot.h>. */
-}
-/* Requires CONFIG_REBOOT=y and a validated staging transport. */
-/* This recipe does not download, authenticate or install an image. */

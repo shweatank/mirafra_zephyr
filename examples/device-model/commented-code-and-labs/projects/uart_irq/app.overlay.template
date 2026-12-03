@@ -1,4 +1,0 @@
-/* Replace verified_uart_node with a free, wired UART. */
-/ { /* Open the named node or property scope. */
-    aliases { app-uart = &verified_uart_node; }; /* Define application-facing hardware role names. */
-}; /* Close this Devicetree scope. */

@@ -1,8 +1,0 @@
-# Claude production prompt: Devicetree, Kconfig and GPIO
-Act as a Zephyr engineer, English technical narrator and motion graphics developer for TechDhaba, presenter Prashant Soni. Create a 90-second 9:16 video about Devicetree, Kconfig and GPIO.
-Learning objective: Drive the board LED using a devicetree alias rather than a hardcoded register.
-Read this project's README, full source and configuration; ask for actual logs if a real demonstration is required. Use Zephyr v4.2.0 as the reference, and verify version-dependent APIs against official documentation.
-Explain these concepts: Devicetree describes hardware; Kconfig selects software features.; DT_ALIAS(led0) resolves the selected board LED.; GPIO_DT_SPEC_GET carries controller, pin and polarity flags.
-Animate these technical elements: Board DTS -> gpio_dt_spec -> LED output. Use accurate labeled vector diagrams, progressive highlights, readable mobile captions, dark navy background, cyan data, amber control and red failures. Do not rely on decorative chip imagery.
-Deliver three hooks, a 130-190-word English narration, timed storyboard, exact screen labels, editable Remotion/SVG source if supported, render commands, captions/SRT and cover art. Render MP4 only if your environment actually supports it; identify unavailable audio or rendering capabilities.
-Evidence: expected behavior is The onboard led0 toggles every half second. This is not a captured run. Label synthetic data. Never invent build success, measurements or hardware video. Include this extension: Change only the period, rebuild, then explain which generated file contains GPIO mapping and which contains CONFIG_GPIO.

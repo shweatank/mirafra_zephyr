@@ -1,3 +1,0 @@
-config TD_POLICY
-    bool "TechDhaba alarm policy"
-    default y

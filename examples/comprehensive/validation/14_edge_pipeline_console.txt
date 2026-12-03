@@ -1,9 +1,0 @@
-*** Booting Zephyr OS build v4.2.0 ***
-energy=4 rule=QUIET (not ML)
-energy=400 rule=ACTIVE (not ML)
-energy=4 rule=QUIET (not ML)
-energy=400 rule=ACTIVE (not ML)
-energy=4 rule=QUIET (not ML)
-energy=400 rule=ACTIVE (not ML)
-
-Stopped at 6.010s

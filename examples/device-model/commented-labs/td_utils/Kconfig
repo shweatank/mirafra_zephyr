@@ -1,7 +1,0 @@
-# Explicit opt-in for the training utility library.
-config TD_UTILS
-    bool "TechDhaba measurement conversion utilities"
-    # Keep the code out of applications that do not request it.
-    default n
-    help
-      Enable a small reusable integer conversion library.

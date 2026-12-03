@@ -1,5 +1,0 @@
-mainmenu "TechDhaba workqueue isolation"
-source "Kconfig.zephyr"
-config TD_ISOLATE_SLOW
-    bool "Move slow work to a custom queue"
-    default n
