@@ -1,0 +1,7 @@
+mainmenu "Lab 2 observer timing"
+
+config WORKER_PRIORITY
+	int "Worker thread priority (-1 = cooperative, 3 = preemptible)"
+	default -1
+
+source "Kconfig.zephyr"

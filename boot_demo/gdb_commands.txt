@@ -1,0 +1,9 @@
+target remote localhost:1234
+hbreak z_cstart
+continue
+break early_init
+break pre_kernel_1_init
+break pre_kernel_2_init
+break post_kernel_init
+break application_init
+break main

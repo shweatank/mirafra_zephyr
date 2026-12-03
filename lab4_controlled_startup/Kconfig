@@ -1,0 +1,9 @@
+mainmenu "Lab 4 controlled startup"
+
+config LAB4_NO_INHERITANCE
+	bool "Protect resource with a binary semaphore (no priority inheritance)"
+	help
+	  Default build uses a k_mutex, which applies priority inheritance.
+	  Enable this to see classic priority inversion instead.
+
+source "Kconfig.zephyr"
