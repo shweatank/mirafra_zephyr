@@ -1,0 +1,9 @@
+*** Booting Zephyr OS build v4.2.0 ***
+work executed in thread context
+work executed in thread context
+work executed in thread context
+work executed in thread context
+work executed in thread context
+work executed in thread context
+
+Stopped at 6.010s

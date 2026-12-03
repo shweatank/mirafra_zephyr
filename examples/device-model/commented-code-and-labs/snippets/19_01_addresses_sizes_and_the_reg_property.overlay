@@ -1,0 +1,8 @@
+/* Simplified memory-mapped example, not RW612 addresses. */
+soc { /* Open the named node or property scope. */
+    #address-cells = <1>; /* Specify how many cells encode a child address. */
+    #size-cells = <1>; /* Specify how many cells encode a child range size. */
+    demo@40001000 { /* Open the named node or property scope. */
+        reg = <0x40001000 0x1000>; /* Describe the child address in its parent bus space. */
+    }; /* Close this Devicetree scope. */
+}; /* Close this Devicetree scope. */

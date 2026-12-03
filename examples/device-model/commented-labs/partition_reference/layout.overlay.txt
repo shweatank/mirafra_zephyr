@@ -1,0 +1,12 @@
+/* Illustrative 1 MiB flash layout, not a universal board overlay. */
+&flash0 { /* Check that the target really provides this flash device. */
+    partitions { /* Replace conflicting nodes in a real board overlay. */
+        compatible = "fixed-partitions"; /* Static address ranges. */
+        #address-cells = <1>; /* One cell for the relative offset. */
+        #size-cells = <1>; /* One cell for the partition length. */
+        boot_partition: partition@0 { reg = <0x0 0x10000>; }; /* 64 KiB. */
+        slot0_partition: partition@10000 { reg = <0x10000 0x70000>; };
+        slot1_partition: partition@80000 { reg = <0x80000 0x70000>; };
+        storage_partition: partition@f0000 { reg = <0xf0000 0x10000>; };
+    }; /* This example selects no swap/scratch strategy. */
+}; /* Confirm all images use the same partition map. */

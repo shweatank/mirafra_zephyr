@@ -1,0 +1,4 @@
+*** Booting Zephyr OS build v4.2.0 ***
+snapshot=1
+
+Stopped at 6.010s

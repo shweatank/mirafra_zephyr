@@ -1,0 +1,10 @@
+# Name the configuration menu for this standalone teaching application.
+mainmenu "TechDhaba lost-event example"
+# Import Zephyr's core configuration definitions.
+source "Kconfig.zephyr"
+# Declare the application option used to select the safe variant.
+config APP_FIXED
+    # Make this a user-visible boolean option.
+    bool "Use atomic exchange for the consumer drain"
+    # Choose the fixed variant unless an explicit configuration overrides it.
+    default y

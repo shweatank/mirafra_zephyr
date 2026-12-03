@@ -1,0 +1,12 @@
+#include <zephyr/dt-bindings/i2c/i2c.h> // Import the named I2C bitrate constants used below.
+&i2c1 { // Modify the STM32 I2C1 controller already described by the SoC.
+    status = "okay"; // Enable this controller in the resolved hardware description.
+    pinctrl-0 = <&i2c1_scl_pb6 &i2c1_sda_pb9>; // Route SCL to PB6 and SDA to PB9.
+    pinctrl-names = "default"; // Name the initial pin-control state selected by the driver.
+    clock-frequency = <I2C_BITRATE_STANDARD>; // Request the standard 100 kHz bus rate.
+    tmp117: temperature@48 { // Label the target node for use by DT_NODELABEL(tmp117).
+        compatible = "ti,tmp117"; // Associate the node with the TMP117 hardware binding.
+        reg = <0x48>; // Set the seven-bit address expected from the breakout's address wiring.
+        status = "okay"; // Include this target node in the enabled hardware description.
+    }; // Finish the external target node.
+}; // Finish changes to the I2C1 controller.

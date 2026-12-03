@@ -1,0 +1,7 @@
+/* Illustrative properties, requiring an appropriate binding. */
+example { /* Open the named node or property scope. */
+    sample-period-ms = <250>; /* Assign the property using the binding’s expected type. */
+    channel-names = "ambient", "board"; /* Assign the property using the binding’s expected type. */
+    calibration = [01 7f a0]; /* Assign the property using the binding’s expected type. */
+    wakeup-source; /* Open the named node or property scope. */
+}; /* Close this Devicetree scope. */

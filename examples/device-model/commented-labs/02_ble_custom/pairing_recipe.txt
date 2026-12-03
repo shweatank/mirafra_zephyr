@@ -1,0 +1,13 @@
+/* Optional edits inside connected() after a successful connection. */
+if (err == 0) { /* conn is valid within this callback. */
+    int rc = bt_conn_set_security(conn, BT_SECURITY_L2); /* Request encryption. */
+    if (rc != 0) { printk("security request %d\n", rc); } /* Diagnose. */
+}
+/* Optional hook: add .security_changed = security_changed to callbacks. */
+static void security_changed(struct bt_conn *conn, bt_security_t level,
+    enum bt_security_err err) /* Called after security negotiation. */
+{
+    ARG_UNUSED(conn); /* No retained reference needed. */
+    printk("security level=%u err=%u\n", level, err); /* Check result. */
+}
+/* L2 is encrypted Just Works when neither device has usable I/O. */
