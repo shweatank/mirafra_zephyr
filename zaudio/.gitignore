@@ -3,3 +3,6 @@ build-*/
 .cache/
 *.swp
 __pycache__/
+
+docs/
+
