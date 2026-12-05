@@ -4,10 +4,18 @@ find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
 
 project(zaudio)
 
-target_sources(app PRIVATE
-    src/main.c
-)
-
 target_include_directories(app PRIVATE
     include
+)
+
+target_sources(app PRIVATE
+    src/main.c
+
+    # Audio processing
+    src/core/audio_mixer.c
+    src/core/audio_pcm.c
+
+    # Stream management
+    src/core/audio_stream.c
+    src/core/audio_buffer.c
 )

@@ -1,4 +1,4 @@
-#include <include/zaudio/audio_mixer.h>
+#include <zaudio/audio_mixer.h>
 
 void audio_mix_s16(const int16_t *const *audio_streams, uint8_t stream_count, int16_t *const outstream, uint16_t sample_count, const float *const stream_gain, float master_gain)
 { 

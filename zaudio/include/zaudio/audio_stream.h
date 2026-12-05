@@ -6,6 +6,8 @@
 #include <zaudio/audio_pcm.h>
 #include <zaudio/audio_buffer.h>
 
+#define MAX_STREAM_ID 3
+
 typedef enum{
     STREAM_IDLE, STREAM_PLAYING, STREAM_PAUSED, STREAM_STOP
 } stream_state_t;
