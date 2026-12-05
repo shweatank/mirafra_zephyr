@@ -1,0 +1,6 @@
+[1/76] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[2/5] Generating linker_zephyr_pre0.cmd
+[3/5] Linking C executable zephyr/zephyr.elf; Logical command for additional byproducts on target: zephyr_pre0
+Generating files from /workspace/scratch/950d5db0f4dc/native-builds/57b5c3a3434f/zephyr/zephyr.elf for board: native_sim
+[4/5] Building native simulator runner, and linking final executable
+[5/5] Running utility command for native_runner_executable

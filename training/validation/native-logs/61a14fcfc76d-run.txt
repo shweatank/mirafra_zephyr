@@ -1,0 +1,4 @@
+*** Booting Zephyr OS build v4.2.0 ***
+Day8 fault lab: attach GDB and break at fault_site
+@ CMAKE_SOURCE_DIR/src/main.c:5
+Exiting due to fatal error

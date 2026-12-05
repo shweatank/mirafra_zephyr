@@ -1,0 +1,11 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -12,7 +12,7 @@
+ static const struct device *const uart = DEVICE_DT_GET(DT_ALIAS(uartlab));
+ 
+ /* Keep this persistent RAM buffer unchanged until the driver completes. */
+-static uint8_t message[] __aligned(4) = "TechDhaba async TX\r\n";
++static uint8_t message[] __aligned(4) = "TechDhaba exercise async TX\r\n";
+ K_SEM_DEFINE(completed, 0, 1);
+ static atomic_t result;
+ static atomic_t sent;

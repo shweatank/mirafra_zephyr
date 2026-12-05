@@ -1,0 +1,13 @@
+*** Booting Zephyr OS build v4.2.0 ***
+listener: 26000 mC
+publish rc=0
+listener: 26100 mC
+publish rc=0
+listener: 26200 mC
+publish rc=0
+listener: 26300 mC
+publish rc=0
+listener: 26400 mC
+publish rc=0
+
+Stopped at 8.010s

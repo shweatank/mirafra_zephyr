@@ -1,0 +1,4 @@
+*** Booting Zephyr OS build v4.2.0 ***
+flags=1 count=2
+
+Stopped at 8.010s

@@ -1,0 +1,18 @@
+slide,topic,complete_source
+8,Enable the GPIO clock first,drivers/gpio_td_stm32f407.c
+9,Change only the selected mode bits,drivers/td_gpio_hw.c
+12,Use one BSRR write for a masked change,drivers/td_gpio_hw.c
+14,Read the button through IDR,drivers/td_gpio_hw.c
+16,Keep fixed settings and live state separate,drivers/gpio_td_stm32f407.c
+17,The binding names our controller,"dts/bindings/gpio/techdhaba,stm32f407-gpio.yaml"
+18,The overlay selects the custom driver,samples/blink/boards/stm32f4_disco.overlay
+19,Add the driver as a Zephyr module,samples/blink/CMakeLists.txt
+20,Initialization prepares register access,drivers/gpio_td_stm32f407.c
+21,Configure a pin through the core,drivers/gpio_td_stm32f407.c
+22,Write only configured output pins,drivers/gpio_td_stm32f407.c
+23,Return the selected raw input levels,drivers/gpio_td_stm32f407.c
+24,Register the device with Zephyr,drivers/gpio_td_stm32f407.c
+25,Example 1: blink the green LED,samples/blink/src/main.c
+26,Example 2: read the user button,samples/button_led/src/main.c
+28,Build and flash the blink example,docs/QUICK_START.md
+31,Debug with one error variable,docs/QUICK_START.md

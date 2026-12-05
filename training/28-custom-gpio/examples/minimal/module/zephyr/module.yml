@@ -1,0 +1,6 @@
+name: techdhaba_stm32f407_gpio
+build:
+  cmake: .
+  kconfig: Kconfig
+  settings:
+    dts_root: .

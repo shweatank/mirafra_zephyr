@@ -1,0 +1,3 @@
+description: TMP102 addressed directly by the teaching application
+compatible: "techdhaba,tmp102-raw"
+include: i2c-device.yaml

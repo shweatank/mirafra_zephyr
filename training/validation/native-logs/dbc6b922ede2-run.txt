@@ -1,0 +1,5 @@
+*** Booting Zephyr OS build v4.2.0 ***
+virtual counter=7
+second counter=100 rc=0
+
+Stopped at 8.010s

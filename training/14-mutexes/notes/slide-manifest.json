@@ -1,0 +1,279 @@
+[
+  {
+    "slide": 1,
+    "title": "Mutexes, races and deadlocks",
+    "subtitle": "",
+    "cues": [
+      "Open with the embedded problem: Two threads update the same object and occasionally lose an update.",
+      "Ask learners to describe any similar failure they have seen. The session targets basic-C learners, and this module builds toward a mutex gives one thread ownership of a protected resource until that owner unlocks it."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 2,
+    "title": "What you will learn",
+    "subtitle": "Prerequisite: basic C and the earlier lessons in the roadmap",
+    "cues": [
+      "Spend a few minutes checking the prerequisite vocabulary. A mutex gives one thread ownership of a protected resource until that owner unlocks it.",
+      "Have learners locate examples/minimal, examples/practical, exercises and solutions in 14-mutexes. Ask them to keep the answer folders closed until they have made a prediction."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 3,
+    "title": "The embedded problem",
+    "subtitle": "Begin with the behavior the product needs",
+    "cues": [
+      "Discuss a concrete trigger, then ask what the application must guarantee. Two threads update the same object and occasionally lose an update.",
+      "Use the subsequent example as evidence for one behavior at a time. A mutex cannot be taken in an ISR."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 4,
+    "title": "The idea in simple words",
+    "subtitle": "Separate the real definition from the analogy",
+    "cues": [
+      "Explain the definition before naming APIs. The analogy is a teaching aid and does not define scheduling, ownership or hardware semantics.",
+      "A mutex has an owner and is intended for thread context; unlock from the owning thread. Ask a learner to explain where the analogy stops matching the implementation."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 5,
+    "title": "How the pieces connect",
+    "subtitle": "Conceptual flow, not a measured timing trace",
+    "cues": [
+      "Walk through the diagram in order. Have learners identify the owner or execution context at each boundary.",
+      "A read-modify-write expression such as counter++ contains multiple operations. Concurrent threads need a synchronization rule. Connect the terms to the corresponding code and files before introducing the next concept."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 6,
+    "title": "Shared updates need synchronization",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "A mutex has an owner and is intended for thread context; unlock from the owning thread.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "No. It helps a mutex owner run when higher-priority threads wait. Circular lock dependencies still need a separate design rule."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 7,
+    "title": "The mutex owner",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Priority inheritance can boost a mutex owner blocked by a higher-priority waiter; it does not remove all blocking hazards.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "volatile does not make a shared increment atomic or establish a complete synchronization protocol."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 8,
+    "title": "Priority inheritance",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Spinlocks protect short nonblocking sections across CPUs; local interrupt locking alone does not serialize another CPU.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "A mutex cannot be taken in an ISR."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 9,
+    "title": "Lock order prevents cycles",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Choose one global lock order and handle timeout failures; bounded waits are not automatically deadlock-free.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "volatile does not make a shared increment atomic or establish a complete synchronization protocol."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 10,
+    "title": "The smallest useful example",
+    "subtitle": "Excerpt: examples/minimal/src/main.c, line 8",
+    "cues": [
+      "The slide shows an excerpt only. Open the full examples/minimal/src/main.c and inspect its inputs, declarations, target usage or execution behavior.",
+      "A read-modify-write expression such as counter++ contains multiple operations. Concurrent threads need a synchronization rule.",
+      "Ask learners to identify execution context, storage lifetime, checked return values and the expected observation. The minimal threshold is 31000. The practical protected counter reaches 2000 after both workers finish."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 11,
+    "title": "A practical embedded example",
+    "subtitle": "Excerpt: examples/practical/src/main.c, line 10",
+    "cues": [
+      "The slide shows an excerpt only. Open the full examples/practical/src/main.c and inspect its inputs, declarations, target usage or execution behavior.",
+      "Priority inheritance can temporarily raise the owner priority when a more urgent thread waits. It does not prevent every timing problem.",
+      "Ask learners to identify execution context, storage lifetime, checked return values and the expected observation. The minimal threshold is 31000. The practical protected counter reaches 2000 after both workers finish."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 12,
+    "title": "Read the code step by step",
+    "subtitle": "Use the full file while explaining these boundaries",
+    "cues": [
+      "Priority inheritance can boost a mutex owner blocked by a higher-priority waiter; it does not remove all blocking hazards.",
+      "The thread that locks the mutex owns it. Unlock from the owner and keep the protected section bounded.",
+      "Pause at the first operation that can fail. Ask what remains valid if it fails. volatile does not make a shared increment atomic or establish a complete synchronization protocol."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 13,
+    "title": "Files and configuration",
+    "subtitle": "Each file has a different responsibility",
+    "cues": [
+      "Not every project needs every listed optional file. Inspect the actual directory rather than adding empty configuration files.",
+      "Spinlocks protect short nonblocking sections across CPUs; local interrupt locking alone does not serialize another CPU.",
+      "For CMake, Kconfig and Devicetree changes, compare the source input with the resolved build artifact."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 14,
+    "title": "Build and run the example",
+    "subtitle": "Target: native_sim/native/64. Set TD_REPO to the absolute repository path",
+    "cues": [
+      "Run from the configured west workspace. The project README includes complete commands and hardware assumptions. Use a separate build directory when switching targets.",
+      "The native route was selected for portable software behavior.",
+      "For the practical example, change the source path and use a separate build output directory. Do the same for each exercise starter."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 15,
+    "title": "What you should observe",
+    "subtitle": "Expected behavior, not captured console output",
+    "cues": [
+      "Read the expected observation as a prediction. Compare it with the actual console or hardware behavior. The minimal threshold is 31000. The practical protected counter reaches 2000 after both workers finish.",
+      "Current run evidence is in training/VALIDATION.md and validation/native-results.json. Native results do not establish physical timing, DMA coherence, radio operation or power consumption."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 16,
+    "title": "Common mistakes and diagnosis",
+    "subtitle": "Find the first incorrect assumption",
+    "cues": [
+      "Thread A holding lock1 while waiting for lock2 and B holding lock2 while waiting for lock1 creates a cycle. Require both paths to acquire lock1 then lock2, and release in reverse order.",
+      "Ask learners which file, API result, counter or physical measurement would distinguish the possible causes. Preserve evidence before changing several inputs at once."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 17,
+    "title": "Exercise 1: understand",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: Change the threshold increment from 1000 to 2000. The protected result becomes 32000.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 18,
+    "title": "Exercise 2: apply",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: The solution adds mirrored_counter and increments it under the same mutex as counter. After both workers signal completion, both values are 2000. The invariant holds at every unlock boundary.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 19,
+    "title": "Exercise 3: debug or design",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: Thread A holding lock1 while waiting for lock2 and B holding lock2 while waiting for lock1 creates a cycle. Require both paths to acquire lock1 then lock2, and release in reverse order.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 20,
+    "title": "Knowledge check",
+    "subtitle": "Answer before revealing the trainer notes",
+    "cues": [
+      "Answer: No. It helps a mutex owner run when higher-priority threads wait. Circular lock dependencies still need a separate design rule.",
+      "Follow-up: Thread A holding lock1 while waiting for lock2 and B holding lock2 while waiting for lock1 creates a cycle. Require both paths to acquire lock1 then lock2, and release in reverse order.",
+      "Ask for a specific API contract or generated artifact. A memorized term without the correct execution context or ownership rule is incomplete."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 21,
+    "title": "Recap and next practice",
+    "subtitle": "Explain the behavior before adding more complexity",
+    "cues": [
+      "Use the learner's own explanation to decide whether to progress. No. It helps a mutex owner run when higher-priority threads wait. Circular lock dependencies still need a separate design rule.",
+      "Use a consistent global order when acquiring multiple locks. Deadlock can occur when threads wait in a cycle. Keep this constraint visible when the next topic adds concurrency or hardware."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 22,
+    "title": "References and practical limits",
+    "subtitle": "Use the pinned source and the project-specific guide",
+    "cues": [
+      "Reference: https://github.com/zephyrproject-rtos/zephyr/tree/v4.2.0",
+      "Reference: https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  }
+]

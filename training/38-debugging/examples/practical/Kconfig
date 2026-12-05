@@ -1,0 +1,5 @@
+mainmenu "TechDhaba Day8 controlled fatal lab"
+config TD_INJECT_FATAL
+ bool "Invoke k_panic deliberately"
+ default n
+source "Kconfig.zephyr"

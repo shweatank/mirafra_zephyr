@@ -1,0 +1,1 @@
+/ { td0: td-counter { compatible = "techdhaba,virtual-counter"; initial-value = <7>; status = "okay"; }; };

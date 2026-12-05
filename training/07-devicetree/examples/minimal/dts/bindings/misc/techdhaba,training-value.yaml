@@ -1,0 +1,7 @@
+description: Build-time training value, without a runtime driver
+compatible: "techdhaba,training-value"
+include: base.yaml
+properties:
+  initial-value:
+    type: int
+    required: true

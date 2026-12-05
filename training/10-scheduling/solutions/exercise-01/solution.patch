@@ -1,0 +1,11 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -8,7 +8,7 @@
+     k_busy_wait(20000); /* A bounded CPU burst for this scheduling experiment. */
+     printk("worker finishes CPU burst\n");
+ }
+-K_THREAD_DEFINE(worker_id, 1024, worker, NULL, NULL, NULL, 5, 0, 10);
++K_THREAD_DEFINE(worker_id, 1024, worker, NULL, NULL, NULL, 2, 0, 10);
+ int main(void)
+ {
+     for (int i=0; i<5; ++i) {

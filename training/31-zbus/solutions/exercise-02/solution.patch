@@ -1,0 +1,15 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -10,8 +10,11 @@
+            s->valid && s->milli_c >= 30000);
+ }
+ ZBUS_LISTENER_DEFINE(status_listener, observer);
++static unsigned publications;
++static void count_publication(const struct zbus_channel *chan) { ARG_UNUSED(chan); printk("publications=%u\n",++publications); }
++ZBUS_LISTENER_DEFINE(count_listener,count_publication);
+ ZBUS_CHAN_DEFINE(latest, struct sample, NULL, NULL,
+-                 ZBUS_OBSERVERS(status_listener), ZBUS_MSG_INIT(0));
++                 ZBUS_OBSERVERS(status_listener,count_listener), ZBUS_MSG_INIT(0));
+ static void process(void *a, void *b, void *c)
+ {
+     ARG_UNUSED(a); ARG_UNUSED(b); ARG_UNUSED(c);

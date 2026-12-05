@@ -1,0 +1,14 @@
+--- a/app.overlay
++++ b/app.overlay
+@@ -1 +1 @@
+-/ { td0: td-counter { compatible = "techdhaba,virtual-counter"; initial-value = <7>; status = "okay"; }; };
++/ { td0: td-counter { compatible = "techdhaba,virtual-counter"; initial-value = <9>; status = "okay"; }; };
+--- a/src/main.c
++++ b/src/main.c
+@@ -10,5 +10,5 @@
+     int rc = td_counter_read(dev, &value);
+     if (rc) { printk("read=%d\n", rc); return 1; }
+     printk("virtual counter=%d\n", value);
+-    return value == 7 ? 0 : 1;
++    return value == 9 ? 0 : 1;
+ }

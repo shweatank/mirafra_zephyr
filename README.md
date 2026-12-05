@@ -5,6 +5,11 @@ for TechDhaba training by Prashant Soni.
 
 ## Start here
 
+**New: [40-topic learning series](training/README.md)** — separate editable
+PowerPoints and matching PDFs, simple explanations, 80 examples, and 120 exercises
+with separate worked solutions. Follow the [roadmap](training/learning-roadmap.md)
+and read the [current validation](training/VALIDATION.md) before a lab.
+
 | Material | Location |
 | --- | --- |
 | Day 2 configuration notes | [Day 2 masterclass](notes/day-02/TechDhaba_Zephyr_Day2_Masterclass.md) |

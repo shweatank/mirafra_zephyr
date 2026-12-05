@@ -1,0 +1,3384 @@
+{
+  "zephyr": "v4.2.0",
+  "zephyr_commit": "413b789deb391d3a37d06b463288a5fe765ee57e",
+  "board": "native_sim/native/64",
+  "unique_builds": 87,
+  "project_paths": 145,
+  "passed": 87,
+  "results": [
+    {
+      "hash": "767fd970a2fa42dc92b5a4a798c049b10db81f554f79be62524ebecce43454b3",
+      "paths": [
+        "training/01-overview/examples/minimal",
+        "training/02-setup-west/examples/minimal",
+        "training/02-setup-west/solutions/exercise-01/reference",
+        "training/03-build-generated/examples/minimal",
+        "training/03-build-generated/solutions/exercise-01/reference",
+        "training/04-boot-init/examples/practical",
+        "training/04-boot-init/solutions/exercise-02/reference",
+        "training/04-boot-init/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/01-overview/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/767fd970a2fa",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/767fd970a2fa",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/767fd970a2fa/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nTechDhaba: entered main at 0 ms\nheartbeat 0\nheartbeat 1\nheartbeat 2\nheartbeat 3\nheartbeat 4\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 14.73
+    },
+    {
+      "hash": "977274f31fef1ba6cb094f96beb209f91fb6cd9d9ee1f92d89071aa63a33a38f",
+      "paths": [
+        "training/01-overview/examples/practical",
+        "training/01-overview/solutions/exercise-03/reference",
+        "training/02-setup-west/examples/practical",
+        "training/02-setup-west/solutions/exercise-02/reference",
+        "training/02-setup-west/solutions/exercise-03/reference",
+        "training/09-threads/examples/minimal"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/01-overview/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/977274f31fef",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/977274f31fef",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/977274f31fef/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nmain 0\nworker 0\nworker 1\nmain 1\nworker 2\nworker 3\nmain 2\nworker 4\nworker 5\nmain 3\nworker 6\nworker 7\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 14.73
+    },
+    {
+      "hash": "855362ef44f3cba446e0d16b5217c81b24d86ffe7b4b55432527571db5b64a29",
+      "paths": [
+        "training/01-overview/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/01-overview/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/855362ef44f3",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/855362ef44f3",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/855362ef44f3/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nTechDhaba: entered main at 0 ms\ntraining heartbeat 0\ntraining heartbeat 1\ntraining heartbeat 2\ntraining heartbeat 3\ntraining heartbeat 4\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 14.73
+    },
+    {
+      "hash": "621034aa41ad08ba0dbd52a633a961c503af0d8f4eb6520e87d4d142ddea4ca6",
+      "paths": [
+        "training/01-overview/solutions/exercise-02/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/01-overview/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/621034aa41ad",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/621034aa41ad",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/621034aa41ad/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nmain role: 0\nworker role: 0\nworker role: 1\nmain role: 1\nworker role: 2\nworker role: 3\nmain role: 2\nworker role: 4\nworker role: 5\nmain role: 3\nworker role: 6\nworker role: 7\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.21
+    },
+    {
+      "hash": "d6776cc3703ea4efdc14eb1c48b85c2fabab1a1d5bc345ca4dcea0eeb7ed5d10",
+      "paths": [
+        "training/03-build-generated/examples/practical",
+        "training/03-build-generated/solutions/exercise-02/reference",
+        "training/03-build-generated/solutions/exercise-03/reference",
+        "training/07-devicetree/examples/practical",
+        "training/07-devicetree/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/03-build-generated/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/d6776cc3703e",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/d6776cc3703e",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/d6776cc3703e/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nvirtual counter=7\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.07
+    },
+    {
+      "hash": "1aaeddb57bb937a5b2722b72233637db90a72d5db3f64264e651948d6571035f",
+      "paths": [
+        "training/04-boot-init/examples/minimal"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/04-boot-init/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/1aaeddb57bb9",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/1aaeddb57bb9",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/1aaeddb57bb9/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nOur init markers: 12PQA, then main\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.24
+    },
+    {
+      "hash": "05fc32b37486f3bff6454c285e748b36bfae7a67f14f13689d0447ba453e9fab",
+      "paths": [
+        "training/04-boot-init/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/04-boot-init/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/05fc32b37486",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/05fc32b37486",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/05fc32b37486/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nOur init markers: 12QPA, then main\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.46
+    },
+    {
+      "hash": "afc1aac42a2347bc2820154d58139c3406877cfd8cf26d9cdf9f2a1dd13d0dc4",
+      "paths": [
+        "training/05-cmake-scopes/examples/minimal",
+        "training/05-cmake-scopes/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/05-cmake-scopes/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/afc1aac42a23",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/afc1aac42a23",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/afc1aac42a23/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nalarm=1\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.36
+    },
+    {
+      "hash": "03df935e5e4dd8d6a00dbe2ae94f384869fcb154ec7b1436d325fbedc4479b4d",
+      "paths": [
+        "training/05-cmake-scopes/examples/practical",
+        "training/05-cmake-scopes/solutions/exercise-02/reference",
+        "training/05-cmake-scopes/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/05-cmake-scopes/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/03df935e5e4d",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/03df935e5e4d",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/03df935e5e4d/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nmilli_c=31000 alarm=1\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.38
+    },
+    {
+      "hash": "561023d63fbc1992217ab865779e1f8f604f0f6d109866d15438ecf0e5b0d487",
+      "paths": [
+        "training/06-kconfig/examples/minimal"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/06-kconfig/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/561023d63fbc",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/561023d63fbc",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/561023d63fbc/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nheartbeat=0 period=100 ms\nheartbeat=1 period=100 ms\nheartbeat=2 period=100 ms\nheartbeat=3 period=100 ms\nheartbeat=4 period=100 ms\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.12
+    },
+    {
+      "hash": "521582dd4159b946ac73e0cdb4b47bd04f0feede1cf6d460f690de521864968d",
+      "paths": [
+        "training/06-kconfig/examples/practical",
+        "training/06-kconfig/solutions/exercise-02/reference",
+        "training/06-kconfig/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/06-kconfig/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/521582dd4159",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/521582dd4159",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/521582dd4159/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nheartbeat=0 period=100 ms\nuptime=110\nheartbeat=1 period=100 ms\nuptime=220\nheartbeat=2 period=100 ms\nuptime=330\nheartbeat=3 period=100 ms\nuptime=440\nheartbeat=4 period=100 ms\nuptime=550\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.05
+    },
+    {
+      "hash": "791bcb8056f5f883e907195c7a7286e7563a6aa2c87dd8d77b07926d6dbbc846",
+      "paths": [
+        "training/06-kconfig/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/06-kconfig/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/791bcb8056f5",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/791bcb8056f5",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/791bcb8056f5/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nheartbeat=0 period=200 ms\nheartbeat=1 period=200 ms\nheartbeat=2 period=200 ms\nheartbeat=3 period=200 ms\nheartbeat=4 period=200 ms\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.16
+    },
+    {
+      "hash": "516e8c8ef294520aa72a237177f0ebd3914be55159bd019bb12bef84ee1857fc",
+      "paths": [
+        "training/07-devicetree/examples/minimal"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/07-devicetree/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/516e8c8ef294",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/516e8c8ef294",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/516e8c8ef294/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nDT value=7\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.48
+    },
+    {
+      "hash": "a6c2946855ffb2c7a2c9a93789c6c258f5c7d9e06fac3bd5be299e4e3ebc17dc",
+      "paths": [
+        "training/07-devicetree/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/07-devicetree/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/a6c2946855ff",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/a6c2946855ff",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/a6c2946855ff/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nDT value=9\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.28
+    },
+    {
+      "hash": "dbc6b922ede2ce50f280aa2882a18e30a759a572634dfe612b07fb0c28d8a5b6",
+      "paths": [
+        "training/07-devicetree/solutions/exercise-02/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/07-devicetree/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/dbc6b922ede2",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/dbc6b922ede2",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/dbc6b922ede2/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nvirtual counter=7\nsecond counter=100 rc=0\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 16.53
+    },
+    {
+      "hash": "0ccfb9c02881d35a879370156df79b3f7e5bb56f9f82edcec8f6ee62b84ff730",
+      "paths": [
+        "training/08-device-model/examples/minimal"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/08-device-model/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/0ccfb9c02881",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/0ccfb9c02881",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/0ccfb9c02881/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nvirtual counter=7\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.19
+    },
+    {
+      "hash": "f423f7028eb061bc4ff2c77ff1a72b0c21ea273d7b559219d9052faa6bb0c5ce",
+      "paths": [
+        "training/08-device-model/examples/practical",
+        "training/08-device-model/solutions/exercise-02/reference",
+        "training/08-device-model/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/08-device-model/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/f423f7028eb0",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/f423f7028eb0",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/f423f7028eb0/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nInitial: demo0=10 demo1=100\nUpdated: demo0=42 demo1=100\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.12
+    },
+    {
+      "hash": "0f23b5c66ae26cf844e0984e282d1bb16409bf487061dd1663861488dc63a937",
+      "paths": [
+        "training/08-device-model/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/08-device-model/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/0f23b5c66ae2",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/0f23b5c66ae2",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/0f23b5c66ae2/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nvirtual counter=9\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 12.97
+    },
+    {
+      "hash": "ccd6b19749092206ea0260bde67b73beec6663132739df9a076a131b7b814558",
+      "paths": [
+        "training/09-threads/examples/practical",
+        "training/09-threads/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/09-threads/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/ccd6b1974909",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/ccd6b1974909",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/ccd6b1974909/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nresult=42\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 12.98
+    },
+    {
+      "hash": "36e5caa864f3970d1a572a17ebdb8a0786afeb0e7108d521f4c6d25a79a0d90e",
+      "paths": [
+        "training/09-threads/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/09-threads/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/36e5caa864f3",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/36e5caa864f3",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/36e5caa864f3/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nmain 0\nworker 0\nworker 1\nworker 2\nworker 3\nmain 1\nworker 4\nworker 5\nworker 6\nworker 7\nmain 2\nmain 3\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.07
+    },
+    {
+      "hash": "2ca7b095c5a4ee4b08b7216f8a313a6398a3ef774c5b74338fb91f941e0219a7",
+      "paths": [
+        "training/09-threads/solutions/exercise-02/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/09-threads/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/2ca7b095c5a4",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/2ca7b095c5a4",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/2ca7b095c5a4/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nresult=42\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 12.96
+    },
+    {
+      "hash": "fa27b437a0dc802b707f906506b69857761d667125147abff434582ac1fee3eb",
+      "paths": [
+        "training/10-scheduling/examples/minimal"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/10-scheduling/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/fa27b437a0dc",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/fa27b437a0dc",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/fa27b437a0dc/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nmain tick=0 at=0\nmain tick=1 at=20\nworker starts priority=5\nmain tick=2 at=40\nworker finishes CPU burst\nmain tick=3 at=60\nmain tick=4 at=80\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.17
+    },
+    {
+      "hash": "ceec2e1d9b2ca957b0bd41f476de60f370e304b0d7f84b41252c6c675851ced3",
+      "paths": [
+        "training/10-scheduling/examples/practical",
+        "training/10-scheduling/solutions/exercise-02/reference",
+        "training/10-scheduling/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/10-scheduling/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/ceec2e1d9b2c",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/ceec2e1d9b2c",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/ceec2e1d9b2c/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nmain tick=0 at=0\nworker starts priority=-16\nworker finishes CPU burst\nmain tick=1 at=40\nmain tick=2 at=60\nmain tick=3 at=80\nmain tick=4 at=100\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.18
+    },
+    {
+      "hash": "03d20c8c8dcf40ab60ba72d4d68246fa390c6490d9f4b7a8b124ffd01ce0da6c",
+      "paths": [
+        "training/10-scheduling/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/10-scheduling/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/03d20c8c8dcf",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/03d20c8c8dcf",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/03d20c8c8dcf/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nmain tick=0 at=0\nmain tick=1 at=20\nworker starts priority=2\nmain tick=2 at=40\nworker finishes CPU burst\nmain tick=3 at=60\nmain tick=4 at=80\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.17
+    },
+    {
+      "hash": "df719ffc385da97c7d916f388acee88b1b99fdcd0900b92b563ed590354909d5",
+      "paths": [
+        "training/11-timing/examples/minimal"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/11-timing/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/df719ffc385d",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/df719ffc385d",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/df719ffc385d/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nStart one-shot deadline\nOne-shot expirations=1\nNew expirations=0\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.11
+    },
+    {
+      "hash": "bc1f0ff333701350831fd70c1f9e8c3c7becc9110da98406aafb37e766d6f0d2",
+      "paths": [
+        "training/11-timing/examples/practical",
+        "training/11-timing/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/11-timing/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/bc1f0ff33370",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/bc1f0ff33370",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/bc1f0ff33370/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nrelease=0 late_ms=0\nrelease=1 late_ms=0\nrelease=2 late_ms=0\nrelease=3 late_ms=0\nrelease=4 late_ms=0\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.3
+    },
+    {
+      "hash": "6739c9fff536c3bda9cc17c9d8a64299fc4beb4ae723211a208d9e5c12c3ca90",
+      "paths": [
+        "training/11-timing/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/11-timing/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/6739c9fff536",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/6739c9fff536",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/6739c9fff536/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nStart one-shot deadline\nOne-shot expirations=1\nNew expirations=0\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.33
+    },
+    {
+      "hash": "f02437705921609fb6808ef01b3aaf68786fed93a3c72fe1676899dd9495d229",
+      "paths": [
+        "training/11-timing/solutions/exercise-02/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/11-timing/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/f02437705921",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/f02437705921",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/f02437705921/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nrelease=0 late_ms=0\nrelease=1 late_ms=0\nrelease=2 late_ms=0\nrelease=3 late_ms=0\nrelease=4 late_ms=0\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.31
+    },
+    {
+      "hash": "8670bbe5462a85b2c330c401118fa6ba7d6e03d0edead374d06d4cd81cce9a70",
+      "paths": [
+        "training/12-interrupts/examples/minimal",
+        "training/12-interrupts/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/12-interrupts/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/8670bbe5462a",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/8670bbe5462a",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/8670bbe5462a/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nmain ISR context: 0\ntimer ISR context: 1, work ISR context: 0\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.66
+    },
+    {
+      "hash": "e5997ee1e5b0a28c2b1f4793f8b79125545749171a893dc8ce569f343bc2c800",
+      "paths": [
+        "training/12-interrupts/examples/practical",
+        "training/12-interrupts/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/12-interrupts/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/e5997ee1e5b0",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/e5997ee1e5b0",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/e5997ee1e5b0/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nLab 1: timer events, period=250 ms\nseq=1 time_ms=250 worker_delay_ms=0 dropped=0\nseq=2 time_ms=500 worker_delay_ms=0 dropped=0\nseq=3 time_ms=750 worker_delay_ms=0 dropped=0\nseq=4 time_ms=1000 worker_delay_ms=0 dropped=0\nseq=5 time_ms=1250 worker_delay_ms=0 dropped=0\nseq=6 time_ms=1500 worker_delay_ms=0 dropped=0\nseq=7 time_ms=1750 worker_delay_ms=0 dropped=0\nseq=8 time_ms=2000 worker_delay_ms=0 dropped=0\nseq=9 time_ms=2250 worker_delay_ms=0 dropped=0\nseq=10 time_ms=2500 worker_delay_ms=0 dropped=0\nseq=11 time_ms=2750 worker_delay_ms=0 dropped=0\nseq=12 time_ms=3000 worker_delay_ms=0 dropped=0\nseq=13 time_ms=3250 worker_delay_ms=0 dropped=0\nseq=14 time_ms=3500 worker_delay_ms=0 dropped=0\nseq=15 time_ms=3750 worker_delay_ms=0 dropped=0\nseq=16 time_ms=4000 worker_delay_ms=0 dropped=0\nseq=17 time_ms=4250 worker_delay_ms=0 dropped=0\nseq=18 time_ms=4500 worker_delay_ms=0 dropped=0\nseq=19 time_ms=4750 worker_delay_ms=0 dropped=0\nseq=20 time_ms=5000 worker_delay_ms=0 dropped=0\nLab finished. dropped=0\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.46
+    },
+    {
+      "hash": "802a456f5115857313b8f8ed1a60f319eb5089da2be5cfd9af79d9ab8ba1a3fd",
+      "paths": [
+        "training/12-interrupts/solutions/exercise-02/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/12-interrupts/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/802a456f5115",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/802a456f5115",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/802a456f5115/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nLab 1: timer events, period=250 ms\nseq=1 time_ms=250 worker_delay_ms=0 dropped=0\nseq=2 time_ms=500 worker_delay_ms=0 dropped=0\nseq=3 time_ms=750 worker_delay_ms=0 dropped=0\nseq=4 time_ms=1000 worker_delay_ms=0 dropped=0\nseq=5 time_ms=1250 worker_delay_ms=0 dropped=0\nseq=6 time_ms=1500 worker_delay_ms=0 dropped=0\nseq=7 time_ms=1750 worker_delay_ms=0 dropped=0\nseq=8 time_ms=2000 worker_delay_ms=0 dropped=0\nseq=9 time_ms=2250 worker_delay_ms=0 dropped=0\nseq=10 time_ms=2500 worker_delay_ms=0 dropped=0\nseq=11 time_ms=2750 worker_delay_ms=0 dropped=0\nseq=12 time_ms=3000 worker_delay_ms=0 dropped=0\nseq=13 time_ms=3250 worker_delay_ms=0 dropped=0\nseq=14 time_ms=3500 worker_delay_ms=0 dropped=0\nseq=15 time_ms=3750 worker_delay_ms=0 dropped=0\nseq=16 time_ms=4000 worker_delay_ms=0 dropped=0\nseq=17 time_ms=4250 worker_delay_ms=0 dropped=0\nseq=18 time_ms=4500 worker_delay_ms=0 dropped=0\nseq=19 time_ms=4750 worker_delay_ms=0 dropped=0\nseq=20 time_ms=5000 worker_delay_ms=0 dropped=0\nLab finished. dropped=0\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.46
+    },
+    {
+      "hash": "c67665e36143568a55a16a90a841194d477504b1b2994eb9245eecf68de5af0c",
+      "paths": [
+        "training/13-workqueues/examples/minimal",
+        "training/13-workqueues/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/13-workqueues/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/c67665e36143",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/c67665e36143",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/c67665e36143/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nDelayed handler runs at 370 ms\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.47
+    },
+    {
+      "hash": "d57a5437e364c7577df7419a61039721197b999063cc14cd8d7a721f84eff9ac",
+      "paths": [
+        "training/13-workqueues/examples/practical",
+        "training/13-workqueues/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/13-workqueues/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/d57a5437e364",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/d57a5437e364",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/d57a5437e364/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nUnprocessed=0 submit_errors=0\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.35
+    },
+    {
+      "hash": "96eb959cfe6fbc79489ae5a6b2d02b1c802bffc7533da26df166277cad445e44",
+      "paths": [
+        "training/13-workqueues/solutions/exercise-02/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/13-workqueues/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/96eb959cfe6f",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/96eb959cfe6f",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/96eb959cfe6f/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nWork handler processes 1 events\nUnprocessed=0 submit_errors=0\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.24
+    },
+    {
+      "hash": "f7456b43a7b6431000fd92c86dd5f4a7d2638b47eef43e9dea02e76fc77b97dc",
+      "paths": [
+        "training/14-mutexes/examples/minimal"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/14-mutexes/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/f7456b43a7b6",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/f7456b43a7b6",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/f7456b43a7b6/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nthreshold=31000\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.52
+    },
+    {
+      "hash": "c9a815aa5f9e7607bd281ddf7187e6588e5d90ea535c5b735b6f49f5eabacab9",
+      "paths": [
+        "training/14-mutexes/examples/practical",
+        "training/14-mutexes/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/14-mutexes/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/c9a815aa5f9e",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/c9a815aa5f9e",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/c9a815aa5f9e/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\ncounter=2000 expected=2000\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.56
+    },
+    {
+      "hash": "e52b84275e70889091740397fc7dddda9c28272a0a95bd309e9880c9a8283d96",
+      "paths": [
+        "training/14-mutexes/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/14-mutexes/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/e52b84275e70",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/e52b84275e70",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/e52b84275e70/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nthreshold=32000\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.65
+    },
+    {
+      "hash": "41dd289929558de1db89fdbc1533f0bbb7aa214be3323ff2d37f092c401e95d1",
+      "paths": [
+        "training/14-mutexes/solutions/exercise-02/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/14-mutexes/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/41dd28992955",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/41dd28992955",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/41dd28992955/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\ncounter=2000 expected=2000\nmirrored=2000\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.24
+    },
+    {
+      "hash": "c854ea81d9cfc090e65b5e6f05ccef9be13741536c31bdd0cdb2ddd855c8bc66",
+      "paths": [
+        "training/15-semaphores/examples/minimal"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/15-semaphores/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/c854ea81d9cf",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/c854ea81d9cf",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/c854ea81d9cf/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nfirst=0 second=-16 available=0\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.3
+    },
+    {
+      "hash": "d7ac1f491583feeb5d71275bdab485feae94bbb6bb38a37c6c5a46fce8b5a33d",
+      "paths": [
+        "training/15-semaphores/examples/practical",
+        "training/15-semaphores/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/15-semaphores/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/d7ac1f491583",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/d7ac1f491583",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/d7ac1f491583/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nWorker handles notification 1\nWorker handles notification 2\nWorker handles notification 3\nWorker handles notification 4\nWorker handles notification 5\nWorker handles notification 6\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.55
+    },
+    {
+      "hash": "b44fa2748285042a22ffffeb31f4f3d6fb833f57cd80ff5c8266c21e6bbbcf45",
+      "paths": [
+        "training/15-semaphores/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/15-semaphores/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/b44fa2748285",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/b44fa2748285",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/b44fa2748285/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nfirst=0 second=0 available=0\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.53
+    },
+    {
+      "hash": "6b4347d180b2f2ce962c45aedfce9ddc9fa4aa36a94b573f71c13990401de50a",
+      "paths": [
+        "training/15-semaphores/solutions/exercise-02/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/15-semaphores/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/6b4347d180b2",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/6b4347d180b2",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/6b4347d180b2/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nWorker handles notification 1\nWorker handles notification 2\nWorker handles notification 3\nWorker handles notification 4\nWorker handles notification 5\nWorker handles notification 6\nattempts=15 consumed=6\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 16.48
+    },
+    {
+      "hash": "a32ccf346dffd1e09473510c4a655eca9cd56e93eb3ff722c64a8d127c109fca",
+      "paths": [
+        "training/16-message-queues/examples/minimal"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/16-message-queues/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/a32ccf346dff",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/a32ccf346dff",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/a32ccf346dff/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nseq=0 temp=24000 mC\nseq=1 temp=24010 mC\ndrop seq=6 rc=-11\ndrop seq=7 rc=-11\ndrop seq=8 rc=-11\nseq=2 temp=24020 mC\nseq=3 temp=24030 mC\nseq=4 temp=24040 mC\nseq=5 temp=24050 mC\nseq=9 temp=24090 mC\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.44
+    },
+    {
+      "hash": "7e3131a714ef807692de932749d39d8802cbc3f341eafe42bf035e0206a5df90",
+      "paths": [
+        "training/16-message-queues/examples/practical",
+        "training/16-message-queues/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/16-message-queues/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/7e3131a714ef",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/7e3131a714ef",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/7e3131a714ef/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nLab 1: timer events, period=10 ms\nseq=1 time_ms=10 worker_delay_ms=0 dropped=0\nseq=2 time_ms=20 worker_delay_ms=100 dropped=3\nseq=3 time_ms=30 worker_delay_ms=200 dropped=13\nseq=4 time_ms=40 worker_delay_ms=300 dropped=23\nseq=5 time_ms=50 worker_delay_ms=400 dropped=33\nseq=6 time_ms=60 worker_delay_ms=500 dropped=43\nseq=7 time_ms=70 worker_delay_ms=600 dropped=53\nseq=8 time_ms=80 worker_delay_ms=700 dropped=63\nseq=9 time_ms=90 worker_delay_ms=800 dropped=73\nseq=13 time_ms=130 worker_delay_ms=870 dropped=83\nseq=24 time_ms=240 worker_delay_ms=870 dropped=93\nseq=35 time_ms=350 worker_delay_ms=870 dropped=103\nseq=46 time_ms=460 worker_delay_ms=870 dropped=113\nseq=57 time_ms=570 worker_delay_ms=870 dropped=123\nseq=68 time_ms=680 worker_delay_ms=870 dropped=133\nseq=79 time_ms=790 worker_delay_ms=870 dropped=143\nseq=90 time_ms=900 worker_delay_ms=870 dropped=153\nseq=101 time_ms=1010 worker_delay_ms=870 dropped=163\nseq=112 time_ms=1120 worker_delay_ms=870 dropped=173\nseq=123 time_ms=1230 worker_delay_ms=870 dropped=183\nLab finished. dropped=193\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.41
+    },
+    {
+      "hash": "3300ffc2d5f52eb13162bd7b7a6aeea09c62f92cb02f0847a985762e71e0733e",
+      "paths": [
+        "training/16-message-queues/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/16-message-queues/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/3300ffc2d5f5",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/3300ffc2d5f5",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/3300ffc2d5f5/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nseq=0 temp=24000 mC\ndrop seq=3 rc=-11\ndrop seq=4 rc=-11\nseq=1 temp=24010 mC\ndrop seq=6 rc=-11\ndrop seq=7 rc=-11\nseq=2 temp=24020 mC\ndrop seq=9 rc=-11\nseq=5 temp=24050 mC\nseq=8 temp=24080 mC\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.19
+    },
+    {
+      "hash": "2425427eba00226a351be1604a1dbc70b838354a4b7bb92a68c34557a9842a64",
+      "paths": [
+        "training/16-message-queues/solutions/exercise-02/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/16-message-queues/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/2425427eba00",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/2425427eba00",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/2425427eba00/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nLab 1: timer events, period=10 ms\nseq=1 time_ms=10 worker_delay_ms=0 dropped=0\nseq=2 time_ms=20 worker_delay_ms=200 dropped=13\nseq=3 time_ms=30 worker_delay_ms=400 dropped=33\nseq=4 time_ms=40 worker_delay_ms=600 dropped=53\nseq=5 time_ms=50 worker_delay_ms=800 dropped=73\nseq=6 time_ms=60 worker_delay_ms=1000 dropped=93\nseq=7 time_ms=70 worker_delay_ms=1200 dropped=113\nseq=8 time_ms=80 worker_delay_ms=1400 dropped=133\nseq=9 time_ms=90 worker_delay_ms=1600 dropped=153\nseq=23 time_ms=230 worker_delay_ms=1670 dropped=173\nseq=44 time_ms=440 worker_delay_ms=1670 dropped=193\nseq=65 time_ms=650 worker_delay_ms=1670 dropped=213\nseq=86 time_ms=860 worker_delay_ms=1670 dropped=233\nseq=107 time_ms=1070 worker_delay_ms=1670 dropped=253\nseq=128 time_ms=1280 worker_delay_ms=1670 dropped=273\nseq=149 time_ms=1490 worker_delay_ms=1670 dropped=293\nseq=170 time_ms=1700 worker_delay_ms=1670 dropped=313\nseq=191 time_ms=1910 worker_delay_ms=1670 dropped=333\nseq=212 time_ms=2120 worker_delay_ms=1670 dropped=353\nseq=233 time_ms=2330 worker_delay_ms=1670 dropped=373\nLab finished. dropped=393\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.41
+    },
+    {
+      "hash": "7699a20a29d59d45ab54971883990415c16c7a02dd9d788a706bfa5c663cf186",
+      "paths": [
+        "training/17-fifo-lifo/examples/minimal"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/17-fifo-lifo/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/7699a20a29d5",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/7699a20a29d5",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/7699a20a29d5/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nitem=10\nitem=11\nitem=12\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.15
+    },
+    {
+      "hash": "96fcb9d714c0d3e712d22f01087bfa649fba49dfc9ab1e4fba9cb78bb649d148",
+      "paths": [
+        "training/17-fifo-lifo/examples/practical",
+        "training/17-fifo-lifo/solutions/exercise-03/reference",
+        "training/19-memory/examples/practical",
+        "training/19-memory/solutions/exercise-02/reference",
+        "training/19-memory/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/17-fifo-lifo/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/96fcb9d714c0",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/96fcb9d714c0",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/96fcb9d714c0/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nconsume seq=0\nconsume seq=1\nconsume seq=2\nconsume seq=3\nconsume seq=4\nconsume seq=5\nconsume seq=6\nconsume seq=7\nconsume seq=8\nconsume seq=9\nconsume seq=10\nconsume seq=11\nfree blocks=4 expected=4\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.69
+    },
+    {
+      "hash": "cde5417330d537cd8ff9b1495cf6d7efe51d811ee8fb3f8c73fc632f8602d06e",
+      "paths": [
+        "training/17-fifo-lifo/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/17-fifo-lifo/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/cde5417330d5",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/cde5417330d5",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/cde5417330d5/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nitem=10\nitem=11\nitem=12\nlifo=12\nlifo=11\nlifo=10\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.53
+    },
+    {
+      "hash": "665c839d978d07c0e377fafd4c1ba1a1d3efcf0e128be651a5191dcfd1ae9e12",
+      "paths": [
+        "training/17-fifo-lifo/solutions/exercise-02/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/17-fifo-lifo/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/665c839d978d",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/665c839d978d",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/665c839d978d/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nconsume seq=0\nconsume seq=1\nconsume seq=2\nconsume seq=3\nconsume seq=4\nconsume seq=5\nconsume seq=6\nconsume seq=7\nconsume seq=8\nconsume seq=9\nconsume seq=10\nconsume seq=11\nfree blocks=4 expected=4\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.53
+    },
+    {
+      "hash": "d9fc87e87c672c38b0fe97a176115ad1a928612c514c26d17734933f66617943",
+      "paths": [
+        "training/18-events-polling/examples/minimal"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/18-events-polling/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/d9fc87e87c67",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/d9fc87e87c67",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/d9fc87e87c67/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nflags=1 count=1\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.17
+    },
+    {
+      "hash": "04d259521f8d5d24182e8703d12dfa1d1ded4b0e4fcc975809274587e45b1b30",
+      "paths": [
+        "training/18-events-polling/examples/practical",
+        "training/18-events-polling/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/18-events-polling/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/04d259521f8d",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/04d259521f8d",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/04d259521f8d/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\ntake after poll=0\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.23
+    },
+    {
+      "hash": "21a2b31acc97474139a01c3fbee59d7005961112b1170d0d17005bf6a441b01a",
+      "paths": [
+        "training/18-events-polling/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/18-events-polling/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/21a2b31acc97",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/21a2b31acc97",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/21a2b31acc97/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nflags=1 count=2\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.16
+    },
+    {
+      "hash": "3eec45ced2d59b2504661aedff849d067547afc64412a979c16d76ad03696280",
+      "paths": [
+        "training/18-events-polling/solutions/exercise-02/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/18-events-polling/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/3eec45ced2d5",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/3eec45ced2d5",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/3eec45ced2d5/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nstop received rc=0\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.3
+    },
+    {
+      "hash": "c877a5efe9fefd84421abbf8844724c97920f3db690ec0a77815e6c3128bb078",
+      "paths": [
+        "training/19-memory/examples/minimal"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/19-memory/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/c877a5efe9fe",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/c877a5efe9fe",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/c877a5efe9fe/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nalloc=0,0 exhausted=-12\nheap_ok=1\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.18
+    },
+    {
+      "hash": "d49b251e36047709156f05fd235400f23e5f5939667c6c2d7c38d11aed32ddeb",
+      "paths": [
+        "training/19-memory/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/19-memory/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/d49b251e3604",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/d49b251e3604",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/d49b251e3604/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nalloc=0,0 exhausted=-12\nreallocate=0\nheap_ok=1\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.24
+    },
+    {
+      "hash": "dc62bbcd7fdc43b69ad6310484c4da0dc236eb2c6b594cf6932e5aec7fda431f",
+      "paths": [
+        "training/20-atomics-ringbuffers/examples/minimal"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/20-atomics-ringbuffers/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/dc62bbcd7fdc",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/dc62bbcd7fdc",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/dc62bbcd7fdc/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nwritten=8 read=8 match=1\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.22
+    },
+    {
+      "hash": "0fea8a2f829328962c5ada4b6e30282efb4aa08afe96ca134405512016399e24",
+      "paths": [
+        "training/20-atomics-ringbuffers/examples/practical",
+        "training/20-atomics-ringbuffers/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/20-atomics-ringbuffers/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/0fea8a2f8293",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/0fea8a2f8293",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/0fea8a2f8293/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nframe length=2 sample=42\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.27
+    },
+    {
+      "hash": "a7f407ead18386332bfe8753953f1c2683ea98907bdf4a1c267d0384a3e5016c",
+      "paths": [
+        "training/20-atomics-ringbuffers/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/20-atomics-ringbuffers/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/a7f407ead183",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/a7f407ead183",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/a7f407ead183/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nwritten=8 read=8 match=1\nretried=2 total=10 full_match=1\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 16.37
+    },
+    {
+      "hash": "3f7283127fade70b041dd1e1928c3a72dc260134cd97df5dae7b4b3094a26d57",
+      "paths": [
+        "training/20-atomics-ringbuffers/solutions/exercise-02/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/20-atomics-ringbuffers/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/3f7283127fad",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/3f7283127fad",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/3f7283127fad/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nframe length=2 sample=42\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 14.21
+    },
+    {
+      "hash": "91a255aa4a8f10f6acce54c0e78fca91e16e059a269a72640edbb716afa2da07",
+      "paths": [
+        "training/30-logging/examples/minimal",
+        "training/30-logging/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/30-logging/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/91a255aa4a8f",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/91a255aa4a8f",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/91a255aa4a8f/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\n[00:00:00.000,000] \u001b[0m<dbg> os: k_sched_unlock: scheduler unlocked (0x410de0:0)\u001b[0m\n[00:00:00.000,000] \u001b[0m<inf> td_lab: monitor starts\u001b[0m\n[00:00:00.000,000] \u001b[0m<dbg> td_lab: main: threshold=30000\u001b[0m\n[00:00:00.000,000] \u001b[1;33m<wrn> td_lab: synthetic sensor unavailable\u001b[0m\n[00:00:00.000,000] \u001b[0m<dbg> os: z_tick_sleep: thread 0x410de0 for 10 ticks\u001b[0m\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.45
+    },
+    {
+      "hash": "b790086b1dd5873e3cc5e591a980c7638e94ebd66a0ecbcaf3abe2738eae06a1",
+      "paths": [
+        "training/30-logging/examples/practical",
+        "training/30-logging/solutions/exercise-02/reference",
+        "training/30-logging/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/30-logging/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/b790086b1dd5",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/b790086b1dd5",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/b790086b1dd5/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\n[00:00:00.000,000] \u001b[0m<inf> day8_diag: work item 0\u001b[0m\n[00:00:00.020,000] \u001b[0m<inf> day8_diag: work item 1\u001b[0m\n[00:00:00.040,000] \u001b[0m<inf> day8_diag: work item 2\u001b[0m\n[00:00:00.060,000] \u001b[0m<inf> day8_diag: stack inspection rc=0 unused=1496\u001b[0m\n[00:00:00.060,000] \u001b[0m<inf> day8_diag: Preserve ELF, map, config and logs for this build\u001b[0m\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.57
+    },
+    {
+      "hash": "49402f28c36c206b173080ff7a644a5de5082dce93d41d6962819f4a865b1f34",
+      "paths": [
+        "training/31-zbus/examples/minimal"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/31-zbus/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/49402f28c36c",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/49402f28c36c",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/49402f28c36c/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nlistener: 25000 mC\npublish rc=0\nlistener: 25100 mC\npublish rc=0\nlistener: 25200 mC\npublish rc=0\nlistener: 25300 mC\npublish rc=0\nlistener: 25400 mC\npublish rc=0\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.29
+    },
+    {
+      "hash": "ff04b9850480b54f6158ee46062019b4537993d4b2d63ced0548f514635be0fc",
+      "paths": [
+        "training/31-zbus/examples/practical",
+        "training/31-zbus/solutions/exercise-03/reference",
+        "training/40-capstone/examples/minimal"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/31-zbus/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/ff04b9850480",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/ff04b9850480",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/ff04b9850480/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nstate seq=0 valid=1 alarm=0\nstate seq=1 valid=1 alarm=0\nstate seq=2 valid=1 alarm=1\nstate seq=3 valid=0 alarm=0\nstate seq=4 valid=1 alarm=1\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.3
+    },
+    {
+      "hash": "a53470dfa590d2706abc57485f1b46aa86a27c7c6ffa0fda5658c2d08115c326",
+      "paths": [
+        "training/31-zbus/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/31-zbus/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/a53470dfa590",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/a53470dfa590",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/a53470dfa590/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nlistener: 26000 mC\npublish rc=0\nlistener: 26100 mC\npublish rc=0\nlistener: 26200 mC\npublish rc=0\nlistener: 26300 mC\npublish rc=0\nlistener: 26400 mC\npublish rc=0\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.28
+    },
+    {
+      "hash": "68a37a3e54ec42aa789d305d28beb5d258a103829c81927433425cc5097b967b",
+      "paths": [
+        "training/31-zbus/solutions/exercise-02/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/31-zbus/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/68a37a3e54ec",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/68a37a3e54ec",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/68a37a3e54ec/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nstate seq=0 valid=1 alarm=0\npublications=1\nstate seq=1 valid=1 alarm=0\npublications=2\nstate seq=2 valid=1 alarm=1\npublications=3\nstate seq=3 valid=0 alarm=0\npublications=4\nstate seq=4 valid=1 alarm=1\npublications=5\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.44
+    },
+    {
+      "hash": "223cf10f576739e51ff477a1cbbcd17e4f90e727275464a078d15a0db259d055",
+      "paths": [
+        "training/32-storage/examples/minimal",
+        "training/32-storage/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/32-storage/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/223cf10f5767",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/223cf10f5767",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/223cf10f5767/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8",
+        "-flash=/workspace/scratch/950d5db0f4dc/native-builds/223cf10f5767/lab-flash.bin"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nstored_boot_count=1 write_rc=4\n\nStopped at 8.010s\n",
+      "behavior_check": "persistent-roundtrip",
+      "second_console": "*** Booting Zephyr OS build v4.2.0 ***\nstored_boot_count=2 write_rc=4\n\nStopped at 8.010s\n",
+      "status": "passed",
+      "elapsed_s": 21.67
+    },
+    {
+      "hash": "a7a4174166bf601a21bebccfd8ce3cb371a31754d11b1e4d29d91fbd88faa69b",
+      "paths": [
+        "training/32-storage/examples/practical",
+        "training/32-storage/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/32-storage/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/a7a4174166bf",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/a7a4174166bf",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/a7a4174166bf/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8",
+        "-flash=/workspace/scratch/950d5db0f4dc/native-builds/a7a4174166bf/lab-flash.bin"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nloaded_threshold=30000\nsaved_threshold=31000\n\nStopped at 8.010s\n",
+      "behavior_check": "persistent-roundtrip",
+      "second_console": "*** Booting Zephyr OS build v4.2.0 ***\nloaded_threshold=31000\n\nStopped at 8.010s\n",
+      "status": "passed",
+      "elapsed_s": 21.6
+    },
+    {
+      "hash": "df8ec714c452ad5e400353cfd28ae141fd349863e93a7bfc2ea105709d949b0f",
+      "paths": [
+        "training/32-storage/solutions/exercise-02/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/32-storage/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/df8ec714c452",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/df8ec714c452",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/df8ec714c452/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8",
+        "-flash=/workspace/scratch/950d5db0f4dc/native-builds/df8ec714c452/lab-flash.bin"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nloaded_threshold=30000\nsaved_threshold=31000\nloaded_interval_ms=100\n\nStopped at 8.010s\n",
+      "behavior_check": "persistent-roundtrip",
+      "second_console": "*** Booting Zephyr OS build v4.2.0 ***\nloaded_threshold=31000\nloaded_interval_ms=250\n\nStopped at 8.010s\n",
+      "status": "passed",
+      "elapsed_s": 22.68
+    },
+    {
+      "hash": "ad143610aae76cae9c28f508a17590a1dc8ba6112cee5b538a131d58add6692d",
+      "paths": [
+        "training/34-networking/examples/minimal"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/34-networking/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/ad143610aae7",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/ad143610aae7",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/ad143610aae7/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nUDP sent=10 received=10 match=1\n\nStopped at 8.010s\nWARNING: Using a test - not safe - entropy source\n",
+      "behavior_check": "echo-match",
+      "status": "passed",
+      "elapsed_s": 16.41
+    },
+    {
+      "hash": "5d71bc1e9b49e1585df594436cd09ae47becffeceb575a2788a9842c85c75c6a",
+      "paths": [
+        "training/34-networking/examples/practical",
+        "training/34-networking/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/34-networking/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/5d71bc1e9b49",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/5d71bc1e9b49",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/5d71bc1e9b49/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nTCP sent=10 received=10 match=1\n\nStopped at 8.010s\nWARNING: Using a test - not safe - entropy source\n",
+      "behavior_check": "echo-match",
+      "status": "passed",
+      "elapsed_s": 16.32
+    },
+    {
+      "hash": "b6f3b21adf5791db79a67a0d56383965d374e1c53fa9a0760ba08b34dd7ceda6",
+      "paths": [
+        "training/34-networking/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/34-networking/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/b6f3b21adf57",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/b6f3b21adf57",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/b6f3b21adf57/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nUDP sent=9 received=9 match=1\n\nStopped at 8.010s\nWARNING: Using a test - not safe - entropy source\n",
+      "behavior_check": "echo-match",
+      "status": "passed",
+      "elapsed_s": 16.22
+    },
+    {
+      "hash": "b72800a1afeebdabbdd06e6853ca27196892da674caf2b48b2182ce57e98239b",
+      "paths": [
+        "training/34-networking/solutions/exercise-02/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/34-networking/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/b72800a1afee",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/b72800a1afee",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/b72800a1afee/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nTCP sent=84 received=84 match=1\n\nStopped at 8.010s\nWARNING: Using a test - not safe - entropy source\n",
+      "behavior_check": "echo-match",
+      "status": "passed",
+      "elapsed_s": 15.12
+    },
+    {
+      "hash": "19a53bfe9717f6b08c5ddc4a4492e01551ff296aedf3c831837947cf91170d93",
+      "paths": [
+        "training/35-modules/examples/minimal",
+        "training/35-modules/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/35-modules/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/19a53bfe9717",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/35-modules/examples/minimal/module"
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/19a53bfe9717",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/19a53bfe9717/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nmodule alarm=1\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 14.2
+    },
+    {
+      "hash": "43c9ab6d427a8ea950251da3f9377d09ea7f57ded5701bf2b8a1aa3157047fe2",
+      "paths": [
+        "training/35-modules/examples/practical",
+        "training/35-modules/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/35-modules/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/43c9ab6d427a",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/35-modules/examples/practical/module"
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/43c9ab6d427a",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/43c9ab6d427a/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nmodule alarm=1\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 14.29
+    },
+    {
+      "hash": "9d192b5b7372167b0980c01bb23dd4b7a2d2e665f166bf807f5ce84e7cd0b263",
+      "paths": [
+        "training/35-modules/solutions/exercise-02/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/35-modules/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/9d192b5b7372",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/35-modules/solutions/exercise-02/reference/module"
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/9d192b5b7372",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/9d192b5b7372/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nmodule alarm=1\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 14.18
+    },
+    {
+      "hash": "983904e0dffde605041610e6f7004b580211a0a5d3975e989b57a1d006a9da54",
+      "paths": [
+        "training/37-testing/examples/minimal",
+        "training/37-testing/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/37-testing/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/983904e0dffd",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/983904e0dffd",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/983904e0dffd/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nRunning TESTSUITE alarm\n===================================================================\nSTART - test_above\n PASS - test_above in 0.000 seconds\n===================================================================\nSTART - test_at_limit\n PASS - test_at_limit in 0.000 seconds\n===================================================================\nSTART - test_below\n PASS - test_below in 0.000 seconds\n===================================================================\nTESTSUITE alarm succeeded\n\n------ TESTSUITE SUMMARY START ------\n\nSUITE PASS - 100.00% [alarm]: pass = 3, fail = 0, skip = 0, total = 3 duration = 0.000 seconds\n - PASS - [alarm.test_above] duration = 0.000 seconds\n - PASS - [alarm.test_at_limit] duration = 0.000 seconds\n - PASS - [alarm.test_below] duration = 0.000 seconds\n\n------ TESTSUITE SUMMARY END ------\n\n===================================================================\nPROJECT EXECUTION SUCCESSFUL\n",
+      "behavior_check": "ztest-success",
+      "status": "passed",
+      "elapsed_s": 5.64
+    },
+    {
+      "hash": "bde78026ec388b6b46cda5d6508c5003c190294ef2530b2cc292a7ffd42cbdeb",
+      "paths": [
+        "training/37-testing/examples/practical",
+        "training/37-testing/solutions/exercise-02/reference",
+        "training/37-testing/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/37-testing/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/bde78026ec38",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/bde78026ec38",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/bde78026ec38/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nRunning TESTSUITE policy\n===================================================================\nSTART - above\n PASS - above in 0.000 seconds\n===================================================================\nSTART - below\n PASS - below in 0.000 seconds\n===================================================================\nSTART - boundary\n PASS - boundary in 0.000 seconds\n===================================================================\nSTART - invalid\n PASS - invalid in 0.000 seconds\n===================================================================\nSTART - null\n PASS - null in 0.000 seconds\n===================================================================\nSTART - recovery\n PASS - recovery in 0.000 seconds\n===================================================================\nTESTSUITE policy succeeded\n\n------ TESTSUITE SUMMARY START ------\n\nSUITE PASS - 100.00% [policy]: pass = 6, fail = 0, skip = 0, total = 6 duration = 0.000 seconds\n - PASS - [policy.above] duration = 0.000 seconds\n - PASS - [policy.below] duration = 0.000 seconds\n - PASS - [policy.boundary] duration = 0.000 seconds\n - PASS - [policy.invalid] duration = 0.000 seconds\n - PASS - [policy.null] duration = 0.000 seconds\n - PASS - [policy.recovery] duration = 0.000 seconds\n\n------ TESTSUITE SUMMARY END ------\n\n===================================================================\nPROJECT EXECUTION SUCCESSFUL\n",
+      "behavior_check": "ztest-success",
+      "status": "passed",
+      "elapsed_s": 5.86
+    },
+    {
+      "hash": "885fcf80569ee906e4bbc0a1b8fd868d4989152cfdcad81540213a18c2564007",
+      "paths": [
+        "training/38-debugging/examples/minimal",
+        "training/38-debugging/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/38-debugging/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/885fcf80569e",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/885fcf80569e",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/885fcf80569e/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nreading=31000 alarm=1\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.18
+    },
+    {
+      "hash": "6cf34efb3413ac10555624d05de62692cf7c3a2bbf8f9839ce0bf6ba6066aff1",
+      "paths": [
+        "training/38-debugging/examples/practical",
+        "training/38-debugging/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/38-debugging/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/6cf34efb3413",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/6cf34efb3413",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/6cf34efb3413/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nDay8 fault lab: attach GDB and break at fault_site\nfatal injection disabled; use fatal.conf for the experiment\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.18
+    },
+    {
+      "hash": "61a14fcfc76dd7666cb1f5a5285f1e11b781f43dbaf32c2a394b7849e86eb386",
+      "paths": [
+        "training/38-debugging/solutions/exercise-02/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/38-debugging/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/61a14fcfc76d",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/61a14fcfc76d",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/61a14fcfc76d/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 1,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nDay8 fault lab: attach GDB and break at fault_site\n@ CMAKE_SOURCE_DIR/src/main.c:5\nExiting due to fatal error\n",
+      "behavior_check": "intentional-fatal",
+      "status": "passed",
+      "elapsed_s": 4.91
+    },
+    {
+      "hash": "3c93954f0edf5dfb935c88a9736407c9b8d532a81ae67a56452a94289b355c57",
+      "paths": [
+        "training/39-power-production/examples/minimal",
+        "training/39-power-production/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/39-power-production/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/3c93954f0edf",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/3c93954f0edf",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/3c93954f0edf/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 12.67
+    },
+    {
+      "hash": "6a9f5da334bef654995cc789c75772213f82f3d8fba834d0a7e53aa2705cb552",
+      "paths": [
+        "training/39-power-production/examples/practical",
+        "training/39-power-production/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/39-power-production/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/6a9f5da334be",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/6a9f5da334be",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/6a9f5da334be/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nread rc=0 value=42 PM rc=0 state=1\nread rc=0 value=42 PM rc=0 state=1\nread rc=0 value=42 PM rc=0 state=1\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 13.41
+    },
+    {
+      "hash": "06e2d87e194d08c2a07c055017bafab3a6d1e372994123e469b5eb03dbab68d6",
+      "paths": [
+        "training/39-power-production/solutions/exercise-02/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/39-power-production/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/06e2d87e194d",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/06e2d87e194d",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/06e2d87e194d/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nread rc=0 value=42 PM rc=0 state=1\nread rc=-5 value=0 PM rc=0 state=1\nread rc=0 value=42 PM rc=0 state=1\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 14.38
+    },
+    {
+      "hash": "15ead6d5358d3bf8274e7402124fa94ce08047fbff20088114b2c5dbd50c0022",
+      "paths": [
+        "training/40-capstone/examples/practical",
+        "training/40-capstone/solutions/exercise-02/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/40-capstone/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/15ead6d5358d",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/15ead6d5358d",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/15ead6d5358d/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8",
+        "-flash=/workspace/scratch/950d5db0f4dc/native-builds/15ead6d5358d/lab-flash.bin"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nloaded_threshold=30000\nsaved_threshold=31000\nseq=0 valid=1 alarm=0\nseq=1 valid=1 alarm=0\nseq=2 valid=1 alarm=0\nseq=3 valid=0 alarm=0\nseq=4 valid=1 alarm=1\nseq=5 valid=1 alarm=1\nseq=6 valid=1 alarm=1\nseq=7 valid=1 alarm=1\ninvalid=1 dropped=0\n\nStopped at 8.010s\n",
+      "behavior_check": "capstone-validity-and-persistence",
+      "second_console": "*** Booting Zephyr OS build v4.2.0 ***\nloaded_threshold=31000\nseq=0 valid=1 alarm=0\nseq=1 valid=1 alarm=0\nseq=2 valid=1 alarm=0\nseq=3 valid=0 alarm=0\nseq=4 valid=1 alarm=1\nseq=5 valid=1 alarm=1\nseq=6 valid=1 alarm=1\nseq=7 valid=1 alarm=1\ninvalid=1 dropped=0\n\nStopped at 8.010s\n",
+      "status": "passed",
+      "elapsed_s": 21.65
+    },
+    {
+      "hash": "57b5c3a3434f33d9aa537c78e8bfb72b9c4507a4f80e3713e464d82afc918dc4",
+      "paths": [
+        "training/40-capstone/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/40-capstone/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/57b5c3a3434f",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/57b5c3a3434f",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/57b5c3a3434f/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nstate seq=0 valid=1 alarm=0\nstate seq=1 valid=1 alarm=0\nstate seq=2 valid=1 alarm=0\nstate seq=3 valid=0 alarm=0\nstate seq=4 valid=1 alarm=1\n\nStopped at 8.010s\n",
+      "behavior_check": "bounded-execution-log",
+      "status": "passed",
+      "elapsed_s": 10.82
+    },
+    {
+      "hash": "a2e7eff654d4ef62cdada0d3ff0ef3ac24f411adb5dafe58e7117891fc8014e0",
+      "paths": [
+        "training/40-capstone/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/40-capstone/solutions/exercise-03/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/native-builds/a2e7eff654d4",
+        "-GNinja",
+        "-DBOARD=native_sim/native/64",
+        "-DZEPHYR_MODULES="
+      ],
+      "board": "native_sim/native/64",
+      "zephyr": "v4.2.0",
+      "hardware_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/native-builds/a2e7eff654d4",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "run_command": [
+        "/workspace/scratch/950d5db0f4dc/native-builds/a2e7eff654d4/zephyr/zephyr.exe",
+        "-no-color",
+        "-stop_at=8",
+        "-flash=/workspace/scratch/950d5db0f4dc/native-builds/a2e7eff654d4/lab-flash.bin"
+      ],
+      "run_rc": 0,
+      "console": "*** Booting Zephyr OS build v4.2.0 ***\nloaded_threshold=30000\nsaved_threshold=31000\nseq=0 valid=0 alarm=0\nseq=1 valid=1 alarm=0\ninvalid=1 dropped=6\n\nStopped at 8.010s\n",
+      "behavior_check": "capstone-validity-and-persistence",
+      "second_console": "*** Booting Zephyr OS build v4.2.0 ***\nloaded_threshold=31000\nseq=0 valid=0 alarm=0\nseq=1 valid=1 alarm=0\ninvalid=1 dropped=6\n\nStopped at 8.010s\n",
+      "status": "passed",
+      "elapsed_s": 21.37
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "zephyr": "v4.2.0",
+  "sdk": "0.17.2",
+  "unique_builds": 2,
+  "built_and_signed": 2,
+  "physical_execution": false,
+  "rollback_tested": false,
+  "results": [
+    {
+      "hash": "e4d5c961a51bebea0ccc3bdeffc18c42febeb82ee983a9425d1248e70ae2d401",
+      "paths": [
+        "training/36-mcuboot/examples/minimal",
+        "training/36-mcuboot/solutions/exercise-01/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/share/sysbuild",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/boot-builds/e4d5c961a51b",
+        "-GNinja",
+        "-DAPP_DIR=/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/36-mcuboot/examples/minimal",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/lib/zcbor;/workspace/scratch/950d5db0f4dc/zephyrproject/bootloader/mcuboot"
+      ],
+      "board": "stm32f4_disco",
+      "physical_execution": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/boot-builds/e4d5c961a51b",
+        "-j",
+        "4"
+      ],
+      "build_rc": 0,
+      "signed_artifacts": [
+        {
+          "name": "minimal/zephyr/zephyr.signed.bin",
+          "size": 26524,
+          "sha256": "bc4a07ad8ab6b6c94bae698f332e6735b3278be707cc4d93a9d2293d8e8dc45a"
+        }
+      ],
+      "status": "built-and-signed",
+      "signature_verify_rc": 0,
+      "signature_verify_output": "Image was correctly validated\nImage version: 0.0.0+0\nImage digest: 078faf38566e406e7c43ba1d984c2aeeb29d63f0969d8a48a737e3aa2689206f\n"
+    },
+    {
+      "hash": "ad50a34994ccab03b6fbbb20afc0de6c08de0fd413fac53af8a32fb7bee1ad05",
+      "paths": [
+        "training/36-mcuboot/examples/practical",
+        "training/36-mcuboot/solutions/exercise-02/reference",
+        "training/36-mcuboot/solutions/exercise-03/reference"
+      ],
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/share/sysbuild",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc",
+        "-GNinja",
+        "-DAPP_DIR=/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/36-mcuboot/examples/practical",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/lib/zcbor;/workspace/scratch/950d5db0f4dc/zephyrproject/bootloader/mcuboot"
+      ],
+      "board": "stm32f4_disco",
+      "physical_execution": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc",
+        "-j",
+        "4"
+      ],
+      "build_rc": 0,
+      "signed_artifacts": [
+        {
+          "name": "practical/zephyr/zephyr.signed.bin",
+          "size": 27076,
+          "sha256": "3ee0cdf9b89d908eda52667ecc07e331e814ad7b6ab71c7d9011c4f7d5bdcb05"
+        }
+      ],
+      "status": "built-and-signed",
+      "signature_verify_rc": 0,
+      "signature_verify_output": "Image was correctly validated\nImage version: 0.0.0+0\nImage digest: 0a4ffb400cf39f9a9b2bd13868ef99ae907992875f89c491c3e1b803d729ad6e\n"
+    }
+  ]
+}

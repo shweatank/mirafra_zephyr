@@ -1,0 +1,13 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -11,5 +11,10 @@
+     uint32_t read = ring_buf_get(&ring, rx, sizeof(rx));
+     printk("written=%u read=%u match=%d\n", written, read,
+            read == written && memcmp(tx, rx, read) == 0);
++    uint32_t remaining=(uint32_t)sizeof(tx)-written;
++    uint32_t retried=ring_buf_put(&ring,tx+written,remaining);
++    uint32_t extra=ring_buf_get(&ring,rx+read,sizeof(rx)-read);
++    printk("retried=%u total=%u full_match=%d\n",retried,read+extra,
++           read+extra==sizeof(tx) && !memcmp(tx,rx,sizeof(tx)));
+     return 0;
+ }

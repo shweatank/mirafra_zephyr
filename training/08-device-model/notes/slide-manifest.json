@@ -1,0 +1,279 @@
+[
+  {
+    "slide": 1,
+    "title": "Device model and driver instances",
+    "subtitle": "",
+    "cues": [
+      "Open with the embedded problem: Two identical peripherals need separate state but should share one implementation.",
+      "Ask learners to describe any similar failure they have seen. The session targets basic-C learners, and this module builds toward a zephyr device connects an api table, constant configuration, mutable runtime data, and initialization."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 2,
+    "title": "What you will learn",
+    "subtitle": "Prerequisite: basic C and the earlier lessons in the roadmap",
+    "cues": [
+      "Spend a few minutes checking the prerequisite vocabulary. A Zephyr device connects an API table, constant configuration, mutable runtime data, and initialization.",
+      "Have learners locate examples/minimal, examples/practical, exercises and solutions in 08-device-model. Ask them to keep the answer folders closed until they have made a prediction."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 3,
+    "title": "The embedded problem",
+    "subtitle": "Begin with the behavior the product needs",
+    "cues": [
+      "Discuss a concrete trigger, then ask what the application must guarantee. Two identical peripherals need separate state but should share one implementation.",
+      "Use the subsequent example as evidence for one behavior at a time. Share implementation functions, while keeping per-instance runtime data separate."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 4,
+    "title": "The idea in simple words",
+    "subtitle": "Separate the real definition from the analogy",
+    "cues": [
+      "Explain the definition before naming APIs. The analogy is a teaching aid and does not define scheduling, ownership or hardware semantics.",
+      "A device object links a configured hardware instance to driver state and API; readiness reflects initialization success. Ask a learner to explain where the analogy stops matching the implementation."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 5,
+    "title": "How the pieces connect",
+    "subtitle": "Conceptual flow, not a measured timing trace",
+    "cues": [
+      "Walk through the diagram in order. Have learners identify the owner or execution context at each boundary.",
+      "config describes fixed instance properties. data holds state that changes while the program runs. Connect the terms to the corresponding code and files before introducing the next concept."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 6,
+    "title": "Constant configuration and live data",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "A device object links a configured hardware instance to driver state and API; readiness reflects initialization success.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "The data pointer. The config pointer normally refers to constant instance configuration."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 7,
+    "title": "The API function table",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Immutable configuration holds instance parameters; mutable data holds state; an API table exposes operations.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "Preserve output values when a read fails and document error codes."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 8,
+    "title": "Register each device instance",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Device definition macros generate instance objects and initialization metadata for enabled nodes.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "Share implementation functions, while keeping per-instance runtime data separate."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 9,
+    "title": "Check initialization success",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "DT_DRV_COMPAT selects matching instances and foreach macros generate one object per enabled instance.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "Preserve output values when a read fails and document error codes."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 10,
+    "title": "The smallest useful example",
+    "subtitle": "Excerpt: examples/minimal/src/td_counter.c, line 7",
+    "cues": [
+      "The slide shows an excerpt only. Open the full examples/minimal/src/td_counter.c and inspect its inputs, declarations, target usage or execution behavior.",
+      "config describes fixed instance properties. data holds state that changes while the program runs.",
+      "Ask learners to identify execution context, storage lifetime, checked return values and the expected observation. The minimal counter starts at 7. The practical app demonstrates independent device values 10 and 100."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 11,
+    "title": "A practical embedded example",
+    "subtitle": "Excerpt: examples/practical/src/demo_driver.c, line 42",
+    "cues": [
+      "The slide shows an excerpt only. Open the full examples/practical/src/demo_driver.c and inspect its inputs, declarations, target usage or execution behavior.",
+      "DEVICE_DT_INST_DEFINE registers an instance. DT_INST_FOREACH_STATUS_OKAY expands the definition for enabled matching nodes.",
+      "Ask learners to identify execution context, storage lifetime, checked return values and the expected observation. The minimal counter starts at 7. The practical app demonstrates independent device values 10 and 100."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 12,
+    "title": "Read the code step by step",
+    "subtitle": "Use the full file while explaining these boundaries",
+    "cues": [
+      "Immutable configuration holds instance parameters; mutable data holds state; an API table exposes operations.",
+      "The API table stores function pointers. The public wrapper dispatches the request to the implementation.",
+      "Pause at the first operation that can fail. Ask what remains valid if it fails. Preserve output values when a read fails and document error codes."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 13,
+    "title": "Files and configuration",
+    "subtitle": "Each file has a different responsibility",
+    "cues": [
+      "Not every project needs every listed optional file. Inspect the actual directory rather than adding empty configuration files.",
+      "Device definition macros generate instance objects and initialization metadata for enabled nodes.",
+      "For CMake, Kconfig and Devicetree changes, compare the source input with the resolved build artifact."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 14,
+    "title": "Build and run the example",
+    "subtitle": "Target: native_sim/native/64. Set TD_REPO to the absolute repository path",
+    "cues": [
+      "Run from the configured west workspace. The project README includes complete commands and hardware assumptions. Use a separate build directory when switching targets.",
+      "The native route was selected for portable software behavior.",
+      "For the practical example, change the source path and use a separate build output directory. Do the same for each exercise starter."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 15,
+    "title": "What you should observe",
+    "subtitle": "Expected behavior, not captured console output",
+    "cues": [
+      "Read the expected observation as a prediction. Compare it with the actual console or hardware behavior. The minimal counter starts at 7. The practical app demonstrates independent device values 10 and 100.",
+      "Current run evidence is in training/VALIDATION.md and validation/native-results.json. Native results do not establish physical timing, DMA coherence, radio operation or power consumption."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 16,
+    "title": "Common mistakes and diagnosis",
+    "subtitle": "Find the first incorrect assumption",
+    "cues": [
+      "Guard a NULL output pointer before taking the data lock or writing through it, then return -EINVAL. The corrected minimal driver includes this guard. Its existing state remains untouched on failure.",
+      "Ask learners which file, API result, counter or physical measurement would distinguish the possible causes. Preserve evidence before changing several inputs at once."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 17,
+    "title": "Exercise 1: understand",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: Change the minimal td0 initial-value to 9. The solution also updates the demonstration check from 7 to 9 so the app still reflects its intended result.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 18,
+    "title": "Exercise 2: apply",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: The practical driver already exposes checked read and write operations. The reference writes 42 to device A and reads device B independently. Trace wrapper, API table, instance data and return code.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 19,
+    "title": "Exercise 3: debug or design",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: Guard a NULL output pointer before taking the data lock or writing through it, then return -EINVAL. The corrected minimal driver includes this guard. Its existing state remains untouched on failure.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 20,
+    "title": "Knowledge check",
+    "subtitle": "Answer before revealing the trainer notes",
+    "cues": [
+      "Answer: The data pointer. The config pointer normally refers to constant instance configuration.",
+      "Follow-up: Guard a NULL output pointer before taking the data lock or writing through it, then return -EINVAL. The corrected minimal driver includes this guard. Its existing state remains untouched on failure.",
+      "Ask for a specific API contract or generated artifact. A memorized term without the correct execution context or ownership rule is incomplete."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 21,
+    "title": "Recap and next practice",
+    "subtitle": "Explain the behavior before adding more complexity",
+    "cues": [
+      "Use the learner's own explanation to decide whether to progress. The data pointer. The config pointer normally refers to constant instance configuration.",
+      "device_is_ready checks initialization success. It does not prove that an external sensor is connected or healthy. Keep this constraint visible when the next topic adds concurrency or hardware."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  },
+  {
+    "slide": 22,
+    "title": "References and practical limits",
+    "subtitle": "Use the pinned source and the project-specific guide",
+    "cues": [
+      "Reference: https://github.com/zephyrproject-rtos/zephyr/tree/v4.2.0",
+      "Reference: https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/drivers/index.rst"
+    ]
+  }
+]

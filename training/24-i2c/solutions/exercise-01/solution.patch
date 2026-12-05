@@ -1,0 +1,14 @@
+--- a/boards/stm32f4_disco.overlay
++++ b/boards/stm32f4_disco.overlay
+@@ -1,9 +1,9 @@
+ &i2c1 {
+     clock-frequency = <100000>;
+     status = "okay";
+-    td_tmp102: temp@49 {
++    td_tmp102: temp@48 {
+         compatible = "techdhaba,tmp102-raw";
+-        reg = <0x49>;
++        reg = <0x48>;
+         status = "okay";
+     };
+ };

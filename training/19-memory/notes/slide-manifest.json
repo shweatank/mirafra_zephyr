@@ -1,0 +1,279 @@
+[
+  {
+    "slide": 1,
+    "title": "Slabs, heaps and stack analysis",
+    "subtitle": "",
+    "cues": [
+      "Open with the embedded problem: An allocation fails after the device has run for a long time.",
+      "Ask learners to describe any similar failure they have seen. The session targets basic-C learners, and this module builds toward memory management controls allocation, lifetime and access. a slab offers fixed-size blocks, while a heap serves variable sizes."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 2,
+    "title": "What you will learn",
+    "subtitle": "Prerequisite: basic C and the earlier lessons in the roadmap",
+    "cues": [
+      "Spend a few minutes checking the prerequisite vocabulary. Memory management controls allocation, lifetime and access. A slab offers fixed-size blocks, while a heap serves variable sizes.",
+      "Have learners locate examples/minimal, examples/practical, exercises and solutions in 19-memory. Ask them to keep the answer folders closed until they have made a prediction."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 3,
+    "title": "The embedded problem",
+    "subtitle": "Begin with the behavior the product needs",
+    "cues": [
+      "Discuss a concrete trigger, then ask what the application must guarantee. An allocation fails after the device has run for a long time.",
+      "Use the subsequent example as evidence for one behavior at a time. A free pointer must belong to the correct allocator."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 4,
+    "title": "The idea in simple words",
+    "subtitle": "Separate the real definition from the analogy",
+    "cues": [
+      "Explain the definition before naming APIs. The analogy is a teaching aid and does not define scheduling, ownership or hardware semantics.",
+      "Static storage persists for the program; stack storage belongs to a call/thread; heap storage requires explicit release. Ask a learner to explain where the analogy stops matching the implementation."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 5,
+    "title": "How the pieces connect",
+    "subtitle": "Conceptual flow, not a measured timing trace",
+    "cues": [
+      "Walk through the diagram in order. Have learners identify the owner or execution context at each boundary.",
+      "Check every allocation result. Bounded pools make maximum outstanding objects visible. Connect the terms to the corresponding code and files before introducing the next concept."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 6,
+    "title": "Capacity and allocation failure",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Static storage persists for the program; stack storage belongs to a call/thread; heap storage requires explicit release.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "No. Available capacity, fragmentation, competing users and allocation sizes can change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 7,
+    "title": "The final user releases storage",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Check allocations, bound sizes and free exactly once; avoid unpredictable heap use in critical paths.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "A passing native test does not establish an STM32 stack budget."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 8,
+    "title": "Measure stack usage",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Memory slabs allocate equal-size blocks and bound allocation behavior and memory use.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "A free pointer must belong to the correct allocator."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 9,
+    "title": "MPU and access protection",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Pools make capacity explicit; general heap fragmentation can make a large allocation fail despite free bytes.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "A passing native test does not establish an STM32 stack budget."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 10,
+    "title": "The smallest useful example",
+    "subtitle": "Excerpt: examples/minimal/src/main.c, line 4",
+    "cues": [
+      "The slide shows an excerpt only. Open the full examples/minimal/src/main.c and inspect its inputs, declarations, target usage or execution behavior.",
+      "Check every allocation result. Bounded pools make maximum outstanding objects visible.",
+      "Ask learners to identify execution context, storage lifetime, checked return values and the expected observation. Two slab allocations fit, the next fails, and a released block can be reused. Pool ownership stays balanced."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 11,
+    "title": "A practical embedded example",
+    "subtitle": "Excerpt: examples/practical/src/main.c, line 22",
+    "cues": [
+      "The slide shows an excerpt only. Open the full examples/practical/src/main.c and inspect its inputs, declarations, target usage or execution behavior.",
+      "Stack measurements describe observed usage under tested paths. Leave headroom for untested paths and interrupt behavior.",
+      "Ask learners to identify execution context, storage lifetime, checked return values and the expected observation. Two slab allocations fit, the next fails, and a released block can be reused. Pool ownership stays balanced."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 12,
+    "title": "Read the code step by step",
+    "subtitle": "Use the full file while explaining these boundaries",
+    "cues": [
+      "Check allocations, bound sizes and free exactly once; avoid unpredictable heap use in critical paths.",
+      "Release a block exactly once after its final user finishes. Do not free a queued buffer.",
+      "Pause at the first operation that can fail. Ask what remains valid if it fails. A passing native test does not establish an STM32 stack budget."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 13,
+    "title": "Files and configuration",
+    "subtitle": "Each file has a different responsibility",
+    "cues": [
+      "Not every project needs every listed optional file. Inspect the actual directory rather than adding empty configuration files.",
+      "Memory slabs allocate equal-size blocks and bound allocation behavior and memory use.",
+      "For CMake, Kconfig and Devicetree changes, compare the source input with the resolved build artifact."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 14,
+    "title": "Build and run the example",
+    "subtitle": "Target: native_sim/native/64. Set TD_REPO to the absolute repository path",
+    "cues": [
+      "Run from the configured west workspace. The project README includes complete commands and hardware assumptions. Use a separate build directory when switching targets.",
+      "The native route was selected for portable software behavior.",
+      "For the practical example, change the source path and use a separate build output directory. Do the same for each exercise starter."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 15,
+    "title": "What you should observe",
+    "subtitle": "Expected behavior, not captured console output",
+    "cues": [
+      "Read the expected observation as a prediction. Compare it with the actual console or hardware behavior. Two slab allocations fit, the next fails, and a released block can be reused. Pool ownership stays balanced.",
+      "Current run evidence is in training/VALIDATION.md and validation/native-results.json. Native results do not establish physical timing, DMA coherence, radio operation or power consumption."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 16,
+    "title": "Common mistakes and diagnosis",
+    "subtitle": "Find the first incorrect assumption",
+    "cues": [
+      "Keep the buffer until its final asynchronous user completes. Transfer exclusive ownership through the queue, or use a reference-counted scheme with one release per owner.",
+      "Ask learners which file, API result, counter or physical measurement would distinguish the possible causes. Preserve evidence before changing several inputs at once."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 17,
+    "title": "Exercise 1: understand",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: After freeing the first slab block, allocate again and check that it succeeds. Clear the old pointer to prevent a duplicate free. The solution supplies this exact sequence.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 18,
+    "title": "Exercise 2: apply",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: The practical app allocates at most the four slab blocks and returns each after consumption. Wait for the consumer to join and verify k_mem_slab_num_free_get returns four.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 19,
+    "title": "Exercise 3: debug or design",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: Keep the buffer until its final asynchronous user completes. Transfer exclusive ownership through the queue, or use a reference-counted scheme with one release per owner.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 20,
+    "title": "Knowledge check",
+    "subtitle": "Answer before revealing the trainer notes",
+    "cues": [
+      "Answer: No. Available capacity, fragmentation, competing users and allocation sizes can change.",
+      "Follow-up: Keep the buffer until its final asynchronous user completes. Transfer exclusive ownership through the queue, or use a reference-counted scheme with one release per owner.",
+      "Ask for a specific API contract or generated artifact. A memorized term without the correct execution context or ownership rule is incomplete."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 21,
+    "title": "Recap and next practice",
+    "subtitle": "Explain the behavior before adding more complexity",
+    "cues": [
+      "Use the learner's own explanation to decide whether to progress. No. Available capacity, fragmentation, competing users and allocation sizes can change.",
+      "MPU and userspace features restrict access on supported targets. Allocation alone does not provide memory protection. Keep this constraint visible when the next topic adds concurrency or hardware."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  },
+  {
+    "slide": 22,
+    "title": "References and practical limits",
+    "subtitle": "Use the pinned source and the project-specific guide",
+    "cues": [
+      "Reference: https://github.com/zephyrproject-rtos/zephyr/tree/v4.2.0",
+      "Reference: https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/memory_management/index.rst"
+    ]
+  }
+]

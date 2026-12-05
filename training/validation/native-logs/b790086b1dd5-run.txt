@@ -1,0 +1,8 @@
+*** Booting Zephyr OS build v4.2.0 ***
+[00:00:00.000,000] [0m<inf> day8_diag: work item 0[0m
+[00:00:00.020,000] [0m<inf> day8_diag: work item 1[0m
+[00:00:00.040,000] [0m<inf> day8_diag: work item 2[0m
+[00:00:00.060,000] [0m<inf> day8_diag: stack inspection rc=0 unused=1496[0m
+[00:00:00.060,000] [0m<inf> day8_diag: Preserve ELF, map, config and logs for this build[0m
+
+Stopped at 8.010s

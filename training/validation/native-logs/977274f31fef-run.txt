@@ -1,0 +1,15 @@
+*** Booting Zephyr OS build v4.2.0 ***
+main 0
+worker 0
+worker 1
+main 1
+worker 2
+worker 3
+main 2
+worker 4
+worker 5
+main 3
+worker 6
+worker 7
+
+Stopped at 8.010s

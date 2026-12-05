@@ -1,0 +1,369 @@
+{
+  "presentations": 40,
+  "slides": 880,
+  "pdf_pages": 880,
+  "all_pages_text_and_bounds_checked": true,
+  "problems": [],
+  "results": [
+    {
+      "topic": 1,
+      "pptx": "01-overview/slides/TechDhaba_01_overview.pptx",
+      "pdf": "01-overview/slides/TechDhaba_01_overview.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 2,
+      "pptx": "02-setup-west/slides/TechDhaba_02_setup-west.pptx",
+      "pdf": "02-setup-west/slides/TechDhaba_02_setup-west.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 3,
+      "pptx": "03-build-generated/slides/TechDhaba_03_build-generated.pptx",
+      "pdf": "03-build-generated/slides/TechDhaba_03_build-generated.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 4,
+      "pptx": "04-boot-init/slides/TechDhaba_04_boot-init.pptx",
+      "pdf": "04-boot-init/slides/TechDhaba_04_boot-init.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 5,
+      "pptx": "05-cmake-scopes/slides/TechDhaba_05_cmake-scopes.pptx",
+      "pdf": "05-cmake-scopes/slides/TechDhaba_05_cmake-scopes.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 6,
+      "pptx": "06-kconfig/slides/TechDhaba_06_kconfig.pptx",
+      "pdf": "06-kconfig/slides/TechDhaba_06_kconfig.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 7,
+      "pptx": "07-devicetree/slides/TechDhaba_07_devicetree.pptx",
+      "pdf": "07-devicetree/slides/TechDhaba_07_devicetree.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 8,
+      "pptx": "08-device-model/slides/TechDhaba_08_device-model.pptx",
+      "pdf": "08-device-model/slides/TechDhaba_08_device-model.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 127,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 9,
+      "pptx": "09-threads/slides/TechDhaba_09_threads.pptx",
+      "pdf": "09-threads/slides/TechDhaba_09_threads.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 10,
+      "pptx": "10-scheduling/slides/TechDhaba_10_scheduling.pptx",
+      "pdf": "10-scheduling/slides/TechDhaba_10_scheduling.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 11,
+      "pptx": "11-timing/slides/TechDhaba_11_timing.pptx",
+      "pdf": "11-timing/slides/TechDhaba_11_timing.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 12,
+      "pptx": "12-interrupts/slides/TechDhaba_12_interrupts.pptx",
+      "pdf": "12-interrupts/slides/TechDhaba_12_interrupts.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 13,
+      "pptx": "13-workqueues/slides/TechDhaba_13_workqueues.pptx",
+      "pdf": "13-workqueues/slides/TechDhaba_13_workqueues.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 14,
+      "pptx": "14-mutexes/slides/TechDhaba_14_mutexes.pptx",
+      "pdf": "14-mutexes/slides/TechDhaba_14_mutexes.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 15,
+      "pptx": "15-semaphores/slides/TechDhaba_15_semaphores.pptx",
+      "pdf": "15-semaphores/slides/TechDhaba_15_semaphores.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 16,
+      "pptx": "16-message-queues/slides/TechDhaba_16_message-queues.pptx",
+      "pdf": "16-message-queues/slides/TechDhaba_16_message-queues.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 17,
+      "pptx": "17-fifo-lifo/slides/TechDhaba_17_fifo-lifo.pptx",
+      "pdf": "17-fifo-lifo/slides/TechDhaba_17_fifo-lifo.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 18,
+      "pptx": "18-events-polling/slides/TechDhaba_18_events-polling.pptx",
+      "pdf": "18-events-polling/slides/TechDhaba_18_events-polling.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 19,
+      "pptx": "19-memory/slides/TechDhaba_19_memory.pptx",
+      "pdf": "19-memory/slides/TechDhaba_19_memory.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 20,
+      "pptx": "20-atomics-ringbuffers/slides/TechDhaba_20_atomics-ringbuffers.pptx",
+      "pdf": "20-atomics-ringbuffers/slides/TechDhaba_20_atomics-ringbuffers.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 21,
+      "pptx": "21-gpio/slides/TechDhaba_21_gpio.pptx",
+      "pdf": "21-gpio/slides/TechDhaba_21_gpio.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 22,
+      "pptx": "22-uart-poll-irq/slides/TechDhaba_22_uart-poll-irq.pptx",
+      "pdf": "22-uart-poll-irq/slides/TechDhaba_22_uart-poll-irq.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 23,
+      "pptx": "23-uart-async-dma/slides/TechDhaba_23_uart-async-dma.pptx",
+      "pdf": "23-uart-async-dma/slides/TechDhaba_23_uart-async-dma.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 24,
+      "pptx": "24-i2c/slides/TechDhaba_24_i2c.pptx",
+      "pdf": "24-i2c/slides/TechDhaba_24_i2c.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 25,
+      "pptx": "25-spi/slides/TechDhaba_25_spi.pptx",
+      "pdf": "25-spi/slides/TechDhaba_25_spi.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 26,
+      "pptx": "26-pwm/slides/TechDhaba_26_pwm.pptx",
+      "pdf": "26-pwm/slides/TechDhaba_26_pwm.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 27,
+      "pptx": "27-adc/slides/TechDhaba_27_adc.pptx",
+      "pdf": "27-adc/slides/TechDhaba_27_adc.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 28,
+      "pptx": "28-custom-gpio/slides/TechDhaba_28_custom-gpio.pptx",
+      "pdf": "28-custom-gpio/slides/TechDhaba_28_custom-gpio.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 127,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 29,
+      "pptx": "29-custom-uart/slides/TechDhaba_29_custom-uart.pptx",
+      "pdf": "29-custom-uart/slides/TechDhaba_29_custom-uart.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 127,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 30,
+      "pptx": "30-logging/slides/TechDhaba_30_logging.pptx",
+      "pdf": "30-logging/slides/TechDhaba_30_logging.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 31,
+      "pptx": "31-zbus/slides/TechDhaba_31_zbus.pptx",
+      "pdf": "31-zbus/slides/TechDhaba_31_zbus.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 32,
+      "pptx": "32-storage/slides/TechDhaba_32_storage.pptx",
+      "pdf": "32-storage/slides/TechDhaba_32_storage.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 33,
+      "pptx": "33-ble/slides/TechDhaba_33_ble.pptx",
+      "pdf": "33-ble/slides/TechDhaba_33_ble.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 127,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 34,
+      "pptx": "34-networking/slides/TechDhaba_34_networking.pptx",
+      "pdf": "34-networking/slides/TechDhaba_34_networking.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 35,
+      "pptx": "35-modules/slides/TechDhaba_35_modules.pptx",
+      "pdf": "35-modules/slides/TechDhaba_35_modules.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 36,
+      "pptx": "36-mcuboot/slides/TechDhaba_36_mcuboot.pptx",
+      "pdf": "36-mcuboot/slides/TechDhaba_36_mcuboot.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 127,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 37,
+      "pptx": "37-testing/slides/TechDhaba_37_testing.pptx",
+      "pdf": "37-testing/slides/TechDhaba_37_testing.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 38,
+      "pptx": "38-debugging/slides/TechDhaba_38_debugging.pptx",
+      "pdf": "38-debugging/slides/TechDhaba_38_debugging.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 39,
+      "pptx": "39-power-production/slides/TechDhaba_39_power-production.pptx",
+      "pdf": "39-power-production/slides/TechDhaba_39_power-production.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 125,
+      "pdf_pages": 22
+    },
+    {
+      "topic": 40,
+      "pptx": "40-capstone/slides/TechDhaba_40_capstone.pptx",
+      "pdf": "40-capstone/slides/TechDhaba_40_capstone.pdf",
+      "slides": 22,
+      "speaker_note_parts": 22,
+      "editable_shapes": 127,
+      "pdf_pages": 22
+    }
+  ]
+}

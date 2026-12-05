@@ -1,0 +1,5 @@
+*** Booting Zephyr OS build v4.2.0 ***
+main ISR context: 0
+timer ISR context: 1, work ISR context: 0
+
+Stopped at 8.010s

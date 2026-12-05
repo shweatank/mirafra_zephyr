@@ -1,0 +1,33 @@
+-- Application: /workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/05-cmake-scopes/examples/practical
+-- CMake version: 4.5.1
+-- Found Python3: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python (found suitable version "3.12.16", minimum required is "3.10") found components: Interpreter
+-- Cache files will be written to: /home/agent/.cache/zephyr
+-- Zephyr version: 4.2.0 (/workspace/scratch/950d5db0f4dc/zephyrproject/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: native_sim, qualifiers: native/64
+-- Found toolchain: host (gcc/ld)
+-- Could NOT find Dtc (missing: DTC) (Required is at least version "1.4.6")
+Hint: The project() command has not yet been called.  It sets up system-specific search paths.
+-- Found BOARD.dts: /workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/boards/native/native_sim/native_sim_64.dts
+-- Generated zephyr.dts: /workspace/scratch/950d5db0f4dc/native-builds/03df935e5e4d/zephyr/zephyr.dts
+-- Generated pickled edt: /workspace/scratch/950d5db0f4dc/native-builds/03df935e5e4d/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /workspace/scratch/950d5db0f4dc/native-builds/03df935e5e4d/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/Kconfig
+Loaded configuration '/workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/boards/native/native_sim/native_sim_64_defconfig'
+Merged configuration '/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/05-cmake-scopes/examples/practical/prj.conf'
+Configuration saved to '/workspace/scratch/950d5db0f4dc/native-builds/03df935e5e4d/zephyr/.config'
+Kconfig header saved to '/workspace/scratch/950d5db0f4dc/native-builds/03df935e5e4d/zephyr/include/generated/zephyr/autoconf.h'
+-- Found GnuLd: /usr/bin/ld.bfd (found version "2.44")
+-- The C compiler identification is GNU 14.2.0
+-- The CXX compiler identification is GNU 14.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/gcc
+-- Found gen_kobject_list: /workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (2.5s)
+-- Generating done (0.1s)
+-- Build files have been written to: /workspace/scratch/950d5db0f4dc/native-builds/03df935e5e4d
+Loading Zephyr default modules (Zephyr base).
+CMake Warning at /workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/CMakeLists.txt:2240 (message):
+  __ASSERT() statements are globally ENABLED
+
+

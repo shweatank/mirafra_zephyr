@@ -1,0 +1,7 @@
+*** Booting Zephyr OS build v4.2.0 ***
+loaded_threshold=31000
+seq=0 valid=0 alarm=0
+seq=1 valid=1 alarm=0
+invalid=1 dropped=6
+
+Stopped at 8.010s

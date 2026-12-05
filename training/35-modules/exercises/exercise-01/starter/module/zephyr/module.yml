@@ -1,0 +1,4 @@
+name: td_policy
+build:
+  cmake: .
+  kconfig: Kconfig

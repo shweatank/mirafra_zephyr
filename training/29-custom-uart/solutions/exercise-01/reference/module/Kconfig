@@ -1,0 +1,26 @@
+# SPDX-License-Identifier: Apache-2.0
+menu "TechDhaba custom drivers"
+
+config TD_UART_STM32F407
+	bool "TechDhaba register-level STM32F407 UART"
+	depends on SOC_STM32F407XE || SOC_STM32F407XG
+	depends on DT_HAS_TECHDHABA_STM32F407_UART_ENABLED
+	depends on !PM && !PM_DEVICE
+	select CLOCK_CONTROL
+	select PINCTRL
+	select RESET
+	help
+	  Custom kernel-only device API. Own USART MMIO and RX ISR, with finite
+	  polled TX and a per-instance RX message queue. Supports fixed 8N1 and
+	  oversampling 16. Requires a stable peripheral clock; no runtime PM,
+	  DMA, asynchronous UART API or generic Zephyr UART API is provided.
+
+config TD_UART_INIT_PRIORITY
+	int "Custom UART initialization priority"
+	depends on TD_UART_STM32F407
+	default 85
+	range 50 99
+	help
+	  POST_KERNEL priority, after STM32 clock, reset and GPIO/pinctrl setup.
+
+endmenu

@@ -1,0 +1,11 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -8,7 +8,7 @@
+         k_sleep(K_TIMEOUT_ABS_MS(next));
+         int64_t late = k_uptime_get() - next;
+         printk("release=%d late_ms=%lld\n", i, (long long)late);
+-        k_busy_wait(1000); /* Simulated bounded work, not an energy-friendly delay. */
++        k_busy_wait(20000); /* Simulated bounded work, not an energy-friendly delay. */
+     }
+     return 0;
+ }

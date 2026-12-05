@@ -1,0 +1,5 @@
+*** Booting Zephyr OS build v4.2.0 ***
+written=8 read=8 match=1
+retried=2 total=10 full_match=1
+
+Stopped at 8.010s

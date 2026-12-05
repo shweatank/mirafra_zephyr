@@ -1,0 +1,11 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -5,7 +5,7 @@
+ #include <zephyr/sys/printk.h>
+ 
+ #define TIMER_MS 10
+-#define WORKER_MS 100
++#define WORKER_MS 200
+ 
+ struct event {
+     uint32_t sequence;

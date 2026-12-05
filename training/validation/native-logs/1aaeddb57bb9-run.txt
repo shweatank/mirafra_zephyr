@@ -1,0 +1,4 @@
+*** Booting Zephyr OS build v4.2.0 ***
+Our init markers: 12PQA, then main
+
+Stopped at 8.010s

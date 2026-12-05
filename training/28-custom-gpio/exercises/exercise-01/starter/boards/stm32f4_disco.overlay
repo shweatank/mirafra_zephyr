@@ -1,0 +1,14 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+&gpioa {
+    compatible = "techdhaba,stm32f407-gpio";
+    ngpios = <16>;
+    gpio-reserved-ranges = <1 15>; /* Only PA0 belongs to the sample. */
+    status = "okay";
+};
+
+&gpiod {
+    compatible = "techdhaba,stm32f407-gpio";
+    ngpios = <16>;
+    gpio-reserved-ranges = <0 12>; /* Allow only PD12..PD15. */
+    status = "okay";
+};

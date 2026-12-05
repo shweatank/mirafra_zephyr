@@ -1,0 +1,279 @@
+[
+  {
+    "slide": 1,
+    "title": "Devicetree, bindings and overlays",
+    "subtitle": "",
+    "cues": [
+      "Open with the embedded problem: The application must use a different hardware instance without changing its C logic.",
+      "Ask learners to describe any similar failure they have seen. The session targets basic-C learners, and this module builds toward devicetree describes hardware instances and connections. a binding defines the properties expected for a compatible device."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 2,
+    "title": "What you will learn",
+    "subtitle": "Prerequisite: basic C and the earlier lessons in the roadmap",
+    "cues": [
+      "Spend a few minutes checking the prerequisite vocabulary. Devicetree describes hardware instances and connections. A binding defines the properties expected for a compatible device.",
+      "Have learners locate examples/minimal, examples/practical, exercises and solutions in 07-devicetree. Ask them to keep the answer folders closed until they have made a prediction."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 3,
+    "title": "The embedded problem",
+    "subtitle": "Begin with the behavior the product needs",
+    "cues": [
+      "Discuss a concrete trigger, then ask what the application must guarantee. The application must use a different hardware instance without changing its C logic.",
+      "Use the subsequent example as evidence for one behavior at a time. status = \"okay\" alone does not compile an unavailable driver."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 4,
+    "title": "The idea in simple words",
+    "subtitle": "Separate the real definition from the analogy",
+    "cues": [
+      "Explain the definition before naming APIs. The analogy is a teaching aid and does not define scheduling, ownership or hardware semantics.",
+      "Node labels identify source nodes, aliases expose board-independent application names, and phandles reference other nodes. Ask a learner to explain where the analogy stops matching the implementation."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 5,
+    "title": "How the pieces connect",
+    "subtitle": "Conceptual flow, not a measured timing trace",
+    "cues": [
+      "Walk through the diagram in order. Have learners identify the owner or execution context at each boundary.",
+      "A node label names a node in source. An alias gives application code a stable selection name. Connect the terms to the corresponding code and files before introducing the next concept."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 6,
+    "title": "Node labels and aliases",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Node labels identify source nodes, aliases expose board-independent application names, and phandles reference other nodes.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "No. The node identifier is a preprocessor token. DEVICE_DT_GET uses node information to refer to a generated device object."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 7,
+    "title": "The chosen role",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "compatible matches a binding; status enables a node; reg and interrupts are interpreted by its bus and interrupt parent.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "Check build/zephyr/zephyr.dts to confirm the overlay affected the intended node."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 8,
+    "title": "Overlays and bindings",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Bindings validate property names and types; a node alone does not create its software driver.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "status = \"okay\" alone does not compile an unavailable driver."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 9,
+    "title": "Nodes and device objects",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Pinctrl selects the SoC pin functions; copying another board's pinctrl can disconnect or electrically conflict with hardware.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "Check build/zephyr/zephyr.dts to confirm the overlay affected the intended node."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 10,
+    "title": "The smallest useful example",
+    "subtitle": "Excerpt: examples/minimal/app.overlay, line 1",
+    "cues": [
+      "The slide shows an excerpt only. Open the full examples/minimal/app.overlay and inspect its inputs, declarations, target usage or execution behavior.",
+      "A node label names a node in source. An alias gives application code a stable selection name.",
+      "Ask learners to identify execution context, storage lifetime, checked return values and the expected observation. The minimal app prints DT value=7. The virtual-driver application reads initial value 7 from its device."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 11,
+    "title": "A practical embedded example",
+    "subtitle": "Excerpt: examples/practical/src/td_counter.c, line 22",
+    "cues": [
+      "The slide shows an excerpt only. Open the full examples/practical/src/td_counter.c and inspect its inputs, declarations, target usage or execution behavior.",
+      "An overlay modifies the board description at build time. A YAML binding validates device-specific properties.",
+      "Ask learners to identify execution context, storage lifetime, checked return values and the expected observation. The minimal app prints DT value=7. The virtual-driver application reads initial value 7 from its device."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 12,
+    "title": "Read the code step by step",
+    "subtitle": "Use the full file while explaining these boundaries",
+    "cues": [
+      "compatible matches a binding; status enables a node; reg and interrupts are interpreted by its bus and interrupt parent.",
+      "chosen properties identify a system role such as the console. They do not create a driver by themselves.",
+      "Pause at the first operation that can fail. Ask what remains valid if it fails. Check build/zephyr/zephyr.dts to confirm the overlay affected the intended node."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 13,
+    "title": "Files and configuration",
+    "subtitle": "Each file has a different responsibility",
+    "cues": [
+      "Not every project needs every listed optional file. Inspect the actual directory rather than adding empty configuration files.",
+      "Bindings validate property names and types; a node alone does not create its software driver.",
+      "For CMake, Kconfig and Devicetree changes, compare the source input with the resolved build artifact."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 14,
+    "title": "Build and run the example",
+    "subtitle": "Target: native_sim/native/64. Set TD_REPO to the absolute repository path",
+    "cues": [
+      "Run from the configured west workspace. The project README includes complete commands and hardware assumptions. Use a separate build directory when switching targets.",
+      "The native route was selected for portable software behavior.",
+      "For the practical example, change the source path and use a separate build output directory. Do the same for each exercise starter."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 15,
+    "title": "What you should observe",
+    "subtitle": "Expected behavior, not captured console output",
+    "cues": [
+      "Read the expected observation as a prediction. Compare it with the actual console or hardware behavior. The minimal app prints DT value=7. The virtual-driver application reads initial value 7 from its device.",
+      "Current run evidence is in training/VALIDATION.md and validation/native-results.json. Native results do not establish physical timing, DMA coherence, radio operation or power consumption."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 16,
+    "title": "Common mistakes and diagnosis",
+    "subtitle": "Find the first incorrect assumption",
+    "cues": [
+      "Remove initial-value from the training node to reproduce a binding error. Restore it because the binding marks the property required. Configuration should fail before C compilation when the required property is missing.",
+      "Ask learners which file, API result, counter or physical measurement would distinguish the possible causes. Preserve evidence before changing several inputs at once."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 17,
+    "title": "Exercise 1: understand",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: Change initial-value from 7 to 9 in app.overlay. The build-time DT example prints DT value=9 after rebuilding.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 18,
+    "title": "Exercise 2: apply",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: The reference adds td1 with initial-value 100, instantiates it through the same driver macro, and reads both devices independently.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 19,
+    "title": "Exercise 3: debug or design",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: Remove initial-value from the training node to reproduce a binding error. Restore it because the binding marks the property required. Configuration should fail before C compilation when the required property is missing.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 20,
+    "title": "Knowledge check",
+    "subtitle": "Answer before revealing the trainer notes",
+    "cues": [
+      "Answer: No. The node identifier is a preprocessor token. DEVICE_DT_GET uses node information to refer to a generated device object.",
+      "Follow-up: Remove initial-value from the training node to reproduce a binding error. Restore it because the binding marks the property required. Configuration should fail before C compilation when the required property is missing.",
+      "Ask for a specific API contract or generated artifact. A memorized term without the correct execution context or ownership rule is incomplete."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 21,
+    "title": "Recap and next practice",
+    "subtitle": "Explain the behavior before adding more complexity",
+    "cues": [
+      "Use the learner's own explanation to decide whether to progress. No. The node identifier is a preprocessor token. DEVICE_DT_GET uses node information to refer to a generated device object.",
+      "DT macros describe nodes at compile time. DEVICE_DT_GET obtains a device object only when the build provides one. Keep this constraint visible when the next topic adds concurrency or hardware."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  },
+  {
+    "slide": 22,
+    "title": "References and practical limits",
+    "subtitle": "Use the pinned source and the project-specific guide",
+    "cues": [
+      "Reference: https://github.com/zephyrproject-rtos/zephyr/tree/v4.2.0",
+      "Reference: https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/dts/index.rst"
+    ]
+  }
+]

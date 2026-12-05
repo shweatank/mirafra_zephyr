@@ -1,0 +1,25 @@
+*** Booting Zephyr OS build v4.2.0 ***
+Lab 1: timer events, period=10 ms
+seq=1 time_ms=10 worker_delay_ms=0 dropped=0
+seq=2 time_ms=20 worker_delay_ms=100 dropped=3
+seq=3 time_ms=30 worker_delay_ms=200 dropped=13
+seq=4 time_ms=40 worker_delay_ms=300 dropped=23
+seq=5 time_ms=50 worker_delay_ms=400 dropped=33
+seq=6 time_ms=60 worker_delay_ms=500 dropped=43
+seq=7 time_ms=70 worker_delay_ms=600 dropped=53
+seq=8 time_ms=80 worker_delay_ms=700 dropped=63
+seq=9 time_ms=90 worker_delay_ms=800 dropped=73
+seq=13 time_ms=130 worker_delay_ms=870 dropped=83
+seq=24 time_ms=240 worker_delay_ms=870 dropped=93
+seq=35 time_ms=350 worker_delay_ms=870 dropped=103
+seq=46 time_ms=460 worker_delay_ms=870 dropped=113
+seq=57 time_ms=570 worker_delay_ms=870 dropped=123
+seq=68 time_ms=680 worker_delay_ms=870 dropped=133
+seq=79 time_ms=790 worker_delay_ms=870 dropped=143
+seq=90 time_ms=900 worker_delay_ms=870 dropped=153
+seq=101 time_ms=1010 worker_delay_ms=870 dropped=163
+seq=112 time_ms=1120 worker_delay_ms=870 dropped=173
+seq=123 time_ms=1230 worker_delay_ms=870 dropped=183
+Lab finished. dropped=193
+
+Stopped at 8.010s

@@ -1,0 +1,11 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -1,7 +1,7 @@
+ /* SPDX-License-Identifier: Apache-2.0 */
+ #include <zephyr/kernel.h>
+ #include <zephyr/sys/printk.h>
+-K_SEM_DEFINE(tokens, 0, 1);
++K_SEM_DEFINE(tokens, 0, 2);
+ int main(void)
+ {
+     k_sem_give(&tokens);

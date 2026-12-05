@@ -1,0 +1,7 @@
+/ {
+    training_value: training-value {
+        compatible = "techdhaba,training-value";
+        initial-value = <7>;
+        status = "okay";
+    };
+};

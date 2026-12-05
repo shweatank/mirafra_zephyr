@@ -1,0 +1,4 @@
+*** Booting Zephyr OS build v4.2.0 ***
+stored_boot_count=1 write_rc=4
+
+Stopped at 8.010s

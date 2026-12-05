@@ -1,0 +1,11 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -54,7 +54,7 @@
+     struct timeval timeout={.tv_sec=2};
+     zsock_setsockopt(fd,SOL_SOCKET,SO_RCVTIMEO,&timeout,sizeof(timeout));
+     struct sockaddr_in addr=address();
+-    const char payload[]="TechDhaba";
++    const char payload[]="TechDhaba TCP payload longer than thirty-two bytes to require multiple server reads";
+     if (zsock_connect(fd,(struct sockaddr *)&addr,sizeof(addr))) { zsock_close(fd); return -errno; }
+     size_t sent=0,got=0;
+     while (sent<sizeof(payload)) {

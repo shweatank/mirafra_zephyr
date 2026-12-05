@@ -1,0 +1,83 @@
+[
+  {
+    "path": "presentations/day-08/TechDhaba_Zephyr_Day8.pptx",
+    "slides": 76,
+    "sample_titles": [
+      "TECHDHABA Zephyr RTOS Day 8",
+      "DAY 8 EXTENSION What you will be able to demonstrate Use implementation evidence to explain driver behavior",
+      "DAY 8 EXTENSION Build on the completed Day 7 capstone Day 8 adds an engineering extension to the original course"
+    ]
+  },
+  {
+    "path": "presentations/day-05/TechDhaba_Zephyr_Day5_Simple.pptx",
+    "slides": 78,
+    "sample_titles": [
+      "TECHDHABA Zephyr Day 5 Interrupts, timers and device drivers",
+      "TECHDHABA  /  DAY 5 What you will learn Respond to a hardware event.",
+      "TECHDHABA  /  DAY 5 Our event-monitor example A button produces an event."
+    ]
+  },
+  {
+    "path": "presentations/day-07/TechDhaba_Zephyr_Day7.pptx",
+    "slides": 86,
+    "sample_titles": [
+      "TECHDHABA Zephyr RTOS Day 7",
+      "START HERE What you will be able to do Build on the threads, connectivity, storage and tests from Days 1\u20136",
+      "COURSE MAP Day 7 learning path Concepts first, then commands, integration and failure testing"
+    ]
+  },
+  {
+    "path": "presentations/boot/Zephyr_MCU_Boot_ROM_to_Main_Detailed.pptx",
+    "slides": 46,
+    "sample_titles": [
+      "EMBEDDED SYSTEMS Zephyr MCU Boot TechDhaba  /  Prashant Soni",
+      "ORIENTATION Scope and learning outcomes TechDhaba  /  Prashant Soni",
+      "ORIENTATION Boot flow at a glance TechDhaba  /  Prashant Soni"
+    ]
+  },
+  {
+    "path": "presentations/zbus/TechDhaba_Zbus_Message_Queue_DBus.pptx",
+    "slides": 6,
+    "sample_titles": [
+      "zbus, message queues and D-Bus TechDhaba    /    Zephyr 4.2 concepts                                      1 / 6 Communication choices for embedded software",
+      "zbus channels decouple firmware modules TechDhaba    /    Zephyr 4.2 concepts                                      2 / 6 A publisher writes a message to a named channel. Observers react to it.",
+      "Observer choice controls delivery behavior TechDhaba    /    Zephyr 4.2 concepts                                      3 / 6 Observer in Zephyr 4.2"
+    ]
+  },
+  {
+    "path": "presentations/masterclasses/TechDhaba_Zephyr_180_Slide_Masterclass.pptx",
+    "slides": 180,
+    "sample_titles": [
+      "TECHDHABA Zephyr connected applications TechDhaba advanced workshop",
+      "What you will build 01 Publish sensor measurements to a typed zbus channel.",
+      "Training baseline and hardware 01 Baseline: upstream Zephyr v4.2.0, with release-specific APIs."
+    ]
+  },
+  {
+    "path": "presentations/masterclasses/TechDhaba_Zephyr_Device_Model_and_Drivers_Masterclass.pptx",
+    "slides": 263,
+    "sample_titles": [
+      "Zephyr device model and driver development TechDhaba engineering masterclass",
+      "How to use this presentation Concepts, annotated examples and complete project folders TechDhaba  /  Zephyr device model and drivers",
+      "Scope and validation Modern Zephyr 4.x interfaces, using FRDM-RW612 as the teaching platform TechDhaba  /  Zephyr device model and drivers"
+    ]
+  },
+  {
+    "path": "presentations/masterclasses/Zephyr_RTOS_Complete_Training.pptx",
+    "slides": 89,
+    "sample_titles": [
+      "Zephyr RTOS Fundamentals and Firmware Development",
+      "Course overview What you will be able to do TechDhaba   02",
+      "Course overview Course map TechDhaba   03"
+    ]
+  },
+  {
+    "path": "presentations/custom-drivers/TechDhaba_STM32F407_Custom_GPIO_Simple.pptx",
+    "slides": 34,
+    "sample_titles": [
+      "TECHDHABA Custom GPIO Driver STM32F407 + Zephyr",
+      "01 GPIO BASICS Start with two small examples Example 1: LED",
+      "01 GPIO BASICS What we will learn 01"
+    ]
+  }
+]

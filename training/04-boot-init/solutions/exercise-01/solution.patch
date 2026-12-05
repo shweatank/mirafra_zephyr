@@ -1,0 +1,13 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -15,8 +15,8 @@
+ static int application(void) { order[used++] = 'A'; return 0; }
+ SYS_INIT(pre1, PRE_KERNEL_1, 90);
+ SYS_INIT(pre2, PRE_KERNEL_2, 90);
+-SYS_INIT(post_early, POST_KERNEL, 80);
+-SYS_INIT(post_later, POST_KERNEL, 81);
++SYS_INIT(post_early, POST_KERNEL, 81);
++SYS_INIT(post_later, POST_KERNEL, 80);
+ SYS_INIT(application, APPLICATION, 90);
+ int main(void)
+ {

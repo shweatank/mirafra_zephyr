@@ -1,0 +1,8 @@
+mainmenu "TechDhaba configurable heartbeat"
+source "Kconfig.zephyr"
+config TD_PERIOD_MS
+    int "Heartbeat period in milliseconds"
+    range 10 5000
+    default 100
+    help
+      Set the sleep interval between heartbeat reports.

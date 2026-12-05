@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: Apache-2.0
+config TD_GPIO_STM32F407
+	bool "TechDhaba simple register-level STM32F407 GPIO"
+	depends on SOC_STM32F407XE || SOC_STM32F407XG
+	depends on DT_HAS_TECHDHABA_STM32F407_GPIO_ENABLED
+	depends on !PM && !PM_DEVICE
+	select GPIO
+	select CLOCK_CONTROL
+	help
+	  A small custom GPIO backend using MODER, PUPDR, OTYPER, OSPEEDR,
+	  IDR, ODR and BSRR directly. Supports input, push-pull output and
+	  software polling. GPIO interrupts and open-drain are unsupported.
+
+config TD_GPIO_INIT_PRIORITY
+	int "TechDhaba GPIO initialization priority"
+	depends on TD_GPIO_STM32F407
+	default 45
+	range 1 99

@@ -1,0 +1,11 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -13,7 +13,7 @@
+ int main(void)
+ {
+     for (int i = 0; i < 5; ++i) {
+-        struct reading r = {.milli_c = 25000 + i * 100};
++        struct reading r = {.milli_c = 26000 + i * 100};
+         int rc = zbus_chan_pub(&temperature, &r, K_MSEC(50));
+         printk("publish rc=%d\n", rc);
+         k_sleep(K_SECONDS(1));

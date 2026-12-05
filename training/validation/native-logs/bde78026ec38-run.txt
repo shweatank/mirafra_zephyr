@@ -1,0 +1,37 @@
+*** Booting Zephyr OS build v4.2.0 ***
+Running TESTSUITE policy
+===================================================================
+START - above
+ PASS - above in 0.000 seconds
+===================================================================
+START - below
+ PASS - below in 0.000 seconds
+===================================================================
+START - boundary
+ PASS - boundary in 0.000 seconds
+===================================================================
+START - invalid
+ PASS - invalid in 0.000 seconds
+===================================================================
+START - null
+ PASS - null in 0.000 seconds
+===================================================================
+START - recovery
+ PASS - recovery in 0.000 seconds
+===================================================================
+TESTSUITE policy succeeded
+
+------ TESTSUITE SUMMARY START ------
+
+SUITE PASS - 100.00% [policy]: pass = 6, fail = 0, skip = 0, total = 6 duration = 0.000 seconds
+ - PASS - [policy.above] duration = 0.000 seconds
+ - PASS - [policy.below] duration = 0.000 seconds
+ - PASS - [policy.boundary] duration = 0.000 seconds
+ - PASS - [policy.invalid] duration = 0.000 seconds
+ - PASS - [policy.null] duration = 0.000 seconds
+ - PASS - [policy.recovery] duration = 0.000 seconds
+
+------ TESTSUITE SUMMARY END ------
+
+===================================================================
+PROJECT EXECUTION SUCCESSFUL

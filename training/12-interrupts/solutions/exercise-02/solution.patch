@@ -1,0 +1,18 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -5,13 +5,13 @@
+ #include <zephyr/sys/printk.h>
+ 
+ #define TIMER_MS 250
+-#define WORKER_MS 0
++#define WORKER_MS 100
+ 
+ struct event {
+     uint32_t sequence;
+     uint32_t time_ms;
+ };
+-K_MSGQ_DEFINE(events, sizeof(struct event), 8, 4);
++K_MSGQ_DEFINE(events, sizeof(struct event), 2, 4);
+ static atomic_t dropped;
+ static uint32_t next_sequence; /* Only the timer expiry handler writes this. */
+ 

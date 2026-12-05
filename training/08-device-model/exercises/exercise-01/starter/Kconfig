@@ -1,0 +1,5 @@
+mainmenu "TechDhaba driver lab"
+source "Kconfig.zephyr"
+config TD_COUNTER
+    bool "Virtual counter driver"
+    default y

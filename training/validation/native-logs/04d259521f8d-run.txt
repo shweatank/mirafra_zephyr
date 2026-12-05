@@ -1,0 +1,4 @@
+*** Booting Zephyr OS build v4.2.0 ***
+take after poll=0
+
+Stopped at 8.010s

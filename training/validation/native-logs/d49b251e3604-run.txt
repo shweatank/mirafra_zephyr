@@ -1,0 +1,6 @@
+*** Booting Zephyr OS build v4.2.0 ***
+alloc=0,0 exhausted=-12
+reallocate=0
+heap_ok=1
+
+Stopped at 8.010s

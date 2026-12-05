@@ -1,0 +1,6 @@
+*** Booting Zephyr OS build v4.2.0 ***
+Start one-shot deadline
+One-shot expirations=1
+New expirations=0
+
+Stopped at 8.010s

@@ -1,0 +1,11 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -8,7 +8,7 @@
+ int main(void)
+ {
+     if (!spi_is_ready_dt(&bus)) { return -ENODEV; }
+-    uint8_t tx[64], rx[64]={0};
++    uint8_t tx[96], rx[96]={0};
+     for (size_t i=0;i<sizeof(tx);++i) { tx[i]=(uint8_t)i; }
+     const struct spi_buf txb={.buf=tx, .len=sizeof(tx)};
+     const struct spi_buf rxb={.buf=rx, .len=sizeof(rx)};

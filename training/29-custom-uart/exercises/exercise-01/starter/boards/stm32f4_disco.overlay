@@ -1,0 +1,23 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+/ {
+    chosen {
+        /delete-property/ zephyr,console;
+        /delete-property/ zephyr,shell-uart;
+    };
+    aliases {
+        td-uart = &usart2;
+    };
+};
+
+&usart2 {
+    /* Replace the WHOLE compatible list: one driver owns this register bank. */
+    compatible = "techdhaba,stm32f407-uart";
+    pinctrl-0 = <&usart2_tx_pa2 &usart2_rx_pa3>;
+    pinctrl-names = "default";
+    current-speed = <115200>;
+    rx-buffer-size = <128>;
+    max-baud-error-ppm = <20000>;
+    /* Use a normal kernel-aware interrupt priority, not a zero-latency IRQ. */
+    interrupts = <38 5>;
+    status = "okay";
+};

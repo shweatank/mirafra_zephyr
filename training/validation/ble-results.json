@@ -1,0 +1,110 @@
+{
+  "zephyr": "v4.2.0",
+  "sdk": "0.17.2",
+  "hal_nxp_revision": "7a52cbb7cb56db3a276cbd617db3ea7cc3435d12",
+  "unique_builds": 3,
+  "built": 3,
+  "project_paths": 5,
+  "radio_tested": false,
+  "blobs": [
+    {
+      "name": "rw61x_sb_ble_a2.bin",
+      "sha256": "3a79675f3b550f771f0550fba295fd70231d42880131f0653025bc98e7e15ab5"
+    },
+    {
+      "name": "rw61x_sb_ble_15d4_combo_a2.bin",
+      "sha256": "fa64e15d4520c7f30a67af157ad333eddd37f15ed0c20e2edbcc00fb4ea84ef4"
+    }
+  ],
+  "results": [
+    {
+      "hash": "4a7cfe4e3022c116a27857889711a9dfd4d81fd8c1bf6a9d6ecfc04a659eb421",
+      "paths": [
+        "training/33-ble/examples/minimal"
+      ],
+      "board": "frdm_rw612",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/33-ble/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/ble-builds/4a7cfe4e3022",
+        "-GNinja",
+        "-DBOARD=frdm_rw612",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls"
+      ],
+      "radio_tested": false,
+      "physical_execution": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/ble-builds/4a7cfe4e3022",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "408442e264c5e17b37412617bd5a9e18d854277f9ca71997353c8c4b587d021f",
+      "paths": [
+        "training/33-ble/examples/practical",
+        "training/33-ble/solutions/exercise-02/reference",
+        "training/33-ble/solutions/exercise-03/reference"
+      ],
+      "board": "frdm_rw612",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/33-ble/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/ble-builds/408442e264c5",
+        "-GNinja",
+        "-DBOARD=frdm_rw612",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls"
+      ],
+      "radio_tested": false,
+      "physical_execution": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/ble-builds/408442e264c5",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "e9fedb926115b8a2d97e509a3cbb3fa35066b717c320d62d5caa8ca09b019276",
+      "paths": [
+        "training/33-ble/solutions/exercise-01/reference"
+      ],
+      "board": "frdm_rw612",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/33-ble/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/ble-builds/e9fedb926115",
+        "-GNinja",
+        "-DBOARD=frdm_rw612",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls"
+      ],
+      "radio_tested": false,
+      "physical_execution": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/ble-builds/e9fedb926115",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    }
+  ]
+}

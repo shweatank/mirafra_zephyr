@@ -1,0 +1,8 @@
+--- a/prj.conf
++++ b/prj.conf
+@@ -2,3 +2,5 @@
+ CONFIG_ASSERT=y
+ CONFIG_DEBUG=y
+ CONFIG_DEBUG_OPTIMIZATIONS=y
++
++CONFIG_TD_INJECT_FATAL=y

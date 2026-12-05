@@ -1,0 +1,27 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -13,6 +13,8 @@
+ 
+ K_MSGQ_DEFINE(rx_bytes, sizeof(uint8_t), 128, 1);
+ static atomic_t dropped;
++static atomic_t received;
++static unsigned processed; /* Worker-owned. Inspect with a debugger. */
+ 
+ static void uart_isr(const struct device *dev, void *user_data)
+ {
+@@ -24,6 +26,7 @@
+         do {
+             n = uart_fifo_read(dev, buffer, sizeof(buffer));
+             for (int i = 0; i < n; ++i) {
++                atomic_inc(&received);
+                 if (k_msgq_put(&rx_bytes, &buffer[i], K_NO_WAIT) != 0) {
+                     atomic_inc(&dropped);
+                 }
+@@ -46,6 +49,7 @@
+         uint8_t byte;
+         ret = k_msgq_get(&rx_bytes, &byte, K_SECONDS(1));
+         if (ret == 0) {
++            processed++;
+             uart_poll_out(uart, byte);
+         } else {
+             printk("RX queue drops=%ld\n", (long)atomic_get(&dropped));

@@ -1,0 +1,11 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -70,7 +70,7 @@
+         td_app_error = -ENODEV;
+         return 0;
+     }
+-    if (send_text("TechDhaba custom STM32F407 USART2 ready; send HELP\r\n")) {
++    if (send_text("TechDhaba exercise custom STM32F407 USART2 ready; send HELP\r\n")) {
+         return 0;
+     }
+     char line[96];

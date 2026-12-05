@@ -1,0 +1,279 @@
+[
+  {
+    "slide": 1,
+    "title": "Power management and production checks",
+    "subtitle": "",
+    "cues": [
+      "Open with the embedded problem: A device sleeps in software but still draws excessive current from active peripherals.",
+      "Ask learners to describe any similar failure they have seen. The session targets basic-C learners, and this module builds toward system power management selects supported cpu power states. device power management controls individual device activity."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 2,
+    "title": "What you will learn",
+    "subtitle": "Prerequisite: basic C and the earlier lessons in the roadmap",
+    "cues": [
+      "Spend a few minutes checking the prerequisite vocabulary. System power management selects supported CPU power states. Device power management controls individual device activity.",
+      "Have learners locate examples/minimal, examples/practical, exercises and solutions in 39-power-production. Ask them to keep the answer folders closed until they have made a prediction."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 3,
+    "title": "The embedded problem",
+    "subtitle": "Begin with the behavior the product needs",
+    "cues": [
+      "Discuss a concrete trigger, then ask what the application must guarantee. A device sleeps in software but still draws excessive current from active peripherals.",
+      "Use the subsequent example as evidence for one behavior at a time. Do not claim a current saving from a simulator state transition."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 4,
+    "title": "The idea in simple words",
+    "subtitle": "Separate the real definition from the analogy",
+    "cues": [
+      "Explain the definition before naming APIs. The analogy is a teaching aid and does not define scheduling, ownership or hardware semantics.",
+      "Idle can select supported power states; entering them depends on policy, enabled devices and wake constraints. Ask a learner to explain where the analogy stops matching the implementation."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 5,
+    "title": "How the pieces connect",
+    "subtitle": "Conceptual flow, not a measured timing trace",
+    "cues": [
+      "Walk through the diagram in order. Have learners identify the owner or execution context at each boundary.",
+      "A blocked application can allow idle time. The actual CPU state depends on the board policy and wake constraints. Connect the terms to the corresponding code and files before introducing the next concept."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 6,
+    "title": "Create an idle opportunity",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Idle can select supported power states; entering them depends on policy, enabled devices and wake constraints.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "No. It proves the software state transition. The driver, board circuitry and physical measurements establish the current effect."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 7,
+    "title": "Balance runtime PM operations",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "System PM concerns the CPU/system state; device PM suspends/resumes specific peripherals.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "Debug probes, console UARTs and board LEDs can affect measured current."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 8,
+    "title": "Verify the real wake path",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Runtime PM balances usage references; every successful get needs a matching put.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "Do not claim a current saving from a simulator state transition."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 9,
+    "title": "Bound recovery and measure margins",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "A wake source must remain powered/routed through the selected sleep state; a configured GPIO IRQ may be insufficient.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "Debug probes, console UARTs and board LEDs can affect measured current."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 10,
+    "title": "The smallest useful example",
+    "subtitle": "Excerpt: examples/minimal/src/main.c, line 2",
+    "cues": [
+      "The slide shows an excerpt only. Open the full examples/minimal/src/main.c and inspect its inputs, declarations, target usage or execution behavior.",
+      "A blocked application can allow idle time. The actual CPU state depends on the board policy and wake constraints.",
+      "Ask learners to identify execution context, storage lifetime, checked return values and the expected observation. The practical runtime-PM device returns 42 and reports suspended after balanced transactions. Physical power remains a board test."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 11,
+    "title": "A practical embedded example",
+    "subtitle": "Excerpt: examples/practical/src/main.c, line 5",
+    "cues": [
+      "The slide shows an excerpt only. Open the full examples/practical/src/main.c and inspect its inputs, declarations, target usage or execution behavior.",
+      "Verify wake sources and device-resume behavior. A software suspended state does not prove a power rail changed.",
+      "Ask learners to identify execution context, storage lifetime, checked return values and the expected observation. The practical runtime-PM device returns 42 and reports suspended after balanced transactions. Physical power remains a board test."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 12,
+    "title": "Read the code step by step",
+    "subtitle": "Use the full file while explaining these boundaries",
+    "cues": [
+      "System PM concerns the CPU/system state; device PM suspends/resumes specific peripherals.",
+      "Runtime PM balances device get and put operations around activity. Propagate failures while keeping usage counts balanced.",
+      "Pause at the first operation that can fail. Ask what remains valid if it fails. Debug probes, console UARTs and board LEDs can affect measured current."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 13,
+    "title": "Files and configuration",
+    "subtitle": "Each file has a different responsibility",
+    "cues": [
+      "Not every project needs every listed optional file. Inspect the actual directory rather than adding empty configuration files.",
+      "Runtime PM balances usage references; every successful get needs a matching put.",
+      "For CMake, Kconfig and Devicetree changes, compare the source input with the resolved build artifact."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 14,
+    "title": "Build and run the example",
+    "subtitle": "Target: native_sim/native/64. Set TD_REPO to the absolute repository path",
+    "cues": [
+      "Run from the configured west workspace. The project README includes complete commands and hardware assumptions. Use a separate build directory when switching targets.",
+      "The native route was selected for portable software behavior.",
+      "For the practical example, change the source path and use a separate build output directory. Do the same for each exercise starter."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 15,
+    "title": "What you should observe",
+    "subtitle": "Expected behavior, not captured console output",
+    "cues": [
+      "Read the expected observation as a prediction. Compare it with the actual console or hardware behavior. The practical runtime-PM device returns 42 and reports suspended after balanced transactions. Physical power remains a board test.",
+      "Current run evidence is in training/VALIDATION.md and validation/native-results.json. Native results do not establish physical timing, DMA coherence, radio operation or power consumption."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 16,
+    "title": "Common mistakes and diagnosis",
+    "subtitle": "Find the first incorrect assumption",
+    "cues": [
+      "Check whether the PM callback actually disables clocks or controls the physical power rail. Measure current with board LEDs, probe and console effects documented. A state flag alone is insufficient.",
+      "Ask learners which file, API result, counter or physical measurement would distinguish the possible causes. Preserve evidence before changing several inputs at once."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 17,
+    "title": "Exercise 1: understand",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: The baseline performs 1000 us of bounded busy work, then sleeps for two seconds. Compare this activity schedule, but do not infer physical current from simulation.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 18,
+    "title": "Exercise 2: apply",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: Exercise the device get/read/put path with an injected read failure. Verify every successful get has a matching put and that the final software PM state returns to suspended.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 19,
+    "title": "Exercise 3: debug or design",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: Check whether the PM callback actually disables clocks or controls the physical power rail. Measure current with board LEDs, probe and console effects documented. A state flag alone is insufficient.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 20,
+    "title": "Knowledge check",
+    "subtitle": "Answer before revealing the trainer notes",
+    "cues": [
+      "Answer: No. It proves the software state transition. The driver, board circuitry and physical measurements establish the current effect.",
+      "Follow-up: Check whether the PM callback actually disables clocks or controls the physical power rail. Measure current with board LEDs, probe and console effects documented. A state flag alone is insufficient.",
+      "Ask for a specific API contract or generated artifact. A memorized term without the correct execution context or ownership rule is incomplete."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 21,
+    "title": "Recap and next practice",
+    "subtitle": "Explain the behavior before adding more complexity",
+    "cues": [
+      "Use the learner's own explanation to decide whether to progress. No. It proves the software state transition. The driver, board circuitry and physical measurements establish the current effect.",
+      "Production readiness includes bounded recovery, update handling, diagnostics and measured resource margins under realistic load. Keep this constraint visible when the next topic adds concurrency or hardware."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  },
+  {
+    "slide": 22,
+    "title": "References and practical limits",
+    "subtitle": "Use the pinned source and the project-specific guide",
+    "cues": [
+      "Reference: https://github.com/zephyrproject-rtos/zephyr/tree/v4.2.0",
+      "Reference: https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/services/pm/index.rst"
+    ]
+  }
+]

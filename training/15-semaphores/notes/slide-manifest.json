@@ -1,0 +1,279 @@
+[
+  {
+    "slide": 1,
+    "title": "Binary and counting semaphores",
+    "subtitle": "",
+    "cues": [
+      "Open with the embedded problem: A worker must wait for an event without repeatedly checking a shared flag.",
+      "Ask learners to describe any similar failure they have seen. The session targets basic-C learners, and this module builds toward a semaphore is a bounded counter. giving adds a token, and taking consumes one or waits."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 2,
+    "title": "What you will learn",
+    "subtitle": "Prerequisite: basic C and the earlier lessons in the roadmap",
+    "cues": [
+      "Spend a few minutes checking the prerequisite vocabulary. A semaphore is a bounded counter. Giving adds a token, and taking consumes one or waits.",
+      "Have learners locate examples/minimal, examples/practical, exercises and solutions in 15-semaphores. Ask them to keep the answer folders closed until they have made a prediction."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 3,
+    "title": "The embedded problem",
+    "subtitle": "Begin with the behavior the product needs",
+    "cues": [
+      "Discuss a concrete trigger, then ask what the application must guarantee. A worker must wait for an event without repeatedly checking a shared flag.",
+      "Use the subsequent example as evidence for one behavior at a time. A token does not carry an event payload. Use a message queue when each notification needs data."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 4,
+    "title": "The idea in simple words",
+    "subtitle": "Separate the real definition from the analogy",
+    "cues": [
+      "Explain the definition before naming APIs. The analogy is a teaching aid and does not define scheduling, ownership or hardware semantics.",
+      "A semaphore carries a bounded count and has no mutex-style owner; it can signal an event from an ISR. Ask a learner to explain where the analogy stops matching the implementation."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 5,
+    "title": "How the pieces connect",
+    "subtitle": "Conceptual flow, not a measured timing trace",
+    "cues": [
+      "Walk through the diagram in order. Have learners identify the owner or execution context at each boundary.",
+      "A binary semaphore has a limit of one. Repeated gives while full do not record extra occurrences. Connect the terms to the corresponding code and files before introducing the next concept."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 6,
+    "title": "A binary token",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "A semaphore carries a bounded count and has no mutex-style owner; it can signal an event from an ISR.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "No. It only preserves that at least one token is available. Use a suitable counting or record-based design."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 7,
+    "title": "A bounded count",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Use a mutex for ownership, a semaphore for count/notification and a queue for payload transfer.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "Choose and document what a saturated count means for the product."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 8,
+    "title": "Signaling without ownership",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Use a mutex for ownership, a semaphore for count/notification and a queue for payload transfer.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "A token does not carry an event payload. Use a message queue when each notification needs data."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 9,
+    "title": "ISR-safe notification",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Use a mutex for ownership, a semaphore for count/notification and a queue for payload transfer.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "Choose and document what a saturated count means for the product."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 10,
+    "title": "The smallest useful example",
+    "subtitle": "Excerpt: examples/minimal/src/main.c, line 5",
+    "cues": [
+      "The slide shows an excerpt only. Open the full examples/minimal/src/main.c and inspect its inputs, declarations, target usage or execution behavior.",
+      "A binary semaphore has a limit of one. Repeated gives while full do not record extra occurrences.",
+      "Ask learners to identify execution context, storage lifetime, checked return values and the expected observation. With limit one, the second nonblocking take fails. Timer notifications wake the practical worker."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 11,
+    "title": "A practical embedded example",
+    "subtitle": "Excerpt: examples/practical/src/main.c, line 14",
+    "cues": [
+      "The slide shows an excerpt only. Open the full examples/practical/src/main.c and inspect its inputs, declarations, target usage or execution behavior.",
+      "A semaphore has no mutex-style owner. A producer can give it and a different thread can take it.",
+      "Ask learners to identify execution context, storage lifetime, checked return values and the expected observation. With limit one, the second nonblocking take fails. Timer notifications wake the practical worker."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 12,
+    "title": "Read the code step by step",
+    "subtitle": "Use the full file while explaining these boundaries",
+    "cues": [
+      "Use a mutex for ownership, a semaphore for count/notification and a queue for payload transfer.",
+      "A counting semaphore can represent multiple available resources or pending notifications up to its limit.",
+      "Pause at the first operation that can fail. Ask what remains valid if it fails. Choose and document what a saturated count means for the product."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 13,
+    "title": "Files and configuration",
+    "subtitle": "Each file has a different responsibility",
+    "cues": [
+      "Not every project needs every listed optional file. Inspect the actual directory rather than adding empty configuration files.",
+      "Use a mutex for ownership, a semaphore for count/notification and a queue for payload transfer.",
+      "For CMake, Kconfig and Devicetree changes, compare the source input with the resolved build artifact."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 14,
+    "title": "Build and run the example",
+    "subtitle": "Target: native_sim/native/64. Set TD_REPO to the absolute repository path",
+    "cues": [
+      "Run from the configured west workspace. The project README includes complete commands and hardware assumptions. Use a separate build directory when switching targets.",
+      "The native route was selected for portable software behavior.",
+      "For the practical example, change the source path and use a separate build output directory. Do the same for each exercise starter."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 15,
+    "title": "What you should observe",
+    "subtitle": "Expected behavior, not captured console output",
+    "cues": [
+      "Read the expected observation as a prediction. Compare it with the actual console or hardware behavior. With limit one, the second nonblocking take fails. Timer notifications wake the practical worker.",
+      "Current run evidence is in training/VALIDATION.md and validation/native-results.json. Native results do not establish physical timing, DMA coherence, radio operation or power consumption."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 16,
+    "title": "Common mistakes and diagnosis",
+    "subtitle": "Find the first incorrect assumption",
+    "cues": [
+      "If edges carry payloads, use a message queue with timestamps and sequence numbers. If only the count matters, use a bounded counting semaphore or atomic counter plus a wake signal.",
+      "Ask learners which file, API result, counter or physical measurement would distinguish the possible causes. Preserve evidence before changing several inputs at once."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 17,
+    "title": "Exercise 1: understand",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: Change the semaphore limit from one to two. Both nonblocking takes now succeed and the final available count is zero.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 18,
+    "title": "Exercise 2: apply",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: Count timer expiry attempts separately from successful takes. A saturated binary semaphore does not retain multiplicity. Increase the count limit only after choosing a bounded maximum and overflow policy.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 19,
+    "title": "Exercise 3: debug or design",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: If edges carry payloads, use a message queue with timestamps and sequence numbers. If only the count matters, use a bounded counting semaphore or atomic counter plus a wake signal.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 20,
+    "title": "Knowledge check",
+    "subtitle": "Answer before revealing the trainer notes",
+    "cues": [
+      "Answer: No. It only preserves that at least one token is available. Use a suitable counting or record-based design.",
+      "Follow-up: If edges carry payloads, use a message queue with timestamps and sequence numbers. If only the count matters, use a bounded counting semaphore or atomic counter plus a wake signal.",
+      "Ask for a specific API contract or generated artifact. A memorized term without the correct execution context or ownership rule is incomplete."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 21,
+    "title": "Recap and next practice",
+    "subtitle": "Explain the behavior before adding more complexity",
+    "cues": [
+      "Use the learner's own explanation to decide whether to progress. No. It only preserves that at least one token is available. Use a suitable counting or record-based design.",
+      "An ISR can give a semaphore. Any ISR take must obey the API restrictions and cannot wait. Keep this constraint visible when the next topic adds concurrency or hardware."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  },
+  {
+    "slide": 22,
+    "title": "References and practical limits",
+    "subtitle": "Use the pinned source and the project-specific guide",
+    "cues": [
+      "Reference: https://github.com/zephyrproject-rtos/zephyr/tree/v4.2.0",
+      "Reference: https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/index.rst"
+    ]
+  }
+]

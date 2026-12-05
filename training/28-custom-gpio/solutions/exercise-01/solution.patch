@@ -1,0 +1,10 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -20,6 +20,6 @@
+         if (td_gpio_error) {
+             return 0;
+         }
+-        k_msleep(500);
++        k_msleep(250);
+     }
+ }

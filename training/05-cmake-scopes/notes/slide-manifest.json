@@ -1,0 +1,279 @@
+[
+  {
+    "slide": 1,
+    "title": "CMake PRIVATE, PUBLIC and INTERFACE",
+    "subtitle": "",
+    "cues": [
+      "Open with the embedded problem: A library compiles, but its caller cannot find the public header.",
+      "Ask learners to describe any similar failure they have seen. The session targets basic-C learners, and this module builds toward cmake usage requirements describe what a target needs itself and what it passes to targets that link to it."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 2,
+    "title": "What you will learn",
+    "subtitle": "Prerequisite: basic C and the earlier lessons in the roadmap",
+    "cues": [
+      "Spend a few minutes checking the prerequisite vocabulary. CMake usage requirements describe what a target needs itself and what it passes to targets that link to it.",
+      "Have learners locate examples/minimal, examples/practical, exercises and solutions in 05-cmake-scopes. Ask them to keep the answer folders closed until they have made a prediction."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 3,
+    "title": "The embedded problem",
+    "subtitle": "Begin with the behavior the product needs",
+    "cues": [
+      "Discuss a concrete trigger, then ask what the application must guarantee. A library compiles, but its caller cannot find the public header.",
+      "Use the subsequent example as evidence for one behavior at a time. These keywords control target usage requirements. They do not implement C access control."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 4,
+    "title": "The idea in simple words",
+    "subtitle": "Separate the real definition from the analogy",
+    "cues": [
+      "Explain the definition before naming APIs. The analogy is a teaching aid and does not define scheduling, ownership or hardware semantics.",
+      "CMake generates a build graph; Ninja executes it; Kconfig and devicetree generate different configuration artifacts. Ask a learner to explain where the analogy stops matching the implementation."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 5,
+    "title": "How the pieces connect",
+    "subtitle": "Conceptual flow, not a measured timing trace",
+    "cues": [
+      "Walk through the diagram in order. Have learners identify the owner or execution context at each boundary.",
+      "PRIVATE applies a requirement to the target itself. Its consumers do not inherit that requirement. Connect the terms to the corresponding code and files before introducing the next concept."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 6,
+    "title": "PRIVATE: this target",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "CMake generates a build graph; Ninja executes it; Kconfig and devicetree generate different configuration artifacts.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "Both the target compiling its own sources and consumers that link against it."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 7,
+    "title": "PUBLIC: target and consumers",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Preprocessing expands macros, compilation emits objects and linking resolves symbols and places sections.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "A source listed PUBLIC may propagate as a source to consumers. Avoid exporting implementation .c files accidentally."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 8,
+    "title": "INTERFACE: consumers",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Conditional code follows the resolved configuration; keep configuration and the frozen manifest with test evidence.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "These keywords control target usage requirements. They do not implement C access control."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 9,
+    "title": "Public headers and private sources",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Conditional code follows the resolved configuration; keep configuration and the frozen manifest with test evidence.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "A source listed PUBLIC may propagate as a source to consumers. Avoid exporting implementation .c files accidentally."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 10,
+    "title": "The smallest useful example",
+    "subtitle": "Excerpt: examples/minimal/CMakeLists.txt, line 7",
+    "cues": [
+      "The slide shows an excerpt only. Open the full examples/minimal/CMakeLists.txt and inspect its inputs, declarations, target usage or execution behavior.",
+      "PRIVATE applies a requirement to the target itself. Its consumers do not inherit that requirement.",
+      "Ask learners to identify execution context, storage lifetime, checked return values and the expected observation. The minimal app prints alarm=1. The practical app prints milli_c=31000 alarm=1."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 11,
+    "title": "A practical embedded example",
+    "subtitle": "Excerpt: examples/practical/CMakeLists.txt, line 13",
+    "cues": [
+      "The slide shows an excerpt only. Open the full examples/practical/CMakeLists.txt and inspect its inputs, declarations, target usage or execution behavior.",
+      "INTERFACE propagates a requirement to consumers without applying it to compilation of the declaring target.",
+      "Ask learners to identify execution context, storage lifetime, checked return values and the expected observation. The minimal app prints alarm=1. The practical app prints milli_c=31000 alarm=1."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 12,
+    "title": "Read the code step by step",
+    "subtitle": "Use the full file while explaining these boundaries",
+    "cues": [
+      "Preprocessing expands macros, compilation emits objects and linking resolves symbols and places sections.",
+      "PUBLIC applies a requirement to the target and also propagates it to consumers.",
+      "Pause at the first operation that can fail. Ask what remains valid if it fails. A source listed PUBLIC may propagate as a source to consumers. Avoid exporting implementation .c files accidentally."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 13,
+    "title": "Files and configuration",
+    "subtitle": "Each file has a different responsibility",
+    "cues": [
+      "Not every project needs every listed optional file. Inspect the actual directory rather than adding empty configuration files.",
+      "Conditional code follows the resolved configuration; keep configuration and the frozen manifest with test evidence.",
+      "For CMake, Kconfig and Devicetree changes, compare the source input with the resolved build artifact."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 14,
+    "title": "Build and run the example",
+    "subtitle": "Target: native_sim/native/64. Set TD_REPO to the absolute repository path",
+    "cues": [
+      "Run from the configured west workspace. The project README includes complete commands and hardware assumptions. Use a separate build directory when switching targets.",
+      "The native route was selected for portable software behavior.",
+      "For the practical example, change the source path and use a separate build output directory. Do the same for each exercise starter."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 15,
+    "title": "What you should observe",
+    "subtitle": "Expected behavior, not captured console output",
+    "cues": [
+      "Read the expected observation as a prediction. Compare it with the actual console or hardware behavior. The minimal app prints alarm=1. The practical app prints milli_c=31000 alarm=1.",
+      "Current run evidence is in training/VALIDATION.md and validation/native-results.json. Native results do not establish physical timing, DMA coherence, radio operation or power consumption."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 16,
+    "title": "Common mistakes and diagnosis",
+    "subtitle": "Find the first incorrect assumption",
+    "cues": [
+      "Change `target_include_directories(td_policy PRIVATE include)` to PUBLIC for the exported API directory. Avoid a global include_directories call, which can conceal an incorrect target dependency.",
+      "Ask learners which file, API result, counter or physical measurement would distinguish the possible causes. Preserve evidence before changing several inputs at once."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 17,
+    "title": "Exercise 1: understand",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: The exercise starter intentionally changes the td_policy public include path to PRIVATE. td_policy still finds its header, but app cannot include it. Restore PUBLIC in the solution. Keep the internal directory PRIVATE.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 18,
+    "title": "Exercise 2: apply",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: The practical reference declares `add_library(td_units INTERFACE)`, assigns its helper include path with INTERFACE, and links app to td_units. The helper converts 31 C to 31000 mC before policy evaluation.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 19,
+    "title": "Exercise 3: debug or design",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: Change `target_include_directories(td_policy PRIVATE include)` to PUBLIC for the exported API directory. Avoid a global include_directories call, which can conceal an incorrect target dependency.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 20,
+    "title": "Knowledge check",
+    "subtitle": "Answer before revealing the trainer notes",
+    "cues": [
+      "Answer: Both the target compiling its own sources and consumers that link against it.",
+      "Follow-up: Change `target_include_directories(td_policy PRIVATE include)` to PUBLIC for the exported API directory. Avoid a global include_directories call, which can conceal an incorrect target dependency.",
+      "Ask for a specific API contract or generated artifact. A memorized term without the correct execution context or ownership rule is incomplete."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 21,
+    "title": "Recap and next practice",
+    "subtitle": "Explain the behavior before adding more complexity",
+    "cues": [
+      "Use the learner's own explanation to decide whether to progress. Both the target compiling its own sources and consumers that link against it.",
+      "Use PUBLIC for an API include directory. Use PRIVATE for implementation sources and internal headers. An INTERFACE library can carry header-only requirements. Keep this constraint visible when the next topic adds concurrency or hardware."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  },
+  {
+    "slide": 22,
+    "title": "References and practical limits",
+    "subtitle": "Use the pinned source and the project-specific guide",
+    "cues": [
+      "Reference: https://github.com/zephyrproject-rtos/zephyr/tree/v4.2.0",
+      "Reference: https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/build/kconfig/index.rst"
+    ]
+  }
+]

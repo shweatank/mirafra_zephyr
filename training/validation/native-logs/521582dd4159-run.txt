@@ -1,0 +1,13 @@
+*** Booting Zephyr OS build v4.2.0 ***
+heartbeat=0 period=100 ms
+uptime=110
+heartbeat=1 period=100 ms
+uptime=220
+heartbeat=2 period=100 ms
+uptime=330
+heartbeat=3 period=100 ms
+uptime=440
+heartbeat=4 period=100 ms
+uptime=550
+
+Stopped at 8.010s

@@ -1,0 +1,11 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -7,7 +7,7 @@
+ {
+     int rc=k_mutex_lock(&config_lock, K_MSEC(100));
+     if (rc) { return rc; }
+-    threshold+=1000;
++    threshold+=2000;
+     int snapshot=threshold;
+     k_mutex_unlock(&config_lock);
+     printk("threshold=%d\n", snapshot);

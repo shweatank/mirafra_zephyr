@@ -1,0 +1,2 @@
+/ { aliases { uartlab = &usart2; }; };
+&usart2 { status = "okay"; };

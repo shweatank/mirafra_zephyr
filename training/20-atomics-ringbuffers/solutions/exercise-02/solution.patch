@@ -1,0 +1,20 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -30,12 +30,14 @@
+ int main(void)
+ {
+     const uint8_t frame[] = {0xA5, 2, 42, 7, 0x02 ^ 0x2A ^ 0x07};
+-    for (size_t i = 0; i < sizeof(frame); i++) {
+-        uint32_t n = ring_buf_put(&rx, &frame[i], 1);
+-        if (n != 1) {
++    for (size_t i=0;i<sizeof(frame);) {
++        uint32_t chunk=MIN((size_t)(i%2+1),sizeof(frame)-i);
++        uint32_t n=ring_buf_put(&rx,&frame[i],chunk);
++        if (n != chunk) {
+             printk("RX overflow: reset/resync policy required\n");
+             break;
+         }
++        i+=n;
+         k_sem_give(&available);
+         k_msleep(1);
+     }

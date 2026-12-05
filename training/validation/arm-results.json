@@ -1,0 +1,840 @@
+{
+  "zephyr": "v4.2.0",
+  "zephyr_commit": "413b789deb391d3a37d06b463288a5fe765ee57e",
+  "sdk": "0.17.2",
+  "unique_builds": 28,
+  "project_paths": 45,
+  "built": 28,
+  "physical_execution": false,
+  "results": [
+    {
+      "hash": "87418f680412a3c59c9bf2d528f2fd7c730f7f3ec54b0698b819943cd735da89",
+      "paths": [
+        "training/21-gpio/examples/minimal"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/21-gpio/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/87418f680412",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/87418f680412",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "a0a02b8a0d10ecf1379b7cbab01d4050ef739d2a6acb48b7f69750260456a4c1",
+      "paths": [
+        "training/21-gpio/examples/practical",
+        "training/21-gpio/solutions/exercise-03/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/21-gpio/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/a0a02b8a0d10",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/a0a02b8a0d10",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "e4ba5a052f6025f8ada9fd5f073ab34c93d461ee4df4316706b8db7616f009ee",
+      "paths": [
+        "training/21-gpio/solutions/exercise-01/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/21-gpio/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/e4ba5a052f60",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/e4ba5a052f60",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "6df199a18cafc5a1ab4aac021041d5d87f579aaf73726af5a7c7a08265de6910",
+      "paths": [
+        "training/21-gpio/solutions/exercise-02/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/21-gpio/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/6df199a18caf",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/6df199a18caf",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "be88d3ca9816bcdd4624558ba4abefc94483f6afad6f2ceed73d412f5aba8102",
+      "paths": [
+        "training/22-uart-poll-irq/examples/minimal",
+        "training/22-uart-poll-irq/solutions/exercise-01/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/22-uart-poll-irq/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/be88d3ca9816",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/be88d3ca9816",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "cd7fe584d09e8a75bb0660c6e9628708a16d8e061a26bd8425bd96c9e463cb98",
+      "paths": [
+        "training/22-uart-poll-irq/examples/practical",
+        "training/22-uart-poll-irq/solutions/exercise-03/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/22-uart-poll-irq/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/cd7fe584d09e",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/cd7fe584d09e",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "fe08ceb5b571cda3932c076082e8c689348ed9de572b3bb0a2770906bb421639",
+      "paths": [
+        "training/22-uart-poll-irq/solutions/exercise-02/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/22-uart-poll-irq/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/fe08ceb5b571",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/fe08ceb5b571",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "52a50c3f9bd240a7225867f65b052cc0fb9331c7701faa97b85e98d1bb4f08c2",
+      "paths": [
+        "training/23-uart-async-dma/examples/minimal"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/23-uart-async-dma/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/52a50c3f9bd2",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/52a50c3f9bd2",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "7d28c68d312088b370e72befccd84491c91c970c1c2b1b14a373fd51ff41d007",
+      "paths": [
+        "training/23-uart-async-dma/examples/practical",
+        "training/23-uart-async-dma/solutions/exercise-03/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/23-uart-async-dma/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/7d28c68d3120",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/7d28c68d3120",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "a9a844158e4ea47f713a4456f7f4ac1a5e22f1e43235a0be8a1f1e70ae5e75e2",
+      "paths": [
+        "training/23-uart-async-dma/solutions/exercise-01/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/23-uart-async-dma/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/a9a844158e4e",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/a9a844158e4e",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "be3dfc337585ed54411ed81be891793feaa91e2f851f45d193d5a898dc99a2a7",
+      "paths": [
+        "training/23-uart-async-dma/solutions/exercise-02/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/23-uart-async-dma/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/be3dfc337585",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/be3dfc337585",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "ab43bf6841a4b34c9674217f364c7aebd74ad14861769563e959e6012e8cac5a",
+      "paths": [
+        "training/24-i2c/examples/minimal",
+        "training/24-i2c/solutions/exercise-01/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/24-i2c/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/ab43bf6841a4",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/ab43bf6841a4",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "ea280086af6de6cb6de58ef0ea5260591b33dc31707b52da9e84393e17a85612",
+      "paths": [
+        "training/24-i2c/examples/practical",
+        "training/24-i2c/solutions/exercise-02/reference",
+        "training/24-i2c/solutions/exercise-03/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/24-i2c/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/ea280086af6d",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/ea280086af6d",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "4aaab8ab1ac9c06b5a4b852a6f179ac735fe9ff7041e9f550983a4dbbb91544b",
+      "paths": [
+        "training/25-spi/examples/minimal"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/25-spi/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/4aaab8ab1ac9",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/4aaab8ab1ac9",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "8d7adf64fcfe64895533a138e15d2d1259cfad7c397ec2b1cf9c4077fc78b2a2",
+      "paths": [
+        "training/25-spi/examples/practical",
+        "training/25-spi/solutions/exercise-03/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/25-spi/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/8d7adf64fcfe",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/8d7adf64fcfe",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "4a54da6588a2f0abbb9ee8e3c4998aae9132a4643de89c090631ced3431015dc",
+      "paths": [
+        "training/25-spi/solutions/exercise-01/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/25-spi/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/4a54da6588a2",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/4a54da6588a2",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "dd184c68ad07be8b403108fd7cde74d8ac1950b600c82c5b856b7254af99d6b1",
+      "paths": [
+        "training/25-spi/solutions/exercise-02/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/25-spi/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/dd184c68ad07",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/dd184c68ad07",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "2527238c87c363d3e12fbf3874651e7263262f931546b1c8d043f419774529f7",
+      "paths": [
+        "training/26-pwm/examples/minimal",
+        "training/26-pwm/solutions/exercise-01/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/26-pwm/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/2527238c87c3",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/2527238c87c3",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "bf1237d5c5687dff28a13196ae3e47c0d4550b84ed6826054a8fc3bef84aad09",
+      "paths": [
+        "training/26-pwm/examples/practical",
+        "training/26-pwm/solutions/exercise-02/reference",
+        "training/26-pwm/solutions/exercise-03/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/26-pwm/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/bf1237d5c568",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/bf1237d5c568",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "bde761600db6fccca82f3034f78bf99be73796088ca730a1e8450b7bafb2edf4",
+      "paths": [
+        "training/27-adc/examples/minimal",
+        "training/27-adc/solutions/exercise-01/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/27-adc/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/bde761600db6",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/bde761600db6",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "e3bae371e5cdf5343cbd5445276940ee26002a371bc2fb8b698695698314e6e0",
+      "paths": [
+        "training/27-adc/examples/practical",
+        "training/27-adc/solutions/exercise-02/reference",
+        "training/27-adc/solutions/exercise-03/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/27-adc/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/e3bae371e5cd",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/e3bae371e5cd",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "0f3e30434be8302b9669a24dfad437ecfdb4ac9a7723bc61112661c13ecdb989",
+      "paths": [
+        "training/28-custom-gpio/examples/minimal"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/28-custom-gpio/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/0f3e30434be8",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32;/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/28-custom-gpio/examples/minimal/module"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/0f3e30434be8",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "53180b72575f0b510da4f0a8ff63d5ce50109f32320d74292f2b349747a0aafd",
+      "paths": [
+        "training/28-custom-gpio/examples/practical",
+        "training/28-custom-gpio/solutions/exercise-03/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/28-custom-gpio/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/53180b72575f",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32;/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/28-custom-gpio/examples/practical/module"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/53180b72575f",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "373bf8e3bf491a39d6fac84aa9be6934843dfad16cde3a371eaef535e17accbe",
+      "paths": [
+        "training/28-custom-gpio/solutions/exercise-01/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/28-custom-gpio/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/373bf8e3bf49",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32;/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/28-custom-gpio/solutions/exercise-01/reference/module"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/373bf8e3bf49",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "31722d5f0fa546acea170a04b004d7369f073d137b3f57e8850ad2a4dc601fa2",
+      "paths": [
+        "training/28-custom-gpio/solutions/exercise-02/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/28-custom-gpio/solutions/exercise-02/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/31722d5f0fa5",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32;/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/28-custom-gpio/solutions/exercise-02/reference/module"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/31722d5f0fa5",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "f224d1fd907e4f5067d4ecfa0b3df01b03cb4d7936ce1ea41837d38e9cf8502e",
+      "paths": [
+        "training/29-custom-uart/examples/minimal"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/29-custom-uart/examples/minimal",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/f224d1fd907e",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32;/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/29-custom-uart/examples/minimal/module"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/f224d1fd907e",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "b21dbfb477fe025127dceb25e8cef498a75effef600e6b593ac8f0ac1eb39aec",
+      "paths": [
+        "training/29-custom-uart/examples/practical",
+        "training/29-custom-uart/solutions/exercise-02/reference",
+        "training/29-custom-uart/solutions/exercise-03/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/29-custom-uart/examples/practical",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/b21dbfb477fe",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32;/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/29-custom-uart/examples/practical/module"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/b21dbfb477fe",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    },
+    {
+      "hash": "678e183a2ea3c27bfeee79fcb176a771f8e1b2d4585021fb347589fc49640476",
+      "paths": [
+        "training/29-custom-uart/solutions/exercise-01/reference"
+      ],
+      "board": "stm32f4_disco",
+      "configure_command": [
+        "cmake",
+        "-S",
+        "/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/29-custom-uart/solutions/exercise-01/reference",
+        "-B",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/678e183a2ea3",
+        "-GNinja",
+        "-DBOARD=stm32f4_disco",
+        "-DZEPHYR_MODULES=/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/cmsis_6;/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/stm32;/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/29-custom-uart/solutions/exercise-01/reference/module"
+      ],
+      "hardware_tested": false,
+      "simulator_tested": false,
+      "configure_rc": 0,
+      "build_command": [
+        "cmake",
+        "--build",
+        "/workspace/scratch/950d5db0f4dc/arm-builds/678e183a2ea3",
+        "-j",
+        "3"
+      ],
+      "build_rc": 0,
+      "status": "built"
+    }
+  ]
+}

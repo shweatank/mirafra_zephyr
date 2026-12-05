@@ -1,0 +1,11 @@
+--- a/app.overlay
++++ b/app.overlay
+@@ -1,7 +1,7 @@
+ / {
+     training_value: training-value {
+         compatible = "techdhaba,training-value";
+-        initial-value = <7>;
++        initial-value = <9>;
+         status = "okay";
+     };
+ };

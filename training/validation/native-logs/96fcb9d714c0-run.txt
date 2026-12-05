@@ -1,0 +1,16 @@
+*** Booting Zephyr OS build v4.2.0 ***
+consume seq=0
+consume seq=1
+consume seq=2
+consume seq=3
+consume seq=4
+consume seq=5
+consume seq=6
+consume seq=7
+consume seq=8
+consume seq=9
+consume seq=10
+consume seq=11
+free blocks=4 expected=4
+
+Stopped at 8.010s

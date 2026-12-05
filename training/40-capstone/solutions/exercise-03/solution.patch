@@ -1,0 +1,33 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -20,7 +20,7 @@
+ }
+ SETTINGS_STATIC_HANDLER_DEFINE(td_settings,"td",NULL,load,NULL,NULL);
+ struct reading { uint32_t seq; int32_t milli_c; bool valid; };
+-K_MSGQ_DEFINE(readings,sizeof(struct reading),4,4);
++K_MSGQ_DEFINE(readings,sizeof(struct reading),2,4);
+ static atomic_t invalid;
+ static atomic_t dropped;
+ static void observe(const struct zbus_channel *chan)
+@@ -41,7 +41,7 @@
+         if (rc) { printk("publish error=%d\n",rc); }
+     }
+ }
+-K_THREAD_DEFINE(worker,1536,process,NULL,NULL,NULL,5,0,0);
++K_THREAD_DEFINE(worker,1536,process,NULL,NULL,NULL,10,0,0);
+ int main(void)
+ {
+     int rc=settings_subsys_init();
+@@ -57,10 +57,10 @@
+         printk("saved_threshold=%d\n",(int)threshold);
+     }
+     for (uint32_t i=0;i<8;++i) {
+-        struct reading s={.seq=i,.milli_c=29000+(int32_t)i*500,.valid=i!=3};
++        struct reading s={.seq=i,.milli_c=29000+(int32_t)i*500,.valid=i!=0};
+         rc=k_msgq_put(&readings,&s,K_NO_WAIT);
+         if (rc) { atomic_inc(&dropped); }
+-        k_msleep(30);
++
+     }
+     k_msleep(100);
+     printk("invalid=%ld dropped=%ld\n",(long)atomic_get(&invalid),(long)atomic_get(&dropped));

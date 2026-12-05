@@ -1,0 +1,9 @@
+*** Booting Zephyr OS build v4.2.0 ***
+TechDhaba: entered main at 0 ms
+heartbeat 0
+heartbeat 1
+heartbeat 2
+heartbeat 3
+heartbeat 4
+
+Stopped at 8.010s

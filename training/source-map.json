@@ -1,0 +1,402 @@
+[
+  {
+    "topic": 1,
+    "flavour": "minimal",
+    "origin": "examples/comprehensive/projects/01_boot"
+  },
+  {
+    "topic": 1,
+    "flavour": "practical",
+    "origin": "examples/comprehensive/projects/03_threads"
+  },
+  {
+    "topic": 2,
+    "flavour": "minimal",
+    "origin": "examples/comprehensive/projects/01_boot"
+  },
+  {
+    "topic": 2,
+    "flavour": "practical",
+    "origin": "examples/comprehensive/projects/03_threads"
+  },
+  {
+    "topic": 3,
+    "flavour": "minimal",
+    "origin": "examples/comprehensive/projects/01_boot"
+  },
+  {
+    "topic": 3,
+    "flavour": "practical",
+    "origin": "examples/comprehensive/projects/24_virtual_driver"
+  },
+  {
+    "topic": 4,
+    "flavour": "minimal",
+    "origin": "examples/day-05/all-topics/09_initialization_order"
+  },
+  {
+    "topic": 4,
+    "flavour": "practical",
+    "origin": "examples/comprehensive/projects/01_boot"
+  },
+  {
+    "topic": 5,
+    "flavour": "minimal",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 5,
+    "flavour": "practical",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 6,
+    "flavour": "minimal",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 6,
+    "flavour": "practical",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 7,
+    "flavour": "minimal",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 7,
+    "flavour": "practical",
+    "origin": "examples/comprehensive/projects/24_virtual_driver"
+  },
+  {
+    "topic": 8,
+    "flavour": "minimal",
+    "origin": "examples/comprehensive/projects/24_virtual_driver"
+  },
+  {
+    "topic": 8,
+    "flavour": "practical",
+    "origin": "examples/day-05/all-topics/10_device_model_instances"
+  },
+  {
+    "topic": 9,
+    "flavour": "minimal",
+    "origin": "examples/comprehensive/projects/03_threads"
+  },
+  {
+    "topic": 9,
+    "flavour": "practical",
+    "origin": "examples/comprehensive/projects/21_dynamic_threads"
+  },
+  {
+    "topic": 10,
+    "flavour": "minimal",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 10,
+    "flavour": "practical",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 11,
+    "flavour": "minimal",
+    "origin": "examples/day-05/all-topics/05_one_shot_timer"
+  },
+  {
+    "topic": 11,
+    "flavour": "practical",
+    "origin": "examples/comprehensive/projects/22_periodic"
+  },
+  {
+    "topic": 12,
+    "flavour": "minimal",
+    "origin": "examples/day-05/all-topics/01_callback_context"
+  },
+  {
+    "topic": 12,
+    "flavour": "practical",
+    "origin": "examples/day-05/all-topics/03_isr_to_message_queue"
+  },
+  {
+    "topic": 13,
+    "flavour": "minimal",
+    "origin": "examples/day-05/all-topics/07_delayable_work"
+  },
+  {
+    "topic": 13,
+    "flavour": "practical",
+    "origin": "examples/day-05/all-topics/04_isr_to_workqueue"
+  },
+  {
+    "topic": 14,
+    "flavour": "minimal",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 14,
+    "flavour": "practical",
+    "origin": "examples/comprehensive/projects/04_mutex"
+  },
+  {
+    "topic": 15,
+    "flavour": "minimal",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 15,
+    "flavour": "practical",
+    "origin": "examples/day-05/all-topics/02_isr_to_semaphore"
+  },
+  {
+    "topic": 16,
+    "flavour": "minimal",
+    "origin": "examples/comprehensive/projects/05_msgq"
+  },
+  {
+    "topic": 16,
+    "flavour": "practical",
+    "origin": "examples/day-05/all-topics/25_queue_overload"
+  },
+  {
+    "topic": 17,
+    "flavour": "minimal",
+    "origin": "examples/comprehensive/projects/18_fifo"
+  },
+  {
+    "topic": 17,
+    "flavour": "practical",
+    "origin": "examples/day-08/03_slab_fifo"
+  },
+  {
+    "topic": 18,
+    "flavour": "minimal",
+    "origin": "examples/comprehensive/projects/17_events"
+  },
+  {
+    "topic": 18,
+    "flavour": "practical",
+    "origin": "examples/comprehensive/projects/31_poll"
+  },
+  {
+    "topic": 19,
+    "flavour": "minimal",
+    "origin": "examples/comprehensive/projects/20_memory"
+  },
+  {
+    "topic": 19,
+    "flavour": "practical",
+    "origin": "examples/day-08/03_slab_fifo"
+  },
+  {
+    "topic": 20,
+    "flavour": "minimal",
+    "origin": "examples/comprehensive/projects/19_ringbuf"
+  },
+  {
+    "topic": 20,
+    "flavour": "practical",
+    "origin": "examples/day-08/04_ring_parser"
+  },
+  {
+    "topic": 21,
+    "flavour": "minimal",
+    "origin": "examples/comprehensive/projects/02_gpio_dts"
+  },
+  {
+    "topic": 21,
+    "flavour": "practical",
+    "origin": "examples/day-05/all-topics/13_gpio_debounce"
+  },
+  {
+    "topic": 22,
+    "flavour": "minimal",
+    "origin": "examples/day-05/all-topics/14_uart_polling"
+  },
+  {
+    "topic": 22,
+    "flavour": "practical",
+    "origin": "examples/day-05/all-topics/15_uart_irq_receive"
+  },
+  {
+    "topic": 23,
+    "flavour": "minimal",
+    "origin": "examples/day-05/all-topics/17_uart_async_transmit"
+  },
+  {
+    "topic": 23,
+    "flavour": "practical",
+    "origin": "examples/day-05/all-topics/18_uart_async_receive"
+  },
+  {
+    "topic": 24,
+    "flavour": "minimal",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 24,
+    "flavour": "practical",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 25,
+    "flavour": "minimal",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 25,
+    "flavour": "practical",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 26,
+    "flavour": "minimal",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 26,
+    "flavour": "practical",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 27,
+    "flavour": "minimal",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 27,
+    "flavour": "practical",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 28,
+    "flavour": "minimal",
+    "origin": "examples/custom-drivers/stm32f407_gpio/samples/blink"
+  },
+  {
+    "topic": 28,
+    "flavour": "practical",
+    "origin": "examples/custom-drivers/stm32f407_gpio/samples/button_led"
+  },
+  {
+    "topic": 29,
+    "flavour": "minimal",
+    "origin": "examples/custom-drivers/stm32f407_uart/samples/echo"
+  },
+  {
+    "topic": 29,
+    "flavour": "practical",
+    "origin": "examples/custom-drivers/stm32f407_uart/samples/loopback"
+  },
+  {
+    "topic": 30,
+    "flavour": "minimal",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 30,
+    "flavour": "practical",
+    "origin": "examples/day-08/08_diagnostics"
+  },
+  {
+    "topic": 31,
+    "flavour": "minimal",
+    "origin": "examples/comprehensive/projects/06_zbus"
+  },
+  {
+    "topic": 31,
+    "flavour": "practical",
+    "origin": "examples/comprehensive/projects/30_sensor_capstone"
+  },
+  {
+    "topic": 32,
+    "flavour": "minimal",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 32,
+    "flavour": "practical",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 33,
+    "flavour": "minimal",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 33,
+    "flavour": "practical",
+    "origin": "examples/comprehensive/projects/09_ble"
+  },
+  {
+    "topic": 34,
+    "flavour": "minimal",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 34,
+    "flavour": "practical",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 35,
+    "flavour": "minimal",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 35,
+    "flavour": "practical",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 36,
+    "flavour": "minimal",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 36,
+    "flavour": "practical",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 37,
+    "flavour": "minimal",
+    "origin": "examples/comprehensive/projects/12_ztest"
+  },
+  {
+    "topic": 37,
+    "flavour": "practical",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 38,
+    "flavour": "minimal",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  },
+  {
+    "topic": 38,
+    "flavour": "practical",
+    "origin": "examples/day-08/09_fault_debug"
+  },
+  {
+    "topic": 39,
+    "flavour": "minimal",
+    "origin": "examples/comprehensive/projects/28_power_baseline"
+  },
+  {
+    "topic": 39,
+    "flavour": "practical",
+    "origin": "examples/day-08/10_driver_runtime_pm"
+  },
+  {
+    "topic": 40,
+    "flavour": "minimal",
+    "origin": "examples/comprehensive/projects/30_sensor_capstone"
+  },
+  {
+    "topic": 40,
+    "flavour": "practical",
+    "origin": "New TechDhaba v4.2.0 teaching project"
+  }
+]

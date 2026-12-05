@@ -1,0 +1,5 @@
+tests:
+  techdhaba.policy:
+    platform_allow: [native_sim/native/64, qemu_cortex_m3]
+    tags: [unit, policy]
+    harness: ztest

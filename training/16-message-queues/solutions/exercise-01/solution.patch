@@ -1,0 +1,11 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -1,7 +1,7 @@
+ #include <zephyr/kernel.h>
+ #include <zephyr/sys/printk.h>
+ struct sample { int seq; int milli_c; };
+-K_MSGQ_DEFINE(samples, sizeof(struct sample), 4, 4);
++K_MSGQ_DEFINE(samples, sizeof(struct sample), 2, 4);
+ static void consume(void *a, void *b, void *c)
+ {
+     ARG_UNUSED(a); ARG_UNUSED(b); ARG_UNUSED(c);

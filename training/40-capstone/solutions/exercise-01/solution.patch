@@ -1,0 +1,11 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -7,7 +7,7 @@
+ {
+     const struct sample *s = zbus_chan_const_msg(chan);
+     printk("state seq=%u valid=%d alarm=%d\n", s->seq, s->valid,
+-           s->valid && s->milli_c >= 30000);
++           s->valid && s->milli_c >= 31000);
+ }
+ ZBUS_LISTENER_DEFINE(status_listener, observer);
+ ZBUS_CHAN_DEFINE(latest, struct sample, NULL, NULL,

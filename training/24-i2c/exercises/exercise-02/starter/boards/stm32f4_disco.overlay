@@ -1,0 +1,9 @@
+&i2c1 {
+    clock-frequency = <100000>;
+    status = "okay";
+    td_tmp102: temp@48 {
+        compatible = "techdhaba,tmp102-raw";
+        reg = <0x48>;
+        status = "okay";
+    };
+};

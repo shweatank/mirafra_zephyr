@@ -1,0 +1,11 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -23,7 +23,7 @@
+ K_TIMER_DEFINE(source, expired, NULL);
+ int main(void)
+ {
+-    k_timer_start(&source, K_MSEC(100), K_MSEC(100));
++    k_timer_start(&source, K_MSEC(20), K_MSEC(20));
+     k_msleep(1500);
+     k_timer_stop(&source);
+     /* This teaching example uses one CPU. The source is now stopped. */

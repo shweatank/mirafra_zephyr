@@ -1,0 +1,104 @@
+-- Found Python3: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python (found suitable version "3.12.16", minimum required is "3.10") found components: Interpreter
+-- Cache files will be written to: /home/agent/.cache/zephyr
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: stm32f4_disco, qualifiers: stm32f407xx
+Parsing /workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/share/sysbuild/Kconfig
+Loaded configuration '/workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc/_sysbuild/empty.conf'
+Merged configuration '/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/36-mcuboot/examples/practical/sysbuild.conf'
+Configuration saved to '/workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc/zephyr/.config'
+Kconfig header saved to '/workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc/_sysbuild/autoconf.h'
+-- 
+   *****************************
+   * Running CMake for mcuboot *
+   *****************************
+
+-- Application: /workspace/scratch/950d5db0f4dc/zephyrproject/bootloader/mcuboot/boot/zephyr
+-- CMake version: 4.5.1
+-- Found Python3: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python (found suitable version "3.12.16", minimum required is "3.10") found components: Interpreter
+-- Cache files will be written to: /home/agent/.cache/zephyr
+-- Zephyr version: 4.2.0 (/workspace/scratch/950d5db0f4dc/zephyrproject/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: stm32f4_disco, qualifiers: stm32f407xx
+-- Found host-tools: zephyr 0.17.2 (/workspace/scratch/950d5db0f4dc/sdk-install/zephyr-sdk-0.17.2)
+-- Found toolchain: zephyr 0.17.2 (/workspace/scratch/950d5db0f4dc/sdk-install/zephyr-sdk-0.17.2)
+-- Could NOT find Dtc (missing: DTC) (Required is at least version "1.4.6")
+Hint: The project() command has not yet been called.  It sets up system-specific search paths.
+-- Found BOARD.dts: /workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/boards/st/stm32f4_disco/stm32f4_disco.dts
+-- Found devicetree overlay: /workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/36-mcuboot/examples/practical/sysbuild/mcuboot.overlay
+-- Generated zephyr.dts: /workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc/mcuboot/zephyr/zephyr.dts
+-- Generated pickled edt: /workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc/mcuboot/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc/mcuboot/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /workspace/scratch/950d5db0f4dc/zephyrproject/bootloader/mcuboot/boot/zephyr/Kconfig
+Loaded configuration '/workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/boards/st/stm32f4_disco/stm32f4_disco_defconfig'
+Merged configuration '/workspace/scratch/950d5db0f4dc/zephyrproject/bootloader/mcuboot/boot/zephyr/prj.conf'
+Merged configuration '/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/36-mcuboot/examples/practical/sysbuild/mcuboot.conf'
+Merged configuration '/workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc/mcuboot/zephyr/.config.sysbuild'
+Configuration saved to '/workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc/mcuboot/zephyr/.config'
+Kconfig header saved to '/workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc/mcuboot/zephyr/include/generated/zephyr/autoconf.h'
+-- Found GnuLd: /workspace/scratch/950d5db0f4dc/sdk-install/zephyr-sdk-0.17.2/arm-zephyr-eabi/arm-zephyr-eabi/bin/ld.bfd (found version "2.38")
+-- The C compiler identification is GNU 12.2.0
+-- The CXX compiler identification is GNU 12.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /workspace/scratch/950d5db0f4dc/sdk-install/zephyr-sdk-0.17.2/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc
+-- Found gen_kobject_list: /workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (2.7s)
+-- Generating done (0.1s)
+-- Build files have been written to: /workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc/mcuboot
+-- 
+   *******************************
+   * Running CMake for practical *
+   *******************************
+
+-- Application: /workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/36-mcuboot/examples/practical
+-- CMake version: 4.5.1
+-- Found Python3: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python (found suitable version "3.12.16", minimum required is "3.10") found components: Interpreter
+-- Cache files will be written to: /home/agent/.cache/zephyr
+-- Zephyr version: 4.2.0 (/workspace/scratch/950d5db0f4dc/zephyrproject/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: stm32f4_disco, qualifiers: stm32f407xx
+-- Found host-tools: zephyr 0.17.2 (/workspace/scratch/950d5db0f4dc/sdk-install/zephyr-sdk-0.17.2)
+-- Found toolchain: zephyr 0.17.2 (/workspace/scratch/950d5db0f4dc/sdk-install/zephyr-sdk-0.17.2)
+-- Could NOT find Dtc (missing: DTC) (Required is at least version "1.4.6")
+Hint: The project() command has not yet been called.  It sets up system-specific search paths.
+-- Found BOARD.dts: /workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/boards/st/stm32f4_disco/stm32f4_disco.dts
+-- Found devicetree overlay: /workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/36-mcuboot/examples/practical/boards/stm32f4_disco.overlay
+-- Generated zephyr.dts: /workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc/practical/zephyr/zephyr.dts
+-- Generated pickled edt: /workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc/practical/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc/practical/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/Kconfig
+Loaded configuration '/workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/boards/st/stm32f4_disco/stm32f4_disco_defconfig'
+Merged configuration '/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/36-mcuboot/examples/practical/prj.conf'
+Merged configuration '/workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc/practical/zephyr/.config.sysbuild'
+Configuration saved to '/workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc/practical/zephyr/.config'
+Kconfig header saved to '/workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc/practical/zephyr/include/generated/zephyr/autoconf.h'
+-- Found GnuLd: /workspace/scratch/950d5db0f4dc/sdk-install/zephyr-sdk-0.17.2/arm-zephyr-eabi/arm-zephyr-eabi/bin/ld.bfd (found version "2.38")
+-- The C compiler identification is GNU 12.2.0
+-- The CXX compiler identification is GNU 12.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /workspace/scratch/950d5db0f4dc/sdk-install/zephyr-sdk-0.17.2/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc
+-- Found gen_kobject_list: /workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/scripts/build/gen_kobject_list.py
+-- Including signing script: /workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/cmake/mcuboot.cmake
+-- Configuring done (2.8s)
+-- Generating done (0.1s)
+-- Build files have been written to: /workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc/practical
+-- Configuring done (7.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /workspace/scratch/950d5db0f4dc/boot-builds/ad50a34994cc
+Loading Zephyr module(s) (Zephyr base): sysbuild_default
+Loading Zephyr default modules (Zephyr base).
+MCUBoot bootloader key file: /workspace/scratch/950d5db0f4dc/zephyrproject/bootloader/mcuboot/root-rsa-2048.pem
+CMake Warning at CMakeLists.txt:369 (message):
+  WARNING: Using default MCUboot signing key file, this file is for debug use
+  only and is not secure!
+
+
+CMake Warning at CMakeLists.txt:595 (message):
+  Unable to determine erase size of slot0 or slot1 partition, setting to 1
+  (this is probably wrong)
+
+
+Loading Zephyr default modules (Zephyr base).
+CMake Warning at /workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/CMakeLists.txt:2240 (message):
+  __ASSERT() statements are globally ENABLED
+
+

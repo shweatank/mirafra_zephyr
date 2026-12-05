@@ -1,0 +1,6 @@
+name: techdhaba_stm32f407_uart
+build:
+  cmake: .
+  kconfig: Kconfig
+  settings:
+    dts_root: .

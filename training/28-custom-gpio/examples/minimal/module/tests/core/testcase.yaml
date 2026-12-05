@@ -1,0 +1,4 @@
+tests:
+  techdhaba.stm32f407_gpio.core:
+    platform_allow: [native_sim/native/64]
+    tags: [gpio, drivers]

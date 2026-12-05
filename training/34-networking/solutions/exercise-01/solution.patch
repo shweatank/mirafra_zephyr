@@ -1,0 +1,11 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -40,7 +40,7 @@
+     struct timeval timeout={.tv_sec=2};
+     zsock_setsockopt(fd,SOL_SOCKET,SO_RCVTIMEO,&timeout,sizeof(timeout));
+     struct sockaddr_in addr=address();
+-    const char payload[]="TechDhaba";
++    const char payload[]="Exercise";
+     int sent=zsock_sendto(fd,payload,sizeof(payload),0,(struct sockaddr *)&addr,sizeof(addr));
+     char buf[32]={0}; int n=zsock_recvfrom(fd,buf,sizeof(buf),0,NULL,NULL);
+     bool match=n==sizeof(payload) && !memcmp(buf,payload,sizeof(payload));

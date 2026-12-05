@@ -1,0 +1,10 @@
+*** Booting Zephyr OS build v4.2.0 ***
+Worker handles notification 1
+Worker handles notification 2
+Worker handles notification 3
+Worker handles notification 4
+Worker handles notification 5
+Worker handles notification 6
+attempts=15 consumed=6
+
+Stopped at 8.010s

@@ -1,0 +1,350 @@
+[1/324] Preparing syscall dependency handling
+
+[2/324] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.2.0 (/workspace/scratch/950d5db0f4dc/zephyrproject/zephyr), build: v4.2.0
+[3/324] Generating misc/generated/syscalls_subdirs.trigger
+[4/324] Generating ../../../../zephyr/include/generated/rw61x_cpu2_fw.bin.inc
+[5/324] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[6/324] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[7/324] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[8/324] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[9/324] Generating include/generated/zephyr/driver-validation.h
+[10/324] Building C object zephyr/CMakeFiles/offsets.dir/arch/arm/core/offsets/offsets.c.obj
+[11/324] Generating include/generated/zephyr/offsets.h
+[12/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/aesni.c.obj
+[13/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/aria.c.obj
+[14/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/asn1parse.c.obj
+[15/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/asn1write.c.obj
+[16/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/base64.c.obj
+[17/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/bignum_core.c.obj
+[18/324] Building C object zephyr/arch/common/CMakeFiles/isr_tables.dir/isr_tables.c.obj
+[19/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/bignum_mod_raw.c.obj
+[20/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/bignum_mod.c.obj
+[21/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/bignum.c.obj
+[22/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/camellia.c.obj
+[23/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/aes.c.obj
+[24/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/block_cipher.c.obj
+[25/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ccm.c.obj
+[26/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/chachapoly.c.obj
+[27/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/chacha20.c.obj
+[28/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/cipher_wrap.c.obj
+[29/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/constant_time.c.obj
+[30/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/cipher.c.obj
+[31/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/cmac.c.obj
+[32/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/debug.c.obj
+[33/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/des.c.obj
+[34/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/dhm.c.obj
+[35/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ecdh.c.obj
+[36/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ctr_drbg.c.obj
+[37/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ecdsa.c.obj
+[38/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ecp_curves_new.c.obj
+[39/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ecjpake.c.obj
+[40/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ecp_curves.c.obj
+[41/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ecp.c.obj
+[42/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/entropy_poll.c.obj
+[43/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/error.c.obj
+[44/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/entropy.c.obj
+[45/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/gcm.c.obj
+[46/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/hkdf.c.obj
+[47/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/hmac_drbg.c.obj
+[48/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/lmots.c.obj
+[49/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/lms.c.obj
+[50/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/md5.c.obj
+[51/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/md.c.obj
+[52/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/mps_reader.c.obj
+[53/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/nist_kw.c.obj
+[54/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/mps_trace.c.obj
+[55/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/padlock.c.obj
+[56/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/oid.c.obj
+[57/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/memory_buffer_alloc.c.obj
+[58/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/platform_util.c.obj
+[59/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/platform.c.obj
+[60/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/poly1305.c.obj
+[61/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ripemd160.c.obj
+[62/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/rsa_alt_helpers.c.obj
+[63/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/rsa.c.obj
+[64/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/psa_util.c.obj
+[65/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/sha1.c.obj
+[66/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/sha512.c.obj
+[67/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/sha3.c.obj
+[68/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/threading.c.obj
+[69/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/timing.c.obj
+[70/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/version_features.c.obj
+[71/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/version.c.obj
+[72/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/sha256.c.obj
+[73/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/psa_crypto_aead.c.obj
+[74/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/zephyr_entropy.c.obj
+[75/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSBase.dir/zephyr_init.c.obj
+[76/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/psa_crypto_driver_wrappers_no_static.c.obj
+[77/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/psa_crypto_cipher.c.obj
+[78/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/psa_crypto_ecp.c.obj
+[79/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/psa_crypto_ffdh.c.obj
+[80/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/psa_crypto_mac.c.obj
+[81/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/psa_crypto_pake.c.obj
+[82/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/psa_crypto_hash.c.obj
+[83/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/psa_crypto_se.c.obj
+[84/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/psa_crypto_storage.c.obj
+[85/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/psa_crypto_rsa.c.obj
+[86/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/psa_its_file.c.obj
+[87/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/psa_crypto_client.c.obj
+[88/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/pem.c.obj
+[89/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/pkcs12.c.obj
+[90/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/psa_crypto_slot_management.c.obj
+[91/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/pkcs5.c.obj
+[92/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/pkwrite.c.obj
+[93/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/pkparse.c.obj
+[94/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/pk.c.obj
+[95/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/pk_ecc.c.obj
+[96/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/pk_wrap.c.obj
+[97/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSX509.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/x509.c.obj
+[98/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSX509.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/x509_create.c.obj
+[99/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSX509.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/x509_crl.c.obj
+[100/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSX509.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/x509_crt.c.obj
+[101/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSX509.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/x509_csr.c.obj
+[102/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSX509.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/x509write_crt.c.obj
+[103/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSX509.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/x509write_csr.c.obj
+[104/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSX509.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/x509write.c.obj
+[105/324] Building C object CMakeFiles/app.dir/src/main.c.obj
+In file included from /workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/33-ble/examples/practical/src/main.c:3:
+/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/33-ble/examples/practical/src/main.c: In function 'main':
+/workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/include/zephyr/bluetooth/bluetooth.h:1192:24: warning: 'BT_LE_ADV_OPT_CONNECTABLE' is deprecated [-Wdeprecated-declarations]
+ 1192 |         ((const struct bt_le_adv_param[]) { \
+      |                        ^~~~~~~~~~~~~~~
+/workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/include/zephyr/bluetooth/bluetooth.h:1192:24: note: in definition of macro 'BT_LE_ADV_PARAM'
+ 1192 |         ((const struct bt_le_adv_param[]) { \
+      |                        ^~~~~~~~~~~~~~~
+/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/33-ble/examples/practical/src/main.c:38:26: note: in expansion of macro 'BT_LE_ADV_CONN_NAME'
+   38 |     rc = bt_le_adv_start(BT_LE_ADV_CONN_NAME, ad, ARRAY_SIZE(ad), NULL, 0);
+      |                          ^~~~~~~~~~~~~~~~~~~
+/workspace/scratch/950d5db0f4dc/zephyrproject/zephyr/include/zephyr/bluetooth/bluetooth.h:707:9: note: declared here
+  707 |         BT_LE_ADV_OPT_CONNECTABLE __deprecated = BIT(0),
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/scratch/950d5db0f4dc/mirafra_zephyr/training/33-ble/examples/practical/src/main.c:38:13: warning: Macro is deprecated
+   38 |     rc = bt_le_adv_start(BT_LE_ADV_CONN_NAME, ad, ARRAY_SIZE(ad), NULL, 0);
+      |             ^~~~~~~~~~~~~~~~~~~~~
+[106/324] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+[107/324] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+[108/324] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+[109/324] Building C object modules/mbedtls/CMakeFiles/mbedTLSCrypto.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/psa_crypto.c.obj
+[110/324] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+[111/324] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/sem.c.obj
+[112/324] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/thread_entry.c.obj
+[113/324] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
+[114/324] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
+[115/324] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj
+[116/324] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+[117/324] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/timeutil.c.obj
+[118/324] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/ring_buffer.c.obj
+[119/324] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+[120/324] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/last_section_id.c.obj
+[121/324] Building C object zephyr/CMakeFiles/zephyr.dir/misc/generated/configs.c.obj
+[122/324] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitarray.c.obj
+[123/324] Building C object zephyr/CMakeFiles/zephyr.dir/soc/nxp/rw/flexspi_clock_setup.c.obj
+[124/324] Building C object zephyr/CMakeFiles/zephyr.dir/soc/nxp/rw/soc.c.obj
+[125/324] Building C object zephyr/CMakeFiles/zephyr.dir/soc/nxp/common/nxp_nbu.c.obj
+[126/324] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/tracing/tracing_none.c.obj
+[127/324] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/mem_mgmt/mem_attr.c.obj
+[128/324] Linking C static library zephyr/arch/common/libisr_tables.a
+[129/324] Building C object zephyr/CMakeFiles/zephyr.dir/drivers/flash/flash_util.c.obj
+[130/324] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/sw_isr_common.c.obj
+[131/324] Building ASM object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi_on_reset.S.obj
+[132/324] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/fatal.c.obj
+[133/324] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi.c.obj
+[134/324] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/exc_exit.c.obj
+[135/324] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/tls.c.obj
+[136/324] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault_s.S.obj
+[137/324] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/reset.S.obj
+[138/324] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fpu.c.obj
+[139/324] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault.c.obj
+[140/324] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/scb.c.obj
+[141/324] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/vector_table.S.obj
+[142/324] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/swap_helper.S.obj
+[143/324] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread_abort.c.obj
+[144/324] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/prep_c.c.obj
+[145/324] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_manage.c.obj
+[146/324] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread.c.obj
+[147/324] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/cpu_idle.c.obj
+[148/324] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_init.c.obj
+[149/324] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/__aeabi_read_tp.S.obj
+[150/324] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/isr_wrapper.c.obj
+[151/324] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_core_mpu.c.obj
+[152/324] Building C object zephyr/arch/arch/arm/core/cortex_m/cmse/CMakeFiles/arch__arm__core__cortex_m__cmse.dir/arm_core_cmse.c.obj
+[153/324] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_mpu_regions.c.obj
+[154/324] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/assert.c.obj
+[155/324] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_mpu.c.obj
+[156/324] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/cbprintf.c.obj
+[157/324] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/chk_fail.c.obj
+[158/324] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/errno_wrap.c.obj
+[159/324] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/exit.c.obj
+[160/324] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/locks.c.obj
+[161/324] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/time/time.c.obj
+[162/324] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/abort.c.obj
+[163/324] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/stdio.c.obj
+[164/324] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/malloc.c.obj
+[165/324] Building C object zephyr/boards/nxp/frdm_rw612/CMakeFiles/boards__nxp__frdm_rw612.dir/init.c.obj
+[166/324] Building C object zephyr/lib/net_buf/CMakeFiles/lib__net_buf.dir/buf.c.obj
+[167/324] Building C object zephyr/lib/net_buf/CMakeFiles/lib__net_buf.dir/buf_simple.c.obj
+[168/324] Building C object zephyr/boards/nxp/frdm_rw612/CMakeFiles/boards__nxp__frdm_rw612.dir/W25Q512JVFIQ_FCB.c.obj
+[169/324] Building C object zephyr/subsys/bluetooth/common/CMakeFiles/subsys__bluetooth__common.dir/addr.c.obj
+[170/324] Building C object zephyr/subsys/random/CMakeFiles/subsys__random.dir/random_xoshiro128.c.obj
+[171/324] Building C object zephyr/subsys/random/CMakeFiles/subsys__random.dir/random_ctr_drbg.c.obj
+[172/324] Building C object zephyr/subsys/bluetooth/common/CMakeFiles/subsys__bluetooth__common.dir/dummy.c.obj
+[173/324] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/uuid.c.obj
+[174/324] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/long_wq.c.obj
+[175/324] Building C object zephyr/subsys/bluetooth/common/CMakeFiles/subsys__bluetooth__common.dir/bt_str.c.obj
+[176/324] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/addr.c.obj
+[177/324] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/buf.c.obj
+[178/324] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/data.c.obj
+[179/324] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/hci_common.c.obj
+[180/324] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/id.c.obj
+[181/324] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/hci_core.c.obj
+[182/324] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/adv.c.obj
+[183/324] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/crypto_psa.c.obj
+[184/324] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/l2cap.c.obj
+[185/324] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/conn.c.obj
+[186/324] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/smp_null.c.obj
+[187/324] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/att.c.obj
+[188/324] Building C object zephyr/drivers/interrupt_controller/CMakeFiles/drivers__interrupt_controller.dir/intc_nxp_pint.c.obj
+[189/324] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/gatt.c.obj
+[190/324] Building C object zephyr/drivers/bluetooth/CMakeFiles/drivers__bluetooth.dir/hci/hci_nxp.c.obj
+[191/324] Building C object zephyr/drivers/clock_control/CMakeFiles/drivers__clock_control.dir/clock_control_mcux_syscon.c.obj
+[192/324] Building C object zephyr/drivers/console/CMakeFiles/drivers__console.dir/uart_console.c.obj
+[193/324] Building C object zephyr/drivers/entropy/CMakeFiles/drivers__entropy.dir/entropy_mcux_trng.c.obj
+[194/324] Building C object zephyr/drivers/flash/CMakeFiles/drivers__flash.dir/flash_page_layout.c.obj
+[195/324] Building C object zephyr/drivers/flash/CMakeFiles/drivers__flash.dir/jesd216.c.obj
+[196/324] Building C object zephyr/drivers/gpio/CMakeFiles/drivers__gpio.dir/gpio_mcux_lpc.c.obj
+[197/324] Building C object zephyr/drivers/memc/CMakeFiles/drivers__memc.dir/memc_mcux_flexspi.c.obj
+[198/324] Building C object zephyr/drivers/flash/CMakeFiles/drivers__flash.dir/flash_mcux_flexspi_nor.c.obj
+[199/324] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/common.c.obj
+[200/324] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/pinctrl_mci_io_mux.c.obj
+[201/324] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/sys_clock_init.c.obj
+[202/324] Building ASM object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/components/misc_utilities/fsl_memcpy.S.obj
+[203/324] Building C object zephyr/drivers/serial/CMakeFiles/drivers__serial.dir/uart_mcux_flexcomm.c.obj
+[204/324] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/mcux_os_timer.c.obj
+[205/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/components/conn_fwloader/fsl_loader.c.obj
+[206/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/components/osa/fsl_os_abstraction_zephyr.c.obj
+[207/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/components/conn_fwloader/nboot_hal.c.obj
+[208/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/components/conn_fwloader/life_cycle.c.obj
+[209/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/components/conn_fwloader/fsl_loader_utils.c.obj
+[210/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/components/flash/mflash/mflash_file.c.obj
+[211/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/components/flash/mflash/rdrw612bga/mflash_drv.c.obj
+[212/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/drivers/common/fsl_common.c.obj
+[213/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/drivers/common/fsl_common_arm.c.obj
+[214/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/components/imu_adapter/fsl_adapter_imu.c.obj
+[215/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/drivers/flexcomm/fsl_flexcomm.c.obj
+[216/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/drivers/gdma/fsl_gdma.c.obj
+[217/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/drivers/flexspi/fsl_flexspi.c.obj
+[218/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/drivers/imu/fsl_imu.c.obj
+[219/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/drivers/inputmux/fsl_inputmux.c.obj
+[220/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/drivers/lpc_gpio/fsl_gpio.c.obj
+[221/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/drivers/ostimer/fsl_ostimer.c.obj
+[222/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/drivers/pint/fsl_pint.c.obj
+[223/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/drivers/trng/fsl_trng.c.obj
+[224/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/drivers/cache/cache64/fsl_cache.c.obj
+[225/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/devices/Wireless/RW/RW612/system_RW612.c.obj
+[226/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/drivers/flexcomm/usart/fsl_usart.c.obj
+[227/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/devices/Wireless/RW/RW612/drivers/fsl_ocotp.c.obj
+[228/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/devices/Wireless/RW/RW612/drivers/fsl_reset.c.obj
+[229/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/devices/Wireless/RW/RW612/drivers/fsl_clock.c.obj
+[230/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/middleware/mcux-sdk-middleware-connectivity-framework/platform/rw61x/fwk_platform_coex.c.obj
+[231/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/mcux-sdk-ng/devices/Wireless/RW/RW612/drivers/fsl_power.c.obj
+[232/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/middleware/mcux-sdk-middleware-connectivity-framework/platform/rw61x/fwk_platform_ot.c.obj
+[233/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/middleware/mcux-sdk-middleware-connectivity-framework/platform/rw61x/fwk_platform_ble.c.obj
+[234/324] Linking C static library modules/mbedtls/libmbedTLSBase.a
+[235/324] Linking C static library modules/mbedtls/libmbedTLSCrypto.a
+[236/324] Linking C static library modules/mbedtls/libmbedTLSX509.a
+[237/324] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/net_sockets.c.obj
+[238/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/mcux/middleware/mcux-sdk-middleware-connectivity-framework/platform/rw61x/fwk_platform_hdlc.c.obj
+[239/324] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ssl_cache.c.obj
+[240/324] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ssl_ciphersuites.c.obj
+[241/324] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ssl_client.c.obj
+[242/324] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ssl_cookie.c.obj
+[243/324] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ssl_msg.c.obj
+[244/324] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ssl_debug_helpers_generated.c.obj
+[245/324] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ssl_tls12_client.c.obj
+[246/324] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ssl_ticket.c.obj
+[247/324] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ssl_tls12_server.c.obj
+[248/324] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ssl_tls13_client.c.obj
+[249/324] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ssl_tls13_generic.c.obj
+[250/324] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ssl_tls13_keys.c.obj
+[251/324] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ssl_tls13_server.c.obj
+[252/324] Building C object modules/mbedtls/CMakeFiles/modules__mbedtls.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/crypto/mbedtls/library/ssl_tls.c.obj
+[253/324] Building C object modules/hal_nxp/CMakeFiles/modules__hal_nxp.dir/workspace/scratch/950d5db0f4dc/zephyrproject/modules/hal/nxp/zephyr/src/rw61x/rw61x_cpu2.c.obj
+[254/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/main_weak.c.obj
+[255/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/banner.c.obj
+[256/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/device.c.obj
+[257/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/busy_wait.c.obj
+[258/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/errno.c.obj
+[259/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/fatal.c.obj
+[260/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/init.c.obj
+[261/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/kheap.c.obj
+[262/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/version.c.obj
+[263/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mem_slab.c.obj
+[264/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/float.c.obj
+[265/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/idle.c.obj
+[266/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mailbox.c.obj
+[267/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/msg_q.c.obj
+[268/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mutex.c.obj
+[269/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/queue.c.obj
+[270/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sem.c.obj
+[271/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/stack.c.obj
+[272/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/system_work_q.c.obj
+[273/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/condvar.c.obj
+[274/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/work.c.obj
+[275/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/thread.c.obj
+[276/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeslicing.c.obj
+[277/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/pipe.c.obj
+[278/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/xip.c.obj
+[279/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sched.c.obj
+[280/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeout.c.obj
+[281/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timer.c.obj
+[282/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/events.c.obj
+[283/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/poll.c.obj
+[284/324] Linking C static library app/libapp.a
+[285/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mempool.c.obj
+[286/324] Linking C static library zephyr/libzephyr.a
+[287/324] Linking C static library zephyr/arch/common/libarch__common.a
+[288/324] Linking C static library zephyr/arch/arch/arm/core/libarch__arm__core.a
+[289/324] Linking C static library zephyr/arch/arch/arm/core/cortex_m/libarch__arm__core__cortex_m.a
+[290/324] Linking C static library zephyr/arch/arch/arm/core/cortex_m/cmse/libarch__arm__core__cortex_m__cmse.a
+[291/324] Linking C static library zephyr/arch/arch/arm/core/mpu/libarch__arm__core__mpu.a
+[292/324] Linking C static library zephyr/lib/libc/picolibc/liblib__libc__picolibc.a
+[293/324] Linking C static library zephyr/lib/libc/common/liblib__libc__common.a
+[294/324] Linking C static library zephyr/lib/net_buf/liblib__net_buf.a
+[295/324] Linking C static library zephyr/boards/nxp/frdm_rw612/libboards__nxp__frdm_rw612.a
+[296/324] Linking C static library zephyr/subsys/random/libsubsys__random.a
+[297/324] Linking C static library zephyr/subsys/bluetooth/common/libsubsys__bluetooth__common.a
+[298/324] Linking C static library zephyr/subsys/bluetooth/host/libsubsys__bluetooth__host.a
+[299/324] Linking C static library zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a
+[300/324] Linking C static library zephyr/drivers/bluetooth/libdrivers__bluetooth.a
+[301/324] Linking C static library zephyr/drivers/clock_control/libdrivers__clock_control.a
+[302/324] Building C object zephyr/kernel/CMakeFiles/kernel.dir/dynamic_disabled.c.obj
+[303/324] Linking C static library zephyr/drivers/entropy/libdrivers__entropy.a
+[304/324] Linking C static library zephyr/drivers/console/libdrivers__console.a
+[305/324] Linking C static library zephyr/drivers/flash/libdrivers__flash.a
+[306/324] Linking C static library zephyr/drivers/gpio/libdrivers__gpio.a
+[307/324] Linking C static library zephyr/drivers/memc/libdrivers__memc.a
+[308/324] Linking C static library zephyr/drivers/pinctrl/libdrivers__pinctrl.a
+[309/324] Linking C static library zephyr/drivers/timer/libdrivers__timer.a
+[310/324] Linking C static library zephyr/drivers/serial/libdrivers__serial.a
+[311/324] Linking C static library modules/hal_nxp/libmodules__hal_nxp.a
+[312/324] Linking C static library zephyr/kernel/libkernel.a
+[313/324] Linking C static library modules/mbedtls/libmodules__mbedtls.a
+[314/324] Generating code_relocation.c, include/generated/linker_relocate.ld
+[315/324] Building C object zephyr/CMakeFiles/code_relocation_source_lib.dir/code_relocation.c.obj
+[316/324] Linking C static library zephyr/libcode_relocation_source_lib.a
+[317/324] Generating linker_zephyr_pre0.cmd
+[318/324] Building C object zephyr/CMakeFiles/zephyr_pre0.dir/misc/empty_file.c.obj
+[319/324] Linking C executable zephyr/zephyr_pre0.elf; Logical command for additional byproducts on target: zephyr_pre0
+[320/324] Generating linker.cmd
+[321/324] Generating isr_tables.c, isr_tables_vt.ld, isr_tables_swi.ld
+[322/324] Building C object zephyr/CMakeFiles/zephyr_final.dir/misc/empty_file.c.obj
+[323/324] Building C object zephyr/CMakeFiles/zephyr_final.dir/isr_tables.c.obj
+[324/324] Linking C executable zephyr/zephyr.elf
+Memory region         Used Size  Region Size  %age Used
+           FLASH:      421352 B        64 MB      0.63%
+             RAM:       39340 B       960 KB      4.00%
+            SMU1:        510 KB       510 KB    100.00%
+            SMU2:        140 KB       140 KB    100.00%
+        IDT_LIST:          0 GB        32 KB      0.00%
+Generating files from /workspace/scratch/950d5db0f4dc/ble-builds/408442e264c5/zephyr/zephyr.elf for board: frdm_rw612

@@ -1,0 +1,8 @@
+config TD_POLICY
+    bool "TechDhaba alarm policy"
+    default y
+
+config TD_POLICY_THRESHOLD
+    int "Alarm threshold in milli-Celsius"
+    range 0 100000
+    default 30000

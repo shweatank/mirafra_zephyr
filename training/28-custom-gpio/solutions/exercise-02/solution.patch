@@ -1,0 +1,27 @@
+--- a/src/main.c
++++ b/src/main.c
+@@ -3,6 +3,7 @@
+ #include <zephyr/drivers/gpio.h>
+ 
+ static const struct gpio_dt_spec led = GPIO_DT_SPEC_GET(DT_ALIAS(led0), gpios);
++static const struct gpio_dt_spec second_led = GPIO_DT_SPEC_GET(DT_ALIAS(led1), gpios);
+ static const struct gpio_dt_spec button = GPIO_DT_SPEC_GET(DT_ALIAS(sw0), gpios);
+ volatile int td_gpio_error;
+ 
+@@ -19,6 +20,8 @@
+     if (td_gpio_error) {
+         return 0;
+     }
++    td_gpio_error=gpio_pin_configure_dt(&second_led,GPIO_OUTPUT_INACTIVE);
++    if (td_gpio_error) { return 0; }
+     int candidate = 0;
+     int stable = 0;
+     unsigned int count = 0;
+@@ -38,6 +41,7 @@
+         if (count == 3 && stable != candidate) {
+             stable = candidate;
+             td_gpio_error = gpio_pin_set_dt(&led, stable);
++            if (!td_gpio_error) { td_gpio_error=gpio_pin_set_dt(&second_led,stable); }
+             if (td_gpio_error) {
+                 return 0;
+             }

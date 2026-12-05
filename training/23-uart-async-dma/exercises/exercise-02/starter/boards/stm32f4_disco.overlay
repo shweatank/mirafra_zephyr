@@ -1,0 +1,8 @@
+#include <zephyr/dt-bindings/dma/stm32_dma.h>
+/ { aliases { uartlab = &usart2; }; };
+&usart2 { status = "okay"; };
+&usart2 {
+    dmas = <&dma1 5 4 (STM32_DMA_PERIPH_RX | STM32_DMA_PRIORITY_HIGH) STM32_DMA_FIFO_1_4>,
+           <&dma1 6 4 (STM32_DMA_PERIPH_TX | STM32_DMA_PRIORITY_HIGH) STM32_DMA_FIFO_1_4>;
+    dma-names = "rx", "tx";
+};

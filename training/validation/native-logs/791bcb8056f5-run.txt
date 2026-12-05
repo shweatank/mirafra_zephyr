@@ -1,0 +1,8 @@
+*** Booting Zephyr OS build v4.2.0 ***
+heartbeat=0 period=200 ms
+heartbeat=1 period=200 ms
+heartbeat=2 period=200 ms
+heartbeat=3 period=200 ms
+heartbeat=4 period=200 ms
+
+Stopped at 8.010s

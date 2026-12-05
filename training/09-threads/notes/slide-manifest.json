@@ -1,0 +1,279 @@
+[
+  {
+    "slide": 1,
+    "title": "Threads, stacks and lifecycle",
+    "subtitle": "",
+    "cues": [
+      "Open with the embedded problem: A long sensor operation prevents the application from answering another request.",
+      "Ask learners to describe any similar failure they have seen. The session targets basic-C learners, and this module builds toward a thread is an execution path with its own stack and scheduling state."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 2,
+    "title": "What you will learn",
+    "subtitle": "Prerequisite: basic C and the earlier lessons in the roadmap",
+    "cues": [
+      "Spend a few minutes checking the prerequisite vocabulary. A thread is an execution path with its own stack and scheduling state.",
+      "Have learners locate examples/minimal, examples/practical, exercises and solutions in 09-threads. Ask them to keep the answer folders closed until they have made a prediction."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 3,
+    "title": "The embedded problem",
+    "subtitle": "Begin with the behavior the product needs",
+    "cues": [
+      "Discuss a concrete trigger, then ask what the application must guarantee. A long sensor operation prevents the application from answering another request.",
+      "Use the subsequent example as evidence for one behavior at a time. Do not pass a pointer to a short-lived local object to a worker that may outlive it."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 4,
+    "title": "The idea in simple words",
+    "subtitle": "Separate the real definition from the analogy",
+    "cues": [
+      "Explain the definition before naming APIs. The analogy is a teaching aid and does not define scheduling, ownership or hardware semantics.",
+      "Ready means eligible to execute; blocked means waiting on a timeout or object; running means selected on a CPU. Ask a learner to explain where the analogy stops matching the implementation."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 5,
+    "title": "How the pieces connect",
+    "subtitle": "Conceptual flow, not a measured timing trace",
+    "cues": [
+      "Walk through the diagram in order. Have learners identify the owner or execution context at each boundary.",
+      "A ready thread can run. A blocked thread waits for a condition or timeout. Connect the terms to the corresponding code and files before introducing the next concept."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 6,
+    "title": "Ready, running and blocked",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Ready means eligible to execute; blocked means waiting on a timeout or object; running means selected on a CPU.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "Only if the data has a suitable lifetime. Automatic stack data becomes invalid after its scope ends."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 7,
+    "title": "Static and dynamic threads",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Static and dynamic thread creation both require an entry, stack and scheduling policy.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "A larger stack may hide a problem without identifying the worst-case call path."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 8,
+    "title": "Stack and object lifetime",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Use the kernel stack macros so architecture-specific alignment and guard requirements are honored.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "Do not pass a pointer to a short-lived local object to a worker that may outlive it."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 9,
+    "title": "Join before reusing storage",
+    "subtitle": "One concept at a time",
+    "cues": [
+      "Yield offers execution to eligible peers; sleep blocks for time; abort terminates a thread and requires resource cleanup planning.",
+      "Teaching move: ask learners to point to the matching object, configuration or API in the complete example. Explain what changes before and after the operation.",
+      "A larger stack may hide a problem without identifying the worst-case call path."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 10,
+    "title": "The smallest useful example",
+    "subtitle": "Excerpt: examples/minimal/src/main.c, line 11",
+    "cues": [
+      "The slide shows an excerpt only. Open the full examples/minimal/src/main.c and inspect its inputs, declarations, target usage or execution behavior.",
+      "A ready thread can run. A blocked thread waits for a condition or timeout.",
+      "Ask learners to identify execution context, storage lifetime, checked return values and the expected observation. The static app prints worker and main messages. The dynamic app joins its worker and prints result=42."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 11,
+    "title": "A practical embedded example",
+    "subtitle": "Excerpt: examples/practical/src/main.c, line 14",
+    "cues": [
+      "The slide shows an excerpt only. Open the full examples/practical/src/main.c and inspect its inputs, declarations, target usage or execution behavior.",
+      "Use Zephyr stack macros. Stack storage and the thread object must outlive the running thread.",
+      "Ask learners to identify execution context, storage lifetime, checked return values and the expected observation. The static app prints worker and main messages. The dynamic app joins its worker and prints result=42."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 12,
+    "title": "Read the code step by step",
+    "subtitle": "Use the full file while explaining these boundaries",
+    "cues": [
+      "Static and dynamic thread creation both require an entry, stack and scheduling policy.",
+      "K_THREAD_DEFINE creates a static thread. k_thread_create starts a thread from supplied objects and stack storage.",
+      "Pause at the first operation that can fail. Ask what remains valid if it fails. A larger stack may hide a problem without identifying the worst-case call path."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 13,
+    "title": "Files and configuration",
+    "subtitle": "Each file has a different responsibility",
+    "cues": [
+      "Not every project needs every listed optional file. Inspect the actual directory rather than adding empty configuration files.",
+      "Use the kernel stack macros so architecture-specific alignment and guard requirements are honored.",
+      "For CMake, Kconfig and Devicetree changes, compare the source input with the resolved build artifact."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 14,
+    "title": "Build and run the example",
+    "subtitle": "Target: native_sim/native/64. Set TD_REPO to the absolute repository path",
+    "cues": [
+      "Run from the configured west workspace. The project README includes complete commands and hardware assumptions. Use a separate build directory when switching targets.",
+      "The native route was selected for portable software behavior.",
+      "For the practical example, change the source path and use a separate build output directory. Do the same for each exercise starter."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 15,
+    "title": "What you should observe",
+    "subtitle": "Expected behavior, not captured console output",
+    "cues": [
+      "Read the expected observation as a prediction. Compare it with the actual console or hardware behavior. The static app prints worker and main messages. The dynamic app joins its worker and prints result=42.",
+      "Current run evidence is in training/VALIDATION.md and validation/native-results.json. Native results do not establish physical timing, DMA coherence, radio operation or power consumption."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 16,
+    "title": "Common mistakes and diagnosis",
+    "subtitle": "Find the first incorrect assumption",
+    "cues": [
+      "Allocate separate K_THREAD_STACK_DEFINE and struct k_thread objects for simultaneously active workers. Alternatively join and prove termination before reusing storage.",
+      "Ask learners which file, API result, counter or physical measurement would distinguish the possible causes. Preserve evidence before changing several inputs at once."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 17,
+    "title": "Exercise 1: understand",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: Change the worker sleep from 200 ms to 100 ms. Keep main at 400 ms. Compare worker/main output counts and explain the new ready times.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 18,
+    "title": "Exercise 2: apply",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: Create the dynamic worker with K_MSEC(100), retain input=21 until join completes, and then check result=42. The parameter storage remains alive throughout execution.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 19,
+    "title": "Exercise 3: debug or design",
+    "subtitle": "Attempt the task before opening its separate solution",
+    "cues": [
+      "Give learners time to inspect the complete starting project. The EXERCISE.md supplies prerequisites, steps, hints, expected observations and acceptance criteria.",
+      "Trainer answer: Allocate separate K_THREAD_STACK_DEFINE and struct k_thread objects for simultaneously active workers. Alternatively join and prove termination before reusing storage.",
+      "The separate reference project and any solution.patch show the concrete source variant. Design or evidence tasks have a worked answer without an unnecessary firmware change."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 20,
+    "title": "Knowledge check",
+    "subtitle": "Answer before revealing the trainer notes",
+    "cues": [
+      "Answer: Only if the data has a suitable lifetime. Automatic stack data becomes invalid after its scope ends.",
+      "Follow-up: Allocate separate K_THREAD_STACK_DEFINE and struct k_thread objects for simultaneously active workers. Alternatively join and prove termination before reusing storage.",
+      "Ask for a specific API contract or generated artifact. A memorized term without the correct execution context or ownership rule is incomplete."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 21,
+    "title": "Recap and next practice",
+    "subtitle": "Explain the behavior before adding more complexity",
+    "cues": [
+      "Use the learner's own explanation to decide whether to progress. Only if the data has a suitable lifetime. Automatic stack data becomes invalid after its scope ends.",
+      "Join a worker before reusing its result, stack, or parameter storage. Returning from a thread entry ends that thread. Keep this constraint visible when the next topic adds concurrency or hardware."
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  },
+  {
+    "slide": 22,
+    "title": "References and practical limits",
+    "subtitle": "Use the pinned source and the project-specific guide",
+    "cues": [
+      "Reference: https://github.com/zephyrproject-rtos/zephyr/tree/v4.2.0",
+      "Reference: https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ],
+    "sources": [
+      "https://github.com/zephyrproject-rtos/zephyr/blob/v4.2.0/doc/kernel/services/threads/index.rst"
+    ]
+  }
+]
