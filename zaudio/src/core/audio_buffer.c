@@ -4,7 +4,6 @@
 
 LOG_MODULE_REGISTER(audio_buffer, LOG_LEVEL_DBG);
 
-
 int audio_buffer_init(audio_buffer_t *buffer, void *slab_storage, size_t block_size, uint32_t block_count, void *queue_storage)
 {
     if (buffer == NULL || slab_storage == NULL || queue_storage == NULL)

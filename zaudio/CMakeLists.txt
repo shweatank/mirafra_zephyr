@@ -21,4 +21,6 @@ target_sources(app PRIVATE
 
     src/core/audio_engine.c
     src/sources/tone_source.c
+
+    src/backends/audio_backend.c
 )
