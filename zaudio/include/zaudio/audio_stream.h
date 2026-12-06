@@ -22,11 +22,11 @@ typedef struct {
     stream_state_t state;
     audio_gain_state_t gain;
     const pcm_config_t *pcm;
-    input_buffer_t *buffer; 
+    audio_buffer_t *buffer;
 } audio_stream_t;
 
 int audio_stream_init(audio_stream_t *stream, uint8_t stream_id, audio_source_t source,
-                     float gain, const pcm_config_t *pcm, input_buffer_t *buffer);
+                     float gain, const pcm_config_t *pcm, audio_buffer_t *buffer);
                      
 int audio_stream_open(audio_stream_t *stream);
 int audio_stream_close(audio_stream_t *stream);

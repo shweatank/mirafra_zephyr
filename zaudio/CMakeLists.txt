@@ -18,4 +18,7 @@ target_sources(app PRIVATE
     # Stream management
     src/core/audio_stream.c
     src/core/audio_buffer.c
+
+    src/core/audio_engine.c
+    src/sources/tone_source.c
 )

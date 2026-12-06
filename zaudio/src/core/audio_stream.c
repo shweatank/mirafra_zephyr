@@ -7,7 +7,7 @@ LOG_MODULE_REGISTER(audio_stream, LOG_LEVEL_DBG);
 
 /* Initialize stream configuration and gain state */
 int audio_stream_init(audio_stream_t *stream, uint8_t stream_id, audio_source_t source, float gain,
-                      const pcm_config_t *pcm, input_buffer_t *buffer)
+                      const pcm_config_t *pcm, audio_buffer_t *buffer)
 {
     if (stream == NULL)
     {
@@ -21,9 +21,7 @@ int audio_stream_init(audio_stream_t *stream, uint8_t stream_id, audio_source_t 
         return -EINVAL;
     }
 
-    if (!(source == SOURCE_TONE ||
-          source == SOURCE_PCM ||
-          source == SOURCE_WAV))
+    if (!(source == SOURCE_TONE || source == SOURCE_PCM || source == SOURCE_WAV))
     {
         LOG_ERR("Invalid audio source: %d", source);
         return -EINVAL;

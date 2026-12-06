@@ -1,21 +1,17 @@
 #include <zephyr/kernel.h>
 #include <zephyr/sys/printk.h>
+#include <zaudio/audio_engine.h>
+
+audio_engine_t engine;
 
 int main(void)
 {
     printk("\n");
-    printk("============================\n");
-    printk("       ZAudio v0.1.0\n");
-    printk("============================\n");
+    printk("========================================\n");
+    printk("       ZAUDIO VALIDATION SUITE\n");
+    printk("========================================\n");
 
-    printk("Maximum streams : %d\n",
-           CONFIG_ZAUDIO_MAX_STREAMS);
-
-    printk("Sample rate     : %d Hz\n",
-           CONFIG_ZAUDIO_SAMPLE_RATE);
-
-    printk("Block duration  : %d ms\n",
-           CONFIG_ZAUDIO_BLOCK_MS);
-
+    
+    audio_engine_init(&engine);
     return 0;
 }

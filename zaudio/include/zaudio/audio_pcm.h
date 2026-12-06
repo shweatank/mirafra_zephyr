@@ -3,8 +3,7 @@
 
 #include <stdint.h>
 
-typedef struct
-{
+typedef struct {
     uint32_t rate;
     uint16_t period_size;   
     uint8_t channels;
