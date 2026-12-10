@@ -26,6 +26,7 @@ target_sources(app PRIVATE
 
     src/sources/pcm_source.c
     src/assets/voice_pcm.c
+    src/assets/music_pcm.c
 )
 
 if(CONFIG_BOARD_QEMU_X86)

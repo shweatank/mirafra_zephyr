@@ -7,7 +7,7 @@ LOG_MODULE_REGISTER(audio_engine, LOG_LEVEL_DBG);
 
 static const audio_source_t stream_sources[AUDIO_MAX_STREAMS] =
 {
-    SOURCE_TONE,
+    SOURCE_PCM,
     SOURCE_PCM,
     SOURCE_TONE
 };

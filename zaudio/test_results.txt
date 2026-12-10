@@ -1,0 +1,152 @@
+[00:00:00.000,000] <inf> i2s_stm32: i2s@40003c00 inited
+*** Booting Zephyr OS build v4.4.0 ***
+
+========================================
+             ZAUDIO ENGINE
+========================================
+[00:00:00.000,000] <inf> audio_ctl: Audio control initialized
+[00:00:00.000,000] <inf> audio_buffer: Audio buffer initialized: 960 bytes x 2 blocks
+[00:00:00.000,000] <inf> audio_stream: Stream 0 initialized
+[00:00:00.000,000] <inf> pcm_source: PCM source initialized: 96000 samples, loop: 1
+[00:00:00.000,000] <inf> audio_stream: Stream 0 opened successfully
+[00:00:00.000,000] <inf> audio_buffer: Audio buffer initialized: 960 bytes x 2 blocks
+[00:00:00.000,000] <inf> audio_stream: Stream 1 initialized
+[00:00:00.000,000] <inf> pcm_source: PCM source initialized: 244320 samples, loop: 1
+[00:00:00.000,000] <inf> audio_stream: Stream 1 opened successfully
+[00:00:00.000,000] <inf> audio_buffer: Audio buffer initialized: 960 bytes x 2 blocks
+[00:00:00.000,000] <inf> audio_stream: Stream 2 initialized
+[00:00:00.000,000] <inf> audio_stream: Stream 2 opened successfully
+[00:00:00.000,000] <inf> audio_buffer: Audio buffer initialized: 1920 bytes x 3 blocks
+[00:00:00.000,000] <inf> audio_engine: Audio engine initialized successfully
+[00:00:00.000,000] <inf> i2s_backend: I2S backend bound successfully
+[00:00:00.000,000] <inf> i2s_backend: I2S device: i2s@40003c00
+[00:00:00.000,000] <inf> i2s_backend: Codec device: cs43l22@4a
+[00:00:00.001,000] <inf> i2s_backend: Audio codec configured successfully
+[00:00:01.002,000] <inf> i2s_backend: I2S backend initialized successfully
+[00:00:01.002,000] <inf> i2s_backend: Sample rate: 48000 Hz
+[00:00:01.002,000] <inf> i2s_backend: Channels: 2
+[00:00:01.002,000] <inf> i2s_backend: Word size: 16 bits
+[00:00:01.002,000] <inf> i2s_backend: Block size: 1920 bytes
+ZAudio initialized successfully
+Use 'audio start' to begin playback
+Use 'audio help' or 'audio -h' for commands
+uart:~$ audio start
+Audio engine started
+uart:~$ audio master 50
+Master gain command queued
+uart:~$ audio gain 0 50
+Stream gain command queued
+uart:~$ audio gain 1 0
+Stream gain command queued
+[00:00:35.956,000] <inf> audio_stream: Stream 0 started successfully
+[00:00:35.956,000] <inf> audio_stream: Stream 1 started successfully
+[00:00:35.956,000] <inf> audio_stream: Stream 2 started successfully
+[00:00:35.958,000] <inf> audio_engine: Mixer thread started
+[00:00:35.961,000] <inf> audio_engine: Playback thread started
+[00:00:35.961,000] <inf> audio_engine: Backend prefilled with 2 blocks
+[00:00:35.962,000] <err> dma_stm32_v1: Memory burst size error,using single burst as default
+[00:00:35.962,000] <err> dma_stm32_v1: Peripheral burst size error,using single burst as default
+[00:00:35.962,000] <inf> i2s_backend: I2S DMA playback started
+[00:00:35.962,000] <inf> audio_engine: Audio playback started
+[00:00:35.962,000] <inf> audio_engine: Audio engine started successfully
+[00:00:35.982,000] <dbg> audio_stream: audio_stream_set_gain: Stream 0 gain updated, ramp frames: 4800
+[00:00:35.982,000] <dbg> audio_stream: audio_stream_set_gain: Stream 1 gain updated, ramp frames: 4800
+uart:~$ audio gain 2 0audio gain 0 0
+gain: wrong parameter count
+gain - Set stream gain: gain <id> <0-100>
+uart:~$ audio gain 1 70
+Stream gain command queued
+[00:00:48.902,000] <dbg> audio_stream: audio_stream_set_gain: Stream 1 gain updated, ramp frames: 4800
+uart:~$ audio gain 2 0
+Stream gain command queued
+[00:00:53.372,000] <dbg> audio_stream: audio_stream_set_gain: Stream 2 gain updated, ramp frames: 4800
+uart:~$ audio gain 0 0
+Stream gain command queued
+uart:~$ audio gain 1 70
+Stream gain command queued
+[00:00:55.852,000] <dbg> audio_stream: audio_stream_set_gain: Stream 0 gain updated, ramp frames: 4800
+[00:00:55.852,000] <dbg> audio_stream: audio_stream_set_gain: Stream 1 gain updated, ramp frames: 4800
+uart:~$ audio gain 2 0audio gain 0 0
+gain: wrong parameter count
+gain - Set stream gain: gain <id> <0-100>
+uart:~$ audio gain 1 0
+Stream gain command queued
+uart:~$ audio gain 2 70
+Stream gain command queued
+[00:01:10.922,000] <dbg> audio_stream: audio_stream_set_gain: Stream 1 gain updated, ramp frames: 4800
+[00:01:11.762,000] <dbg> audio_stream: audio_stream_set_gain: Stream 2 gain updated, ramp frames: 4800
+uart:~$ audio gain 0 30
+Stream gain command queued
+uart:~$ audio gain 1 70
+Stream gain command queued
+uart:~$ audio gain 2 50
+Stream gain command queued
+uart:~$ audio master 50
+Master gain command queued
+[00:01:22.822,000] <dbg> audio_stream: audio_stream_set_gain: Stream 0 gain updated, ramp frames: 4800
+[00:01:22.832,000] <dbg> audio_stream: audio_stream_set_gain: Stream 1 gain updated, ramp frames: 4800
+[00:01:22.842,000] <dbg> audio_stream: audio_stream_set_gain: Stream 2 gain updated, ramp frames: 4800
+uart:~$ audio pause 0
+Pause command queued
+[00:03:03.294,000] <inf> audio_stream: Stream 0 paused successfully
+uart:~$ audio resume 0
+Resume command queued
+[00:03:12.404,000] <inf> audio_stream: Stream 0 resumed successfully
+uart:~$ audio pause 1
+Pause command queued
+[00:03:18.424,000] <inf> audio_stream: Stream 1 paused successfully
+uart:~$ audio resume 1
+Resume command queued
+[00:03:23.544,000] <inf> audio_stream: Stream 1 resumed successfully
+uart:~$ audio pause 2
+Pause command queued
+[00:03:29.284,000] <inf> audio_stream: Stream 2 paused successfully
+uart:~$ audio resume 2
+Resume command queued
+[00:03:39.134,000] <inf> audio_stream: Stream 2 resumed successfully
+uart:~$ audio status
+Engine state    : 3
+Run requested   : 1
+Worker error    : 0
+Sample rate     : 48000 Hz
+Streams         : 3
+Reader commands : 0
+Mixer commands  : 0
+uart:~$ audio stop
+Audio engine stopped
+[00:04:07.988,000] <inf> audio_engine: Stopping audio engine
+[00:04:07.994,000] <inf> audio_engine: Mixer thread exited
+[00:04:08.005,000] <inf> i2s_backend: I2S DMA playback stopped
+[00:04:08.005,000] <inf> audio_engine: Playback thread exited: 0
+[00:04:08.005,000] <inf> audio_stream: Stream 0 stopped successfully
+[00:04:08.005,000] <dbg> pcm_source: audio_pcm_source_reset: PCM source reset successfully
+[00:04:08.005,000] <inf> audio_stream: Stream 1 stopped successfully
+[00:04:08.005,000] <dbg> pcm_source: audio_pcm_source_reset: PCM source reset successfully
+[00:04:08.005,000] <inf> audio_stream: Stream 2 stopped successfully
+[00:04:08.005,000] <inf> audio_engine: Audio engine stopped successfully
+uart:~$ audio start
+Audio engine started
+[00:04:22.306,000] <inf> audio_stream: Stream 0 started successfully
+[00:04:22.306,000] <inf> audio_stream: Stream 1 started successfully
+[00:04:22.306,000] <inf> audio_stream: Stream 2 started successfully
+[00:04:22.308,000] <inf> audio_engine: Mixer thread started
+[00:04:22.311,000] <inf> audio_engine: Playback thread started
+[00:04:22.311,000] <inf> audio_engine: Backend prefilled with 2 blocks
+[00:04:22.311,000] <err> dma_stm32_v1: Memory burst size error,using single burst as default
+[00:04:22.312,000] <err> dma_stm32_v1: Peripheral burst size error,using single burst as default
+[00:04:22.312,000] <inf> i2s_backend: I2S DMA playback started
+[00:04:22.312,000] <inf> audio_engine: Audio playback started
+[00:04:22.312,000] <inf> audio_engine: Audio engine started successfully
+uart:~$ audio stop
+Audio engine stopped
+[00:04:25.116,000] <inf> audio_engine: Stopping audio engine
+[00:04:25.122,000] <inf> audio_engine: Mixer thread exited
+[00:04:25.133,000] <inf> i2s_backend: I2S DMA playback stopped
+[00:04:25.133,000] <inf> audio_engine: Playback thread exited: 0
+[00:04:25.133,000] <inf> audio_stream: Stream 0 stopped successfully
+[00:04:25.133,000] <dbg> pcm_source: audio_pcm_source_reset: PCM source reset successfully
+[00:04:25.133,000] <inf> audio_stream: Stream 1 stopped successfully
+[00:04:25.133,000] <dbg> pcm_source: audio_pcm_source_reset: PCM source reset successfully
+[00:04:25.133,000] <inf> audio_stream: Stream 2 stopped successfully
+[00:04:25.133,000] <inf> audio_engine: Audio engine stopped successfully
+uart:~$ 

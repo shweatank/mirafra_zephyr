@@ -1,5 +1,5 @@
 build/
-build-*/
+build_*/
 .cache/
 *.swp
 __pycache__/
