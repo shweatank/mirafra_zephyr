@@ -88,7 +88,10 @@ void audio_mixer_thread(void *p1, void *p2, void *p3)
         do
         {
             ret = audio_buffer_acquire_free_block(&engine->output_buffer, &output_block, K_MSEC(AUDIO_THREAD_TIMEOUT_MS));
-
+            if(ret == -EAGAIN && atomic_get(&engine->run_requested))
+            {
+                atomic_inc(&engine->stats.mixer_timeouts);
+            }
         } while (ret == -EAGAIN && atomic_get(&engine->run_requested));
 
         if (ret < 0)
@@ -117,7 +120,10 @@ void audio_mixer_thread(void *p1, void *p2, void *p3)
             do
             {
                 ret = audio_buffer_acquire_ready_block(&engine->input_buffer[i], &input_blocks[i],K_MSEC(AUDIO_THREAD_TIMEOUT_MS));
-
+                if(ret == -EAGAIN && atomic_get(&engine->run_requested))
+                {
+                    atomic_inc(&engine->stats.mixer_timeouts);
+                }
             } while (ret == -EAGAIN && atomic_get(&engine->run_requested));
 
             if (ret < 0)
@@ -138,7 +144,13 @@ void audio_mixer_thread(void *p1, void *p2, void *p3)
 
         audio_engine_process_mixer_commands(engine);
 
-        audio_mix_s16_gain_ramp(mix_inputs, AUDIO_MAX_STREAMS, engine->mixed_mono, engine->input_pcm.period_size, stream_gains, &engine->master_gain);
+        uint32_t start_cycles = k_cycle_get_32();
+
+        uint32_t clipped_samples = audio_mix_s16_gain_ramp(mix_inputs, AUDIO_MAX_STREAMS, engine->mixed_mono,
+                                        engine->input_pcm.period_size, stream_gains, &engine->master_gain);
+
+        uint32_t mix_cycles = k_cycle_get_32() - start_cycles;
+        atomic_add(&engine->stats.clipped_samples, clipped_samples);
 
         for (int i = 0; i < AUDIO_MAX_STREAMS; i++)
         {
@@ -151,8 +163,13 @@ void audio_mixer_thread(void *p1, void *p2, void *p3)
         {
             goto cleanup;
         }
+        start_cycles = k_cycle_get_32();
 
         audio_pcm_mono_to_stereo(engine->mixed_mono, output_block, engine->output_pcm.period_size);
+
+        uint32_t conversion_cycles = k_cycle_get_32() - start_cycles;
+
+        audio_stats_record(&engine->stats, &engine->stats.mixer_profile, mix_cycles + conversion_cycles);
 
         if (!atomic_get(&engine->run_requested))
         {
@@ -168,6 +185,7 @@ void audio_mixer_thread(void *p1, void *p2, void *p3)
             goto cleanup;
         }
         output_block = NULL;
+        atomic_inc(&engine->stats.mixed_blocks);
     }
 
 cleanup:

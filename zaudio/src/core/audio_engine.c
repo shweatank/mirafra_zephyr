@@ -24,6 +24,7 @@ int audio_engine_init(audio_engine_t *engine)
         LOG_ERR("Engine already initialized or in error state");
         return -EPERM;
     }
+    audio_stats_init(&engine->stats);
 
     engine->input_pcm = (pcm_config_t) {
         .rate = AUDIO_SAMPLE_RATE,
@@ -190,6 +191,7 @@ int audio_engine_start(audio_engine_t *engine)
         AUDIO_READER_PRIORITY,
         0,
         K_NO_WAIT);
+    k_thread_name_set(&engine->reader_thread, "zaudio_reader");
 
     k_thread_create(
         &engine->mixer_thread,
@@ -202,6 +204,7 @@ int audio_engine_start(audio_engine_t *engine)
         AUDIO_MIXER_PRIORITY,
         0,
         K_NO_WAIT);
+    k_thread_name_set(&engine->mixer_thread, "zaudio_mixer");
 
     k_thread_create(
         &engine->playback_thread,
@@ -214,6 +217,7 @@ int audio_engine_start(audio_engine_t *engine)
         AUDIO_PLAYBACK_PRIORITY,
         0,
         K_NO_WAIT);
+    k_thread_name_set(&engine->playback_thread, "zaudio_playback");
 
     ret = k_sem_take(&engine->playback_started, K_MSEC(AUDIO_START_TIMEOUT_MS));
 

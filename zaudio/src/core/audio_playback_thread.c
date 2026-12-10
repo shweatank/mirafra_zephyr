@@ -5,6 +5,34 @@
 
 LOG_MODULE_DECLARE(audio_engine, LOG_LEVEL_DBG);
 
+static int audio_playback_submit(audio_engine_t *engine, int16_t *block)
+{
+    uint32_t start_cycles = k_cycle_get_32();
+
+    int ret = audio_backend_write(
+                    &engine->backend,
+                    block,
+                    engine->output_buffer.block_size);
+
+    uint32_t elapsed_cycles =
+        k_cycle_get_32() - start_cycles;
+
+    audio_stats_record(&engine->stats,
+                       &engine->stats.playback_profile,
+                       elapsed_cycles);
+
+    if(ret < 0)
+    {
+        atomic_inc(&engine->stats.backend_errors);
+    }
+    else
+    {
+        atomic_inc(&engine->stats.submitted_blocks);
+    }
+
+    return ret;
+}
+
 void audio_playback_thread(void *p1, void *p2, void *p3)
 {
     ARG_UNUSED(p2);
@@ -35,7 +63,10 @@ void audio_playback_thread(void *p1, void *p2, void *p3)
         do
         {
             ret = audio_buffer_acquire_ready_block(&engine->output_buffer, &block, K_MSEC(AUDIO_THREAD_TIMEOUT_MS));
-
+            if(ret == -EAGAIN && atomic_get(&engine->run_requested))
+            {
+                atomic_inc(&engine->stats.playback_timeouts);
+            }
         } while (ret == -EAGAIN && atomic_get(&engine->run_requested));
 
         if (ret < 0)
@@ -58,8 +89,7 @@ void audio_playback_thread(void *p1, void *p2, void *p3)
             goto cleanup;
         }
 
-        ret = audio_backend_write(backend, block, engine->output_buffer.block_size);
-
+        ret = audio_playback_submit(engine, block);
         if (ret < 0)
         {
             LOG_ERR("Backend prefill failed: %d", ret);
@@ -121,8 +151,7 @@ void audio_playback_thread(void *p1, void *p2, void *p3)
             goto cleanup;
         }
 
-        ret = audio_backend_write(backend, block, engine->output_buffer.block_size);
-
+        ret = audio_playback_submit(engine, block);
         if (ret < 0)
         {
             LOG_ERR("Backend write failed: %d", ret);

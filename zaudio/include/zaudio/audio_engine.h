@@ -13,6 +13,7 @@
 #include <zaudio/audio_backend.h>
 #include <zaudio/audio_ctl.h>
 #include <zaudio/audio_pcm_source.h>
+#include <zaudio/audio_stats.h>
 
 /* Audio configuration */
 #define AUDIO_MAX_STREAMS           3U
@@ -121,6 +122,8 @@ typedef struct
     int playback_start_result;
 
     engine_state_t state;
+
+    audio_stats_t stats;
 
 } audio_engine_t;
 

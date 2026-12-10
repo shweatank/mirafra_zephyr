@@ -72,6 +72,10 @@ void audio_reader_thread(void *p1, void *p2, void *p3)
             do
             {
                 ret = audio_buffer_acquire_free_block( &engine->input_buffer[i], &block, K_MSEC(AUDIO_THREAD_TIMEOUT_MS));
+                if(ret == -EAGAIN && atomic_get(&engine->run_requested))
+                {
+                    atomic_inc(&engine->stats.reader_timeouts);
+                }
             } while (ret == -EAGAIN && atomic_get(&engine->run_requested));
 
             if (ret < 0)
@@ -92,30 +96,40 @@ void audio_reader_thread(void *p1, void *p2, void *p3)
             }
             if(ret == 0)
             {
+                uint32_t start_cycles = k_cycle_get_32();
+            
                 if(engine->stream[i].state == STREAM_PLAYING)
                 {
-                    ret = audio_engine_source_read(engine, i, block, AUDIO_BLOCK_SAMPLES);
-                    if (ret < 0)
+                    ret = audio_engine_source_read( engine, i, block, AUDIO_BLOCK_SAMPLES);
+                    
+                    if(ret < 0)
                     {
-                        audio_buffer_release_block( &engine->input_buffer[i], block);
+                        audio_buffer_release_block(&engine->input_buffer[i], block);
                         LOG_ERR("Source reading failed: %d", ret);
                         audio_engine_report_error(engine, ret);
+                        
                         return;
                     }
-
                 }
                 else
                 {
                     memset(block, 0, AUDIO_INPUT_BLOCK_BYTES);
                 }
-                ret = audio_buffer_publish_filled_block(&engine->input_buffer[i], block);
-                if (ret < 0)
+            
+                uint32_t elapsed_cycles = k_cycle_get_32() - start_cycles;
+                audio_stats_record(&engine->stats, &engine->stats.reader_profile, elapsed_cycles);
+                ret = audio_buffer_publish_filled_block( &engine->input_buffer[i], block);
+                
+                if(ret < 0)
                 {
                     audio_buffer_release_block(&engine->input_buffer[i], block);
                     LOG_ERR("Input block publication failed: %d", ret);
                     audio_engine_report_error(engine, ret);
+                    
                     return;
                 }
+            
+                atomic_inc(&engine->stats.input_blocks[i]);
             }
             block = NULL;
         }

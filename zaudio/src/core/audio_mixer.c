@@ -56,24 +56,34 @@ float audio_gain_advance(struct audio_gain_state *state)
     return state->current_gain;
 }
 
-void audio_mix_s16_gain_ramp(const int16_t *const *audio_streams, uint8_t stream_count,
+uint32_t audio_mix_s16_gain_ramp(const int16_t *const *audio_streams, uint8_t stream_count,
                    int16_t *const outstream, uint16_t sample_count, 
                    struct audio_gain_state *const *stream_gain, struct audio_gain_state *master_gain)
 {
+    uint32_t clipped_samples = 0U;
+
     for(uint16_t i = 0; i < sample_count; i++)
     {
         float result = 0.0f;
         for(uint8_t j = 0; j < stream_count; j++)
         {
-            result += (audio_streams[j][i] * audio_gain_advance(stream_gain[j]));
+            result += audio_streams[j][i] * audio_gain_advance(stream_gain[j]);
         }
-        result *= audio_gain_advance(master_gain);
 
+        result *= audio_gain_advance(master_gain);
         if(result > INT16_MAX)
+        {
             result = INT16_MAX;
+            clipped_samples++;
+        }
         else if(result < INT16_MIN)
+        {
             result = INT16_MIN;
-         
+            clipped_samples++;
+        }
+
         outstream[i] = (int16_t)result;
     }
+
+    return clipped_samples;
 }

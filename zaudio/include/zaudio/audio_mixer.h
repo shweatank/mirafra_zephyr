@@ -20,7 +20,7 @@ void audio_gain_set_target(struct audio_gain_state *state, float target_gain, ui
 
 float audio_gain_advance(struct audio_gain_state *state);
 
-void audio_mix_s16_gain_ramp(const int16_t *const *audio_streams, uint8_t stream_count,
+uint32_t audio_mix_s16_gain_ramp(const int16_t *const *audio_streams, uint8_t stream_count,
                    int16_t *const outstream, uint16_t sample_count, 
                    struct audio_gain_state *const *stream_gain, struct audio_gain_state *master_gain);
 
