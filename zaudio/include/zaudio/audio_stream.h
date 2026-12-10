@@ -6,14 +6,14 @@
 #include <zaudio/audio_pcm.h>
 #include <zaudio/audio_buffer.h>
 
-#define MAX_STREAM_ID 3
+#define MAX_STREAM_ID 2U
 
 typedef enum{
     STREAM_IDLE, STREAM_PLAYING, STREAM_PAUSED, STREAM_STOP
 } stream_state_t;
 
 typedef enum{
-    SOURCE_TONE, SOURCE_PCM, SOURCE_WAV
+    SOURCE_TONE, SOURCE_PCM
 } audio_source_t;
 
 typedef struct {

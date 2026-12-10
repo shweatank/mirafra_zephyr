@@ -34,7 +34,7 @@ int audio_backend_init(audio_backend_t *backend)
     }
     if(backend->buffer == NULL)
     {
-        LOG_ERR("Invalid output bufferr");
+        LOG_ERR("Invalid output buffer");
         return -EINVAL;
     }
 

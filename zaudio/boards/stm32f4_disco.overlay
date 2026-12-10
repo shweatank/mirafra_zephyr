@@ -1,0 +1,26 @@
+/ {
+    aliases {
+        i2s-codec-tx = &i2s3;
+    };
+};
+
+&plli2s {
+    mul-n = <258>;
+    div-r = <3>;
+};
+
+&i2s3 {
+    status = "okay";
+};
+
+&i2c1 {
+    status = "okay";
+};
+
+&dma1 {
+    status = "okay";
+};
+
+&audio_codec {
+    status = "okay";
+};

@@ -47,7 +47,9 @@ static uint32_t tests_failed;
  * STATIC TEST RESOURCES
  * ===================================================== */
 
-static input_buffer_t test_buffers[TEST_STREAM_COUNT];
+static audio_buffer_t test_buffers[TEST_STREAM_COUNT];
+static char __aligned(AUDIO_BUFFER_ALIGNMENT) test_slabs[TEST_STREAM_COUNT][AUDIO_INPUT_STORAGE_BYTES];
+static char test_queues[TEST_STREAM_COUNT][AUDIO_INPUT_QUEUE_BYTES];
 
 static audio_stream_t test_streams[TEST_STREAM_COUNT];
 
@@ -313,9 +315,11 @@ static void test_stream(void)
     printk("\n========== STREAM TEST ==========\n");
 
     static audio_stream_t stream;
-    static input_buffer_t buffer;
+    static audio_buffer_t buffer;
+    static char __aligned(AUDIO_BUFFER_ALIGNMENT) slab[AUDIO_INPUT_STORAGE_BYTES];
+    static char queue[AUDIO_INPUT_QUEUE_BYTES];
 
-    TEST_CHECK(audio_buffer_init(&buffer) == 0,
+    TEST_CHECK(audio_buffer_init(&buffer, slab, AUDIO_INPUT_BLOCK_BYTES, AUDIO_INPUT_BLOCKS, queue) == 0,
                "Stream test buffer initialization");
 
     TEST_CHECK(audio_stream_init(&stream,
@@ -403,17 +407,19 @@ static void test_buffer(void)
 {
     printk("\n========== BUFFER TEST ==========\n");
 
-    static input_buffer_t buffer;
+    static audio_buffer_t buffer;
+    static char __aligned(AUDIO_BUFFER_ALIGNMENT) slab[AUDIO_INPUT_STORAGE_BYTES];
+    static char queue[AUDIO_INPUT_QUEUE_BYTES];
 
     int16_t *block_a = NULL;
     int16_t *block_b = NULL;
     int16_t *block_c = NULL;
     int16_t *received = NULL;
 
-    TEST_CHECK(audio_buffer_init(NULL) == -EINVAL,
+    TEST_CHECK(audio_buffer_init(NULL, slab, AUDIO_INPUT_BLOCK_BYTES, AUDIO_INPUT_BLOCKS, queue) == -EINVAL,
                "Reject NULL buffer");
 
-    TEST_CHECK(audio_buffer_init(&buffer) == 0,
+    TEST_CHECK(audio_buffer_init(&buffer, slab, AUDIO_INPUT_BLOCK_BYTES, AUDIO_INPUT_BLOCKS, queue) == 0,
                "Buffer initialization");
 
     TEST_CHECK(k_mem_slab_num_free_get(
@@ -779,7 +785,8 @@ static void test_integration(void)
     for (uint8_t i = 0; i < TEST_STREAM_COUNT; i++)
     {
         TEST_CHECK(audio_buffer_init(
-                       &test_buffers[i]) == 0,
+                       &test_buffers[i], test_slabs[i], AUDIO_INPUT_BLOCK_BYTES,
+                       AUDIO_INPUT_BLOCKS, test_queues[i]) == 0,
                    "Integration buffer initialization");
 
         TEST_CHECK(audio_tone_init(

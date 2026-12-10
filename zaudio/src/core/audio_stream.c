@@ -4,8 +4,6 @@
 
 LOG_MODULE_REGISTER(audio_stream, LOG_LEVEL_DBG);
 
-
-/* Initialize stream configuration and gain state */
 int audio_stream_init(audio_stream_t *stream, uint8_t stream_id, audio_source_t source, float gain,
                       const pcm_config_t *pcm, audio_buffer_t *buffer)
 {
@@ -21,7 +19,7 @@ int audio_stream_init(audio_stream_t *stream, uint8_t stream_id, audio_source_t 
         return -EINVAL;
     }
 
-    if (!(source == SOURCE_TONE || source == SOURCE_PCM || source == SOURCE_WAV))
+    if (!(source == SOURCE_TONE || source == SOURCE_PCM))
     {
         LOG_ERR("Invalid audio source: %d", source);
         return -EINVAL;
@@ -58,8 +56,6 @@ int audio_stream_init(audio_stream_t *stream, uint8_t stream_id, audio_source_t 
     return 0;
 }
 
-
-// Prepare stream for playback
 int audio_stream_open(audio_stream_t *stream)
 {
     if (stream == NULL)
@@ -75,8 +71,6 @@ int audio_stream_open(audio_stream_t *stream)
         return -EPERM;
     }
 
-    /* TODO: Prepare audio source */
-
     stream->state = STREAM_STOP;
 
     LOG_INF("Stream %u opened successfully", stream->stream_id);
@@ -84,8 +78,6 @@ int audio_stream_open(audio_stream_t *stream)
     return 0;
 }
 
-
-// Release stream source resources
 int audio_stream_close(audio_stream_t *stream)
 {
     if (stream == NULL)
@@ -100,8 +92,6 @@ int audio_stream_close(audio_stream_t *stream)
                 stream->stream_id, stream->state);
         return -EPERM;
     }
-
-    /* TODO: Release audio source resources */
 
     stream->state = STREAM_IDLE;
 
@@ -134,7 +124,6 @@ int audio_stream_start(audio_stream_t *stream)
     return 0;
 }
 
-
 // Stop playback and prepare for restart 
 int audio_stream_stop(audio_stream_t *stream)
 {
@@ -152,17 +141,12 @@ int audio_stream_stop(audio_stream_t *stream)
         return -EPERM;
     }
 
-    /* TODO: Coordinate with reader and mixer threads */
-    /* TODO: Flush pending input buffers */
-    /* TODO: Reset audio source position */
-
     stream->state = STREAM_STOP;
 
     LOG_INF("Stream %u stopped successfully", stream->stream_id);
 
     return 0;
 }
-
 
 // Pause playback while preserving source position 
 int audio_stream_pause(audio_stream_t *stream)

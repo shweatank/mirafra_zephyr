@@ -1,98 +1,82 @@
 #include <zephyr/kernel.h>
 #include <zephyr/sys/printk.h>
+
 #include <zaudio/audio_engine.h>
+#include <zaudio/audio_ctl.h>
+#include <errno.h>
+
+#if defined(CONFIG_BOARD_STM32F4_DISCO)
+
+#include <zaudio/i2s_backend.h>
+
+static i2s_backend_data_t backend_data;
+
+#elif defined(CONFIG_BOARD_QEMU_X86)
+
+#include <zaudio/simulated_backend.h>
+
+static simulated_backend_data_t backend_data;
+
+#endif
 
 static audio_engine_t engine;
 
+#include <zaudio/audio_shell.h>
+
 int main(void)
 {
-    printk("\n");
-    printk("========================================\n");
-    printk("       ZAUDIO ENGINE VALIDATION\n");
+    int ret;
+
+    printk("\n========================================\n");
+    printk("             ZAUDIO ENGINE\n");
     printk("========================================\n");
 
-    int ret = audio_engine_init(&engine);
-
-    if (ret < 0)
+    ret = audio_engine_init(&engine);
+    if(ret < 0)
     {
-        printk("[FAIL] Engine initialization: %d\n", ret);
         return ret;
     }
 
-    printk("[PASS] Engine initialized\n");
+#if defined(CONFIG_BOARD_STM32F4_DISCO)
 
-    printk("\n--- PCM Configuration ---\n");
+    ret = i2s_backend_bind(&engine.backend, &backend_data, &engine.output_pcm, &engine.output_buffer);
 
-    printk("Input sample rate : %u Hz\n",
-           engine.input_pcm.rate);
+#elif defined(CONFIG_BOARD_QEMU_X86)
 
-    printk("Input channels    : %u\n",
-           engine.input_pcm.channels);
+    ret = simulated_backend_bind(&engine.backend, &backend_data, &engine.output_pcm, &engine.output_buffer);
 
-    printk("Input frames      : %u\n",
-           engine.input_pcm.period_size);
+#else
 
-    printk("Output sample rate: %u Hz\n",
-           engine.output_pcm.rate);
+#error "Unsupported ZAudio target"
 
-    printk("Output channels   : %u\n",
-           engine.output_pcm.channels);
+#endif
 
-    printk("Output frames     : %u\n",
-           engine.output_pcm.period_size);
-
-    printk("\n--- Input Buffers ---\n");
-
-    for (uint32_t i = 0; i < AUDIO_MAX_STREAMS; i++)
+    if(ret < 0)
     {
-        audio_buffer_t *buffer = &engine.input_buffer[i];
-
-        printk("Stream %u:\n", i);
-
-        printk("  Block size  : %zu bytes\n",
-               buffer->block_size);
-
-        printk("  Block count : %u\n",
-               buffer->block_count);
-
-        printk("  Free blocks : %u\n",
-               k_mem_slab_num_free_get(&buffer->audio_slab));
-
-        printk("  Ready blocks: %u\n",
-               k_msgq_num_used_get(&buffer->audio_msgq));
+        return ret;
     }
 
-    printk("\n--- Output Buffer ---\n");
-
-    printk("Block size  : %zu bytes\n",
-           engine.output_buffer.block_size);
-
-    printk("Block count : %u\n",
-           engine.output_buffer.block_count);
-
-    printk("Free blocks : %u\n",
-           k_mem_slab_num_free_get(
-               &engine.output_buffer.audio_slab));
-
-    printk("Ready blocks: %u\n",
-           k_msgq_num_used_get(
-               &engine.output_buffer.audio_msgq));
-
-    printk("\n--- Engine Information ---\n");
-
-    printk("Engine size : %zu bytes\n", sizeof(engine));
-
-    if (engine.state != ENGINE_STOPPED)
+    ret = audio_backend_init(&engine.backend);
+    if(ret < 0)
     {
-        printk("[FAIL] Invalid initial engine state\n");
-        return -1;
+        return ret;
     }
 
-    printk("[PASS] Engine state: STOPPED\n");
+    ret = audio_engine_set_master_gain(&engine, 0.3f, 0);
+    if(ret < 0)
+    {
+        return ret;
+    }
 
-    printk("\n========================================\n");
-    printk("       ENGINE INITIALIZATION COMPLETE\n");
-    printk("========================================\n");
+    ret = audio_shell_init(&engine);
+    if(ret < 0)
+    {
+        return ret;
+    }
+
+    printk("ZAudio initialized successfully\n");
+    printk("Use 'audio start' to begin playback\n");
+    printk("Use 'audio help' or 'audio -h' for commands\n");
 
     return 0;
 }
