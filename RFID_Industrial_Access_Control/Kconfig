@@ -1,0 +1,3 @@
+mainmenu "Industrial IoT Monitoring System"
+
+source "Kconfig.zephyr"
