@@ -1,0 +1,58 @@
+#include <zephyr/dt-bindings/adc/adc.h>
+#include <zephyr/dt-bindings/pwm/pwm.h>
+#include <zephyr/dt-bindings/sensor/adxl345.h>
+#include <zephyr/dt-bindings/gpio/gpio.h>
+
+/ {
+    zephyr,user {
+        /* Rotary Encoder */
+        encoder-a-gpios = <&gpioa 10 GPIO_PULL_UP>;
+        encoder-b-gpios = <&gpiob 5 GPIO_PULL_UP>;
+        encoder-sw-gpios = <&gpioa 8 GPIO_PULL_UP>;
+
+        /* LM35 ADC */
+        io-channels = <&adc1 0>;
+
+        /* SG90 Servo PWM - TIM2 Channel 3 */
+        pwms = <&pwm2 3 PWM_USEC(20000) PWM_POLARITY_NORMAL>;
+    };
+};
+
+/* LM35 - ADC1 Channel 0 - PA0 */
+&adc1 {
+    status = "okay";
+
+    #address-cells = <1>;
+    #size-cells = <0>;
+
+    channel@0 {
+        reg = <0>;
+        zephyr,gain = "ADC_GAIN_1";
+        zephyr,reference = "ADC_REF_INTERNAL";
+        zephyr,acquisition-time = <ADC_ACQ_TIME_DEFAULT>;
+        zephyr,resolution = <12>;
+    };
+};
+
+/* SPI1 - ADXL345 Accelerometer */
+&spi1 {
+    adxl345: adxl345@0 {
+        compatible = "adi,adxl345";
+        reg = <0>;
+        spi-max-frequency = <5000000>;
+        spi-cpol;
+        spi-cpha;
+
+        range = <ADXL345_DT_RANGE_2G>;
+        odr = <ADXL345_DT_ODR_100>;
+
+        status = "okay";
+    };
+};
+
+/* SG90 Servo - TIM2 Channel 3 - PB10 (Arduino D6) */
+&pwm2 {
+    pinctrl-0 = <&tim2_ch3_pb10>;
+    pinctrl-names = "default";
+    status = "okay";
+};
