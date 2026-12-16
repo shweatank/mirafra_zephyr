@@ -44,7 +44,6 @@ int audio_engine_source_init(audio_engine_t *engine, uint8_t stream_id)
             {
                 ret = -EINVAL;
             }
-
             break;
         }
 

@@ -39,7 +39,6 @@ static void audio_engine_process_mixer_commands(audio_engine_t *engine)
                     ret = -EINVAL;
                     break;
                 }
-
                 audio_gain_set_target(&engine->master_gain, cmd.gain, cmd.ramp_frames);
 
                 ret = 0;
@@ -101,7 +100,6 @@ void audio_mixer_thread(void *p1, void *p2, void *p3)
                 LOG_ERR("Output block acquisition failed: %d", ret);
                 audio_engine_report_error(engine, ret);
             }
-
             goto cleanup;
         }
 

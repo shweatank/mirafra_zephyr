@@ -1,3 +1,5 @@
 mainmenu "ZAudio Configuration"
 
 source "Kconfig.zephyr"
+
+rsource "drivers/Kconfig"

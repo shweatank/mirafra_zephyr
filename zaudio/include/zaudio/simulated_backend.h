@@ -33,8 +33,7 @@ typedef struct {
 
     struct k_thread worker_thread;
 
-    K_KERNEL_STACK_MEMBER(worker_stack,
-                          SIM_BACKEND_STACK_SIZE);
+    K_KERNEL_STACK_MEMBER(worker_stack, SIM_BACKEND_STACK_SIZE);
 
     struct k_sem start_sem;
     struct k_sem stop_sem;
@@ -50,15 +49,8 @@ typedef struct {
 } simulated_backend_data_t;
 
 
-int simulated_backend_bind(
-    audio_backend_t *backend,
-    simulated_backend_data_t *data,
-    const pcm_config_t *pcm,
-    audio_buffer_t *buffer);
+int simulated_backend_bind(audio_backend_t *backend, simulated_backend_data_t *data, const pcm_config_t *pcm, audio_buffer_t *buffer);
 
-
-int simulated_backend_get_stats(
-    const audio_backend_t *backend,
-    simulated_backend_stats_t *stats);
+int simulated_backend_get_stats(const audio_backend_t *backend, simulated_backend_stats_t *stats);
 
 #endif

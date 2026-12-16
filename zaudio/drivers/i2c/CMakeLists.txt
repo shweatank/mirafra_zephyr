@@ -1,0 +1,1 @@
+target_sources(app PRIVATE i2c_zaudio_stm32.c)

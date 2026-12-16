@@ -1,0 +1,1 @@
+add_subdirectory_ifdef(CONFIG_ZAUDIO_I2C_STM32 i2c)

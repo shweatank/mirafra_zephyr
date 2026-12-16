@@ -42,11 +42,10 @@ int audio_buffer_init(audio_buffer_t *buffer, void *slab_storage, size_t block_s
 
     k_msgq_init(&buffer->audio_msgq, queue_storage, sizeof(int16_t *), block_count);
 
-    buffer->block_size = block_size;
+    buffer->block_size  = block_size;
     buffer->block_count = block_count;
 
-    LOG_INF("Audio buffer initialized: %zu bytes x %u blocks",
-            block_size, block_count);
+    LOG_INF("Audio buffer initialized: %zu bytes x %u blocks", block_size, block_count);
 
     return 0;
 }

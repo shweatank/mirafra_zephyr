@@ -22,7 +22,6 @@ typedef struct
     uint8_t stream_id;
     float gain;
     uint32_t ramp_frames;
-
 } audio_ctl_cmd_t;
 
 typedef struct

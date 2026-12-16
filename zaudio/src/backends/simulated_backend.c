@@ -14,9 +14,7 @@ static int simulated_init(audio_backend_t *backend);
 
 static int simulated_start(audio_backend_t *backend);
 
-static int simulated_write(audio_backend_t *backend,
-                           int16_t *block,
-                           size_t bytes);
+static int simulated_write(audio_backend_t *backend, int16_t *block, size_t bytes);
 
 static int simulated_stop(audio_backend_t *backend);
 

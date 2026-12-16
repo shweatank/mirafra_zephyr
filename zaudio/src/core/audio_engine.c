@@ -121,13 +121,9 @@ static void audio_engine_drain_buffer(audio_buffer_t *buffer)
 {
     int16_t *block = NULL;
 
-    while (audio_buffer_acquire_ready_block(
-               buffer,
-               &block,
-               K_NO_WAIT) == 0)
+    while (audio_buffer_acquire_ready_block(buffer, &block, K_NO_WAIT) == 0)
     {
         audio_buffer_release_block(buffer, block);
-
         block = NULL;
     }
 }
@@ -180,6 +176,7 @@ int audio_engine_start(audio_engine_t *engine)
 
     atomic_set(&engine->run_requested, 1);
 
+// --- threads create
     k_thread_create(
         &engine->reader_thread,
         engine->reader_stack,
@@ -305,9 +302,7 @@ int audio_engine_stop(audio_engine_t *engine)
 
     atomic_clear(&engine->run_requested);
 
-    ret = k_thread_join(
-        &engine->reader_thread,
-        K_MSEC(AUDIO_STOP_TIMEOUT_MS));
+    ret = k_thread_join(&engine->reader_thread, K_MSEC(AUDIO_STOP_TIMEOUT_MS));
 
     if (ret < 0)
     {
@@ -315,9 +310,7 @@ int audio_engine_stop(audio_engine_t *engine)
         cleanup_error = ret;
     }
 
-    ret = k_thread_join(
-        &engine->mixer_thread,
-        K_MSEC(AUDIO_STOP_TIMEOUT_MS));
+    ret = k_thread_join(&engine->mixer_thread, K_MSEC(AUDIO_STOP_TIMEOUT_MS));
 
     if (ret < 0)
     {
@@ -329,9 +322,7 @@ int audio_engine_stop(audio_engine_t *engine)
         }
     }
 
-    ret = k_thread_join(
-        &engine->playback_thread,
-        K_MSEC(AUDIO_STOP_TIMEOUT_MS));
+    ret = k_thread_join(&engine->playback_thread, K_MSEC(AUDIO_STOP_TIMEOUT_MS));
 
     if (ret < 0)
     {
@@ -360,8 +351,7 @@ int audio_engine_stop(audio_engine_t *engine)
 
     for (int i = 0; i < AUDIO_MAX_STREAMS; i++)
     {
-        audio_engine_drain_buffer(
-            &engine->input_buffer[i]);
+        audio_engine_drain_buffer(&engine->input_buffer[i]);
     }
 
     audio_engine_drain_buffer(&engine->output_buffer);
@@ -387,9 +377,7 @@ int audio_engine_stop(audio_engine_t *engine)
 
     for (int i = 0; i < AUDIO_MAX_STREAMS; i++)
     {
-        if (k_mem_slab_num_free_get(
-                &engine->input_buffer[i].audio_slab)
-            != AUDIO_INPUT_BLOCKS)
+        if (k_mem_slab_num_free_get(&engine->input_buffer[i].audio_slab) != AUDIO_INPUT_BLOCKS)
         {
             LOG_ERR("Stream %d buffer recovery failed", i);
 

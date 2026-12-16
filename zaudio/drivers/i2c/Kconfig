@@ -1,0 +1,10 @@
+config ZAUDIO_I2C_STM32
+    bool "ZAudio STM32 I2C polling driver"
+    default y
+    depends on I2C
+    depends on DT_HAS_ZAUDIO_STM32_I2C_V1_ENABLED
+    depends on SOC_SERIES_STM32F4X
+    select PINCTRL
+    help
+      Minimal polling-based I2C controller driver
+      for the ZAudio application.

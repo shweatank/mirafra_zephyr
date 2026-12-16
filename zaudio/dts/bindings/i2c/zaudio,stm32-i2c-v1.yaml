@@ -1,0 +1,18 @@
+description: ZAudio STM32 I2C V1 polling controller
+
+compatible: "zaudio,stm32-i2c-v1"
+
+include: [i2c-controller.yaml, pinctrl-device.yaml]
+
+properties:
+  reg:
+    required: true
+
+  clocks:
+    required: true
+
+  pinctrl-0:
+    required: true
+
+  pinctrl-names:
+    required: true

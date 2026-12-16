@@ -4,6 +4,8 @@ find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
 
 project(zaudio)
 
+add_subdirectory(drivers)
+
 target_include_directories(app PRIVATE include)
 
 set(ZAUDIO_ENTRY "src/main.c" CACHE STRING "Application or validation entry point")

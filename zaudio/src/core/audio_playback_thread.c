@@ -8,18 +8,10 @@ LOG_MODULE_DECLARE(audio_engine, LOG_LEVEL_DBG);
 static int audio_playback_submit(audio_engine_t *engine, int16_t *block)
 {
     uint32_t start_cycles = k_cycle_get_32();
+    int ret = audio_backend_write(&engine->backend, block, engine->output_buffer.block_size);
 
-    int ret = audio_backend_write(
-                    &engine->backend,
-                    block,
-                    engine->output_buffer.block_size);
-
-    uint32_t elapsed_cycles =
-        k_cycle_get_32() - start_cycles;
-
-    audio_stats_record(&engine->stats,
-                       &engine->stats.playback_profile,
-                       elapsed_cycles);
+    uint32_t elapsed_cycles = k_cycle_get_32() - start_cycles;
+    audio_stats_record(&engine->stats, &engine->stats.playback_profile, elapsed_cycles);
 
     if(ret < 0)
     {
@@ -79,7 +71,6 @@ void audio_playback_thread(void *p1, void *p2, void *p3)
             {
                 LOG_ERR("Prefill block acquisition failed: %d", ret);
             }
-
             goto cleanup;
         }
 
@@ -178,9 +169,7 @@ cleanup:
         block = NULL;
     }
 
-    if(backend->state == BACKEND_READY ||
-       backend->state == BACKEND_RUNNING ||
-       backend->state == BACKEND_ERROR)
+    if(backend->state == BACKEND_READY || backend->state == BACKEND_RUNNING || backend->state == BACKEND_ERROR)
     {
         stop_ret = audio_backend_stop(backend);
         if(stop_ret < 0)
