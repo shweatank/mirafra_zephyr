@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: Apache-2.0
+
+description: ST LIS3DSH 3-axis accelerometer accessed through SPI
+
+compatible: "st,lis3dsh"
+
+include: spi-device.yaml
