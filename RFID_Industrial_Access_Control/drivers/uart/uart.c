@@ -9,9 +9,6 @@
 
 #define UART_RX_BUFFER_SIZE 512U
 
-#define UART_ERRORS (USART_SR_ORE | USART_SR_FE | \
-                     USART_SR_NE  | USART_SR_PE)
-
 
 /* UART runtime data */
 
@@ -232,11 +229,6 @@ int uart_init(const uart_config_t *config)
 
     uart->CR1 = (1U << 13) | (1U << 3) | (1U << 2);
 
-    /* Clear pending data and errors */
-
-    (void)uart->SR;
-    (void)uart->DR;
-
     NVIC_ClearPendingIRQ(dev->irq);
 
     dev->initialized = 1;
@@ -256,12 +248,6 @@ int uart_init(const uart_config_t *config)
 int uart_transmit(USART_TypeDef *uart,const uint8_t *data,size_t len)
 {
     uart_data_t *dev = uart_get_data(uart);
-
-    if (!dev || !data)
-        return -EINVAL;
-
-    if (!dev->initialized)
-        return -ENODEV;
 
     if (len == 0)
         return 0;
@@ -288,15 +274,6 @@ int uart_transmit(USART_TypeDef *uart,const uint8_t *data,size_t len)
 int uart_receive(USART_TypeDef *uart,uint8_t *data,uint32_t timeout_ms)
 {
     uart_data_t *dev = uart_get_data(uart);
-
-    if (!dev || !data)
-        return -EINVAL;
-
-    if (!dev->initialized)
-        return -ENODEV;
-
-    if (dev->rx_error)
-        return -EIO;
 
     int ret = k_sem_take(&dev->rx_sem,K_MSEC(timeout_ms));
 
@@ -329,9 +306,6 @@ int uart_receive(USART_TypeDef *uart,uint8_t *data,uint32_t timeout_ms)
 void uart_recover(USART_TypeDef *uart)
 {
     uart_data_t *dev = uart_get_data(uart);
-
-    if (!dev || !dev->initialized)
-        return;
 
     irq_disable(dev->irq);
 

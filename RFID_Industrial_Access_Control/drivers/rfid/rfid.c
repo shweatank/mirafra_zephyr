@@ -155,10 +155,7 @@ static int rfid_read_reg(uint8_t reg, uint8_t *value)
     if (ret < 0)
         return ret;
 
-    ret = spi_transceive(spi_dev,
-                         &spi_cfg,
-                         &tx_set,
-                         &rx_set);
+    ret = spi_transceive(spi_dev,&spi_cfg,&tx_set,&rx_set);
 
     cs_ret = gpio_pin_set_dt(&rfid_cs, 0);
 
@@ -366,13 +363,7 @@ static int rfid_antenna_init(void)
  * RFID transmit and receive
  * ================================================== */
 
-static int rfid_transceive(const uint8_t *tx,
-                           uint8_t tx_len,
-                           uint8_t *rx,
-                           uint8_t rx_capacity,
-                           uint8_t *rx_len,
-                           uint8_t tx_bits,
-                           uint8_t *rx_last_bits)
+static int rfid_transceive(const uint8_t *tx,uint8_t tx_len,uint8_t *rx,uint8_t rx_capacity,uint8_t *rx_len,uint8_t tx_bits,uint8_t *rx_last_bits)
 {
     uint8_t irq;
     uint8_t error;
@@ -573,13 +564,7 @@ cleanup:
 
     /* REQA is a 7-bit command */
 
-    ret = rfid_transceive(&command,
-                          1,
-                          atqa,
-                          2,
-                          &rx_len,
-                          7,
-                          &rx_bits);
+    ret = rfid_transceive(&command,1,atqa,2,&rx_len,7,&rx_bits);
 
     if (ret < 0)
         return ret;
@@ -623,13 +608,7 @@ int rfid_read_uid(uint8_t *uid)
 
     /* Send anti-collision command */
 
-    ret = rfid_transceive(command,
-                          sizeof(command),
-                          response,
-                          sizeof(response),
-                          &rx_len,
-                          0,
-                          &rx_bits);
+    ret = rfid_transceive(command,sizeof(command),response,sizeof(response),&rx_len,0, &rx_bits);
 
     if (ret < 0)
         return ret;

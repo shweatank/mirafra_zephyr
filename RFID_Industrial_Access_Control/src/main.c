@@ -72,15 +72,9 @@ typedef struct
 
 /* Message queues */
 
-K_MSGQ_DEFINE(card_msgq,
-              sizeof(card_event_t),
-              QUEUE_SIZE,
-              4);
+K_MSGQ_DEFINE(card_msgq,sizeof(card_event_t),QUEUE_SIZE,4);
 
-K_MSGQ_DEFINE(auth_msgq,
-              sizeof(auth_event_t),
-              QUEUE_SIZE,
-              4);
+K_MSGQ_DEFINE(auth_msgq,sizeof(auth_event_t),QUEUE_SIZE,4);
 
 
 /* USART6 configuration */
@@ -116,16 +110,12 @@ static int access_gpio_init(void)
     gpio_write(LED_PORT, RED_LED_PIN, LED_OFF);
     gpio_write(LED_PORT, GREEN_LED_PIN, LED_OFF);
 
-    ret = gpio_set_mode(LED_PORT,
-                        RED_LED_PIN,
-                        CUSTOM_GPIO_MODE_OUTPUT);
+    ret = gpio_set_mode(LED_PORT,RED_LED_PIN,CUSTOM_GPIO_MODE_OUTPUT);
 
     if (ret < 0)
         return ret;
 
-    ret = gpio_set_mode(LED_PORT,
-                        GREEN_LED_PIN,
-                        CUSTOM_GPIO_MODE_OUTPUT);
+    ret = gpio_set_mode(LED_PORT,GREEN_LED_PIN,CUSTOM_GPIO_MODE_OUTPUT);
 
     if (ret < 0)
         return ret;
@@ -159,10 +149,7 @@ static int authenticate_card(const char *uid)
 
     /* Prepare request */
 
-    ret = snprintf(request,
-                   sizeof(request),
-                   "UID:%s\n",
-                   uid);
+    ret = snprintf(request,sizeof(request),"UID:%s\n", uid);
 
     if (ret < 0 || (size_t)ret >= sizeof(request))
         return -EINVAL;
@@ -181,8 +168,7 @@ static int authenticate_card(const char *uid)
 
     /* Send RFID UID */
 
-    ret = wifi_tcp_send((const uint8_t *)request,
-                        strlen(request));
+    ret = wifi_tcp_send((const uint8_t *)request,strlen(request));
 
     if (ret < 0)
     {
@@ -206,10 +192,7 @@ static int authenticate_card(const char *uid)
         if (remaining <= 0)
             break;
 
-        ret = wifi_tcp_receive(
-                    (uint8_t *)&response[received],
-                    sizeof(response) - 1 - received,
-                    (uint32_t)remaining);
+        ret = wifi_tcp_receive((uint8_t *)&response[received],sizeof(response) - 1 - received,(uint32_t)remaining);
 
         if (ret < 0)
         {
@@ -250,8 +233,7 @@ static int authenticate_card(const char *uid)
         }
     }
 
-    if (received == sizeof(response) - 1 &&
-        strchr(response, '\n') == NULL)
+    if (received == sizeof(response) - 1 && strchr(response, '\n') == NULL)
     {
         result = -ENOSPC;
     }
@@ -284,9 +266,7 @@ static void access_indication(int result)
     {
         printk("ACCESS GRANTED\n");
 
-        gpio_write(LED_PORT,
-                   GREEN_LED_PIN,
-                   LED_ON);
+        gpio_write(LED_PORT,GREEN_LED_PIN,LED_ON);
     }
     else
     {
@@ -299,9 +279,7 @@ static void access_indication(int result)
             printk("Communication error: %d\n", result);
         }
 
-        gpio_write(LED_PORT,
-                   RED_LED_PIN,
-                   LED_ON);
+        gpio_write(LED_PORT,RED_LED_PIN,LED_ON);
     }
 
     k_msleep(LED_DURATION_MS);
@@ -313,9 +291,7 @@ static void access_indication(int result)
 
 /* RFID card detection thread */
 
-static void card_thread(void *p1,
-                        void *p2,
-                        void *p3)
+static void card_thread(void *p1,void *p2,void *p3)
 {
     card_event_t event;
 
@@ -323,10 +299,6 @@ static void card_thread(void *p1,
     uint8_t uid[RFID_UID_SIZE];
 
     int ret;
-
-    ARG_UNUSED(p1);
-    ARG_UNUSED(p2);
-    ARG_UNUSED(p3);
 
     printk("Card thread started\n");
 
@@ -353,22 +325,14 @@ static void card_thread(void *p1,
 
         /* Convert UID into hexadecimal string */
 
-        snprintf(event.uid,
-                 sizeof(event.uid),
-                 "%02X%02X%02X%02X",
-                 (unsigned int)uid[0],
-                 (unsigned int)uid[1],
-                 (unsigned int)uid[2],
-                 (unsigned int)uid[3]);
+        snprintf(event.uid,sizeof(event.uid),"%02X%02X%02X%02X",uid[0],uid[1],uid[2],uid[3]);
 
         printk("Card detected: %s\n", event.uid);
 
 
         /* Send UID to authentication thread */
 
-        ret = k_msgq_put(&card_msgq,
-                         &event,
-                         K_NO_WAIT);
+        ret = k_msgq_put(&card_msgq,&event,K_NO_WAIT);
 
         if (ret < 0)
             printk("Card queue full\n");
@@ -380,9 +344,7 @@ static void card_thread(void *p1,
 
 /* Authentication thread */
 
-static void auth_thread(void *p1,
-                        void *p2,
-                        void *p3)
+static void auth_thread(void *p1,void *p2, void *p3)
 {
     card_event_t card_event;
     auth_event_t auth_event;
@@ -391,33 +353,23 @@ static void auth_thread(void *p1,
 
     int ret;
 
-    ARG_UNUSED(p1);
-    ARG_UNUSED(p2);
-    ARG_UNUSED(p3);
-
     printk("Authentication thread started\n");
 
     while (1)
     {
-        ret = k_msgq_get(&card_msgq,
-                         &card_event,
-                         K_FOREVER);
+        ret = k_msgq_get(&card_msgq,&card_event,K_FOREVER);
 
         if (ret != 0)
             continue;
 
-        snprintf(auth_event.uid,
-                 sizeof(auth_event.uid),
-                 "%s",
-                 card_event.uid);
+        snprintf(auth_event.uid,sizeof(auth_event.uid),"%s",card_event.uid);
 
 
         /* Retry previous failed recovery */
 
         if (recovery_required)
         {
-            ret = wifi_recover(WIFI_SSID,
-                               WIFI_PASSWORD);
+            ret = wifi_recover(WIFI_SSID,WIFI_PASSWORD);
 
             if (ret < 0)
             {
@@ -425,10 +377,7 @@ static void auth_thread(void *p1,
 
                 auth_event.result = ret;
 
-                ret = k_msgq_put(
-                            &auth_msgq,
-                            &auth_event,
-                            K_MSEC(THREAD_WAIT_MS));
+                ret = k_msgq_put( &auth_msgq,&auth_event,K_MSEC(THREAD_WAIT_MS));
 
                 if (ret < 0)
                     printk("Result queue full\n");
@@ -442,18 +391,14 @@ static void auth_thread(void *p1,
 
         /* Authenticate RFID card */
 
-        printk("Authenticating UID: %s\n",
-               card_event.uid);
+        printk("Authenticating UID: %s\n",card_event.uid);
 
-        auth_event.result =
-            authenticate_card(card_event.uid);
+        auth_event.result =authenticate_card(card_event.uid);
 
 
         /* Send authentication result */
 
-        ret = k_msgq_put(&auth_msgq,
-                         &auth_event,
-                         K_MSEC(THREAD_WAIT_MS));
+        ret = k_msgq_put(&auth_msgq,&auth_event,K_MSEC(THREAD_WAIT_MS));
 
         if (ret < 0)
             printk("Result queue full\n");
@@ -466,8 +411,7 @@ static void auth_thread(void *p1,
         {
             printk("WiFi recovery started\n");
 
-            ret = wifi_recover(WIFI_SSID,
-                               WIFI_PASSWORD);
+            ret = wifi_recover(WIFI_SSID,WIFI_PASSWORD);
 
             recovery_required = (ret < 0);
 
@@ -486,25 +430,16 @@ static void auth_thread(void *p1,
 
 /* LED indication thread */
 
-static void indication_thread(void *p1,
-                              void *p2,
-                              void *p3)
+static void indication_thread(void *p1,void *p2,void *p3)
 {
     auth_event_t event;
 
     int ret;
-
-    ARG_UNUSED(p1);
-    ARG_UNUSED(p2);
-    ARG_UNUSED(p3);
-
     printk("LED thread started\n");
 
     while (1)
     {
-        ret = k_msgq_get(&auth_msgq,
-                         &event,
-                         K_FOREVER);
+        ret = k_msgq_get(&auth_msgq,&event,K_FOREVER);
 
         if (ret != 0)
             continue;
@@ -514,33 +449,13 @@ static void indication_thread(void *p1,
 }
 
 
-/* Static thread definitions */
-
-K_THREAD_DEFINE(card_tid,
-                CARD_STACK_SIZE,
-                card_thread,
-                NULL, NULL, NULL,
-                CARD_PRIORITY,
-                0,
-                SYS_FOREVER_MS);
 
 
-K_THREAD_DEFINE(auth_tid,
-                AUTH_STACK_SIZE,
-                auth_thread,
-                NULL, NULL, NULL,
-                AUTH_PRIORITY,
-                0,
-                SYS_FOREVER_MS);
+K_THREAD_DEFINE(card_tid,CARD_STACK_SIZE,card_thread,NULL, NULL, NULL,CARD_PRIORITY,0,SYS_FOREVER_MS);
 
+K_THREAD_DEFINE(auth_tid,AUTH_STACK_SIZE,auth_thread,NULL, NULL, NULL,AUTH_PRIORITY,0,SYS_FOREVER_MS);
 
-K_THREAD_DEFINE(led_tid,
-                LED_STACK_SIZE,
-                indication_thread,
-                NULL, NULL, NULL,
-                LED_PRIORITY,
-                0,
-                SYS_FOREVER_MS);
+K_THREAD_DEFINE(led_tid,LED_STACK_SIZE,indication_thread,NULL, NULL, NULL,LED_PRIORITY,0,SYS_FOREVER_MS);
 
 
 /* Main function */
@@ -572,9 +487,6 @@ int main(void)
         return ret;
 
     k_msleep(3000);
-
-    uart_recover(USART6);
-
 
     /* Initialize WiFi */
 
